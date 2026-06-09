@@ -1,0 +1,17 @@
+{
+  "id": "the-castle",
+  "title": "城堡",
+  "title_original": "Das Schloss",
+  "author_id": "kafka",
+  "year": 1926,
+  "type": "book",
+  "summary": "土地测量员K.永远无法进入城堡。他在官僚迷宫的无限拖延中耗尽一生。",
+  "key_themes": [
+    "官僚",
+    "荒诞",
+    "权力",
+    "异化",
+    "等待"
+  ],
+  "excerpts": []
+}

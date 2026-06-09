@@ -1,0 +1,34 @@
+{
+  "id": "joyce",
+  "name": "詹姆斯·乔伊斯",
+  "name_original": "James Joyce",
+  "birth": "1882",
+  "death": "1941",
+  "nationality": "爱尔兰",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "詹姆斯·乔伊斯（James Joyce，1882—1941），把都柏林写成了全世界。他一生流亡在外——的里雅斯特、苏黎世、巴黎——却每一行都在写都柏林，因为在他看来，如果你能真正写出一个地方，你就写出了整个世界。《尤利西斯》把最平凡的一天——1904年6月16日——变成了文学史上最浩瀚的史诗。现在全世界每年6月16日都过'布卢姆日'。",
+  "main_ideas": [
+    {
+      "id": "joyce-theme",
+      "term": "意识流",
+      "summary": "核心主题：意识流、都柏林、神话、语言、日常"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "ulysses",
+      "title": "尤利西斯",
+      "relation": "primary"
+    },
+    {
+      "id": "dubliners",
+      "title": "都柏林人",
+      "relation": "secondary"
+    }
+  ]
+}

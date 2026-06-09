@@ -1,0 +1,39 @@
+{
+  "id": "hegel",
+  "name": "格奥尔格·黑格尔",
+  "name_original": "Georg Wilhelm Friedrich Hegel",
+  "aliases": [
+    "黑格尔",
+    "Hegel"
+  ],
+  "birth": "1770-08-27",
+  "death": "1831-11-14",
+  "nationality": "德国",
+  "era": "19th-century",
+  "schools": [
+    "hegelianism",
+    "idealism"
+  ],
+  "region": "german",
+  "intro": "格奥尔格·黑格尔（Hegel，1770—1831），德国古典哲学的集大成者。他的辩证法——正题、反题、合题——不仅仅是一种思考方法，更是宇宙运行的逻辑本身：精神通过不断否定自身而向更高层面发展。他的「绝对精神」和「主奴辩证法」对马克思、克尔凯郭尔以及后来几乎所有思想家都产生了深刻影响。",
+  "main_ideas": [
+    {
+      "id": "hegel-dialectic",
+      "term": "辩证法",
+      "term_original": "Dialektik",
+      "summary": "思想（以及现实本身）按正题—反题—合题的节奏展开。一个命题内部包含着自己的否定，两者的冲突不是消灭而是「扬弃」——保留前两个阶段的合理部分，上升到更高层次。"
+    },
+    {
+      "id": "hegel-master-slave",
+      "term": "主奴辩证法",
+      "summary": "在两个人相遇时，他们为「承认」而斗争。胜利者成为主人，失败者成为奴隶。但讽刺的是，主人依赖奴隶的劳作而活，奴隶通过劳动改造世界，获得了独立意识。最终奴隶比主人更自由。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "phenomenology-of-spirit",
+      "title": "精神现象学",
+      "relation": "primary"
+    }
+  ]
+}

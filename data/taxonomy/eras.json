@@ -1,0 +1,8 @@
+[
+  { "key": "axial-age", "label": "轴心时代", "description": "公元前6世纪—前3世纪，东西方哲学同时诞生" },
+  { "key": "medieval", "label": "经院与古典", "description": "中世纪至文艺复兴，神学与理学" },
+  { "key": "early-modern", "label": "近代启蒙", "description": "17—18世纪，理性主义与经验主义" },
+  { "key": "19th-century", "label": "19世纪批判与巨变", "description": "唯心主义、存在主义先驱、马克思主义、虚无主义" },
+  { "key": "contemporary", "label": "20世纪至今", "description": "分析哲学、现象学、法兰克福学派、后现代" },
+  { "key": "literature", "label": "文学", "description": "世界文学巨匠" }
+]

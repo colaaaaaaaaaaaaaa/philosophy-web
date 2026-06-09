@@ -1,0 +1,29 @@
+{
+  "id": "moliere",
+  "name": "莫里哀",
+  "name_original": "Molière",
+  "birth": "1622",
+  "death": "1673",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "法国古典主义喜剧大师，用笑声揭露人性的虚伪与愚蠢。",
+  "main_ideas": [
+    {
+      "id": "moliere-theme",
+      "term": "讽刺",
+      "summary": "核心主题：讽刺、虚伪、社会、喜剧"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "tartuffe",
+      "title": "伪君子",
+      "relation": "primary"
+    }
+  ]
+}

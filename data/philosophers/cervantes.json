@@ -1,0 +1,29 @@
+{
+  "id": "cervantes",
+  "name": "塞万提斯",
+  "name_original": "Miguel de Cervantes",
+  "birth": "1547",
+  "death": "1616",
+  "nationality": "西班牙",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "spanish",
+  "type": "writer",
+  "intro": "塞万提斯（Miguel de Cervantes，1547—1616），在五十多岁时写出了《堂吉诃德》——那时他是一个在战争中残了左手的退伍老兵，坐过牢，当过税吏，被教会开除教籍。他在监狱中开始构思这个关于一个读骑士小说读疯了的老人和他忠实的胖随从的故事。四百年后，'堂吉诃德'比任何真实的骑士都更真实地活在我们心中。",
+  "main_ideas": [
+    {
+      "id": "cervantes-theme",
+      "term": "理想",
+      "summary": "核心主题：理想、现实、疯狂、骑士精神、元小说"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "don-quixote",
+      "title": "堂吉诃德",
+      "relation": "primary"
+    }
+  ]
+}

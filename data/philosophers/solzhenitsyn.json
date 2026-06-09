@@ -1,0 +1,34 @@
+{
+  "id": "solzhenitsyn",
+  "name": "亚历山大·索尔仁尼琴",
+  "name_original": "Aleksandr Solzhenitsyn",
+  "birth": "1918",
+  "death": "2008",
+  "nationality": "俄国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "russian",
+  "type": "writer",
+  "intro": "以古拉格劳改营的亲身经历撼动了苏联体制。",
+  "main_ideas": [
+    {
+      "id": "solzhenitsyn-theme",
+      "term": "古拉格",
+      "summary": "核心主题：古拉格、极权、生存、俄罗斯"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "one-day-in-the-life",
+      "title": "伊万·杰尼索维奇的一天",
+      "relation": "primary"
+    },
+    {
+      "id": "gulag-archipelago",
+      "title": "古拉格群岛",
+      "relation": "secondary"
+    }
+  ]
+}

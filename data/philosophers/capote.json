@@ -1,0 +1,29 @@
+{
+  "id": "capote",
+  "name": "杜鲁门·卡波特",
+  "name_original": "Truman Capote",
+  "birth": "1924",
+  "death": "1984",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "以《冷血》开创了非虚构小说的新文体。",
+  "main_ideas": [
+    {
+      "id": "capote-theme",
+      "term": "暴力",
+      "summary": "核心主题：暴力、美国、非虚构、童年"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "in-cold-blood",
+      "title": "冷血",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "whitman",
+  "name": "沃尔特·惠特曼",
+  "name_original": "Walt Whitman",
+  "birth": "1819",
+  "death": "1892",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "沃尔特·惠特曼（Walt Whitman，1819—1892），美国最伟大的诗人。《草叶集》第一版只有十二首诗，他自己排版、自己印刷、自己写书评吹嘘——没人买。但他用一生把这本诗集扩充到了四百多首，每一次修订都是一次更深的自我歌唱。'我辽阔广大，我包罗万象。'他彻底解放了英语诗歌的节奏和身体。",
+  "main_ideas": [
+    {
+      "id": "whitman-theme",
+      "term": "自我",
+      "summary": "核心主题：自我、民主、身体、自然、美国"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "leaves-of-grass",
+      "title": "草叶集",
+      "relation": "primary"
+    }
+  ]
+}

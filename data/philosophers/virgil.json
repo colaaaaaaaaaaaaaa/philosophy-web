@@ -1,0 +1,29 @@
+{
+  "id": "virgil",
+  "name": "维吉尔",
+  "name_original": "Virgil",
+  "birth": "前70",
+  "death": "前19",
+  "nationality": "古罗马",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "roman",
+  "type": "writer",
+  "intro": "古罗马最伟大的诗人，《埃涅阿斯纪》是欧洲文学史上第一部文人史诗。",
+  "main_ideas": [
+    {
+      "id": "virgil-theme",
+      "term": "史诗",
+      "summary": "核心主题：史诗、帝国、命运、虔敬"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "aeneid",
+      "title": "埃涅阿斯纪",
+      "relation": "primary"
+    }
+  ]
+}

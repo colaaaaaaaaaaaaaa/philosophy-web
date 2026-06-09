@@ -1,0 +1,30 @@
+{
+  "id": "marx",
+  "name": "卡尔·马克思",
+  "name_original": "Karl Marx",
+  "aliases": ["马克思", "Marx"],
+  "birth": "1818-05-05",
+  "death": "1883-03-14",
+  "nationality": "德国",
+  "era": "19th-century",
+  "schools": ["marxism", "materialism"],
+  "region": "german",
+  "intro": "卡尔·马克思（Karl Marx，1818—1883），德国哲学家、经济学家、革命家。他「把黑格尔倒过来」——不是精神决定了物质，而是物质生活决定了精神。他的历史唯物主义认为经济基础决定上层建筑，阶级斗争是历史的动力。他说「哲学家们只是用不同方式解释世界，问题在于改变世界」，确实改变了世界。",
+  "main_ideas": [
+    {
+      "id": "marx-historical-materialism",
+      "term": "历史唯物主义",
+      "summary": "人类历史的发展由物质生产方式的变革推动。生产力（技术、劳动力）和生产关系（阶级结构）之间的矛盾驱动社会从原始公社→奴隶制→封建制→资本主义→社会主义→共产主义。"
+    },
+    {
+      "id": "marx-alienation",
+      "term": "异化",
+      "term_original": "Entfremdung",
+      "summary": "在资本主义下，工人与自己的劳动产品异化（创造的东西不属于自己）、与劳动过程异化（劳动是被迫的）、与自己的类本质异化（人不再是自由的创造者）、与他人异化（每个人都是竞争对手）。"
+    }
+  ],
+  "representative_works": [
+    { "id": "communist-manifesto", "title": "共产党宣言", "relation": "primary" },
+    { "id": "das-kapital", "title": "资本论", "relation": "primary" }
+  ]
+}

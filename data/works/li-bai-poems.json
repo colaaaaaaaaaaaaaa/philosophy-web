@@ -1,0 +1,17 @@
+{
+  "id": "li-bai-poems",
+  "title": "李太白集",
+  "title_original": "Collected Poems of Li Bai",
+  "author_id": "li-bai",
+  "year": 762,
+  "type": "book",
+  "summary": "李白的诗歌充满了飞升的想象力和纵酒的豪情。'君不见黄河之水天上来，奔流到海不复回。'",
+  "key_themes": [
+    "自由",
+    "自然",
+    "酒",
+    "月光",
+    "浪漫"
+  ],
+  "excerpts": []
+}

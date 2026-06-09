@@ -1,0 +1,29 @@
+{
+  "id": "lessing",
+  "name": "多丽丝·莱辛",
+  "name_original": "Doris Lessing",
+  "birth": "1919",
+  "death": "2013",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "诺贝尔奖得主，以跨越现实主义、科幻和神秘主义的广博探索女性经验。",
+  "main_ideas": [
+    {
+      "id": "lessing-theme",
+      "term": "女性",
+      "summary": "核心主题：女性、政治、科幻、意识"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-golden-notebook",
+      "title": "金色笔记",
+      "relation": "primary"
+    }
+  ]
+}

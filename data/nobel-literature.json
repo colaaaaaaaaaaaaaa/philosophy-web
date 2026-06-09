@@ -1,0 +1,875 @@
+[
+  {
+    "year": 1901,
+    "name": "苏利·普吕多姆",
+    "name_original": "Sully Prudhomme",
+    "country": "法国",
+    "reason": "特别表彰他的诗歌创作，它们显示了崇高的理想主义、艺术的完美以及心灵与智慧的特质"
+  },
+  {
+    "year": 1902,
+    "name": "特奥多尔·蒙森",
+    "name_original": "Theodor Mommsen",
+    "country": "德国",
+    "reason": "现存最伟大的历史写作艺术大师，在他的里程碑著作《罗马史》中尤为突出"
+  },
+  {
+    "year": 1903,
+    "name": "比昂斯滕·比昂松",
+    "name_original": "Bjørnstjerne Bjørnson",
+    "country": "挪威",
+    "reason": "表彰他高尚、宏伟和杰出的诗歌创作，始终以清新的灵感和罕见的纯净精神为特征"
+  },
+  {
+    "year": 1904,
+    "name": "弗雷德里克·米斯特拉尔",
+    "name_original": "Frédéric Mistral",
+    "country": "法国",
+    "reason": "表彰他诗歌创作的新鲜独创性和真正的灵感，忠实地反映了其家乡的自然景色和民族精神"
+  },
+  {
+    "year": 1904,
+    "name": "何塞·埃切加赖",
+    "name_original": "José Echegaray",
+    "country": "西班牙",
+    "reason": "表彰他大量辉煌的剧作，以独特新颖的风格复兴了西班牙戏剧的伟大传统"
+  },
+  {
+    "year": 1905,
+    "name": "亨利克·显克维支",
+    "name_original": "Henryk Sienkiewicz",
+    "country": "波兰",
+    "reason": "因为他在史诗创作方面的杰出成就"
+  },
+  {
+    "year": 1906,
+    "name": "乔祖埃·卡尔杜齐",
+    "name_original": "Giosuè Carducci",
+    "country": "意大利",
+    "reason": "不仅考虑到他精深的研究和批评成果，更主要的是表彰他诗歌杰作中所具有的特色、批判性的活力以及优美的风格"
+  },
+  {
+    "year": 1907,
+    "name": "鲁德亚德·吉卜林",
+    "name_original": "Rudyard Kipling",
+    "country": "英国",
+    "reason": "表彰这位世界著名作家的观察力、想象力的独创性、观念的雄浑以及叙事的卓越才能"
+  },
+  {
+    "year": 1908,
+    "name": "鲁道夫·奥伊肯",
+    "name_original": "Rudolf Eucken",
+    "country": "德国",
+    "reason": "表彰他对真理的热切探求、思想的洞察力、广阔的视野和热忱，以及他在众多作品中表现出的为一种理想主义的人生哲学做阐述和辩护"
+  },
+  {
+    "year": 1909,
+    "name": "塞尔玛·拉格洛夫",
+    "name_original": "Selma Lagerlöf",
+    "country": "瑞典",
+    "reason": "表彰她作品中崇高的理想主义、生动的想象力和精神洞察力"
+  },
+  {
+    "year": 1910,
+    "name": "保罗·海泽",
+    "name_original": "Paul Heyse",
+    "country": "德国",
+    "reason": "表彰他作为抒情诗人、剧作家、小说家和举世闻名的短篇小说家，在漫长创作生涯中所达到的艺术完美"
+  },
+  {
+    "year": 1911,
+    "name": "莫里斯·梅特林克",
+    "name_original": "Maurice Maeterlinck",
+    "country": "比利时",
+    "reason": "表彰他多方面的文学活动，尤其是他的剧作，它们具有丰富的想象力和诗意的幻想，有时以童话的形式揭示出深邃的灵感和秘密"
+  },
+  {
+    "year": 1912,
+    "name": "盖哈特·霍普特曼",
+    "name_original": "Gerhart Hauptmann",
+    "country": "德国",
+    "reason": "表彰他在戏剧艺术领域中富有成果的、多样化的杰出创作"
+  },
+  {
+    "year": 1913,
+    "name": "罗宾德拉纳特·泰戈尔",
+    "name_original": "Rabindranath Tagore",
+    "country": "印度",
+    "reason": "由于他那至为敏锐、清新与优美的诗篇，这些诗篇不但具有高超的技巧，并且由他自己用英文表达出来，便使他那充满诗意的思想成为西方文学的组成部分"
+  },
+  {
+    "year": 1915,
+    "name": "罗曼·罗兰",
+    "name_original": "Romain Rolland",
+    "country": "法国",
+    "reason": "表彰他文学作品中高尚的理想主义，以及他在描绘不同类型人物时具有的同情心和对真理的热爱"
+  },
+  {
+    "year": 1916,
+    "name": "魏尔纳·冯·海顿斯坦",
+    "name_original": "Verner von Heidenstam",
+    "country": "瑞典",
+    "reason": "表彰他作为瑞典文学新时代的首要代表所发挥的重要作用"
+  },
+  {
+    "year": 1917,
+    "name": "卡尔·耶勒鲁普",
+    "name_original": "Karl Gjellerup",
+    "country": "丹麦",
+    "reason": "表彰他多样化的丰富诗作，其中蕴含了高超的理想"
+  },
+  {
+    "year": 1917,
+    "name": "亨利克·彭托皮丹",
+    "name_original": "Henrik Pontoppidan",
+    "country": "丹麦",
+    "reason": "由于他对当前丹麦生活的忠实描绘"
+  },
+  {
+    "year": 1919,
+    "name": "卡尔·施皮特勒",
+    "name_original": "Carl Spitteler",
+    "country": "瑞士",
+    "reason": "特别表彰他的史诗《奥林匹亚之春》"
+  },
+  {
+    "year": 1920,
+    "name": "克努特·汉姆生",
+    "name_original": "Knut Hamsun",
+    "country": "挪威",
+    "reason": "表彰他的里程碑式作品《大地的成长》"
+  },
+  {
+    "year": 1921,
+    "name": "阿纳托尔·法朗士",
+    "name_original": "Anatole France",
+    "country": "法国",
+    "reason": "表彰他辉煌的文学成就，其特色是高贵的风格、深厚的人类同情、优雅和真正的高卢气质"
+  },
+  {
+    "year": 1922,
+    "name": "哈辛托·贝纳文特",
+    "name_original": "Jacinto Benavente",
+    "country": "西班牙",
+    "reason": "表彰他继承了西班牙戏剧的优秀传统所做出的富有成果的贡献"
+  },
+  {
+    "year": 1923,
+    "name": "威廉·巴特勒·叶芝",
+    "name_original": "W.B. Yeats",
+    "country": "爱尔兰",
+    "reason": "表彰他那永远充满灵感的诗，它们以高度艺术的形式表达了整个民族的精神",
+    "db_id": "yeats"
+  },
+  {
+    "year": 1924,
+    "name": "弗拉迪斯拉夫·莱蒙特",
+    "name_original": "Władysław Reymont",
+    "country": "波兰",
+    "reason": "表彰他伟大的民族史诗《农民》"
+  },
+  {
+    "year": 1925,
+    "name": "乔治·伯纳德·萧",
+    "name_original": "George Bernard Shaw",
+    "country": "爱尔兰",
+    "reason": "表彰他充满理想主义和人文精神的作品，其讽刺常常注入了一种独特的诗意之美"
+  },
+  {
+    "year": 1926,
+    "name": "格拉齐亚·黛莱达",
+    "name_original": "Grazia Deledda",
+    "country": "意大利",
+    "reason": "表彰她受到理想主义启发的作品，以清晰的造型描绘了其故乡岛屿的生活，并以深度和同情心处理了一般的人类问题"
+  },
+  {
+    "year": 1927,
+    "name": "亨利·柏格森",
+    "name_original": "Henri Bergson",
+    "country": "法国",
+    "reason": "表彰他丰富而鲜活的思想，以及卓越的表达技巧"
+  },
+  {
+    "year": 1928,
+    "name": "西格丽德·温塞特",
+    "name_original": "Sigrid Undset",
+    "country": "挪威",
+    "reason": "主要为了她对中世纪北欧生活的有力描绘"
+  },
+  {
+    "year": 1929,
+    "name": "托马斯·曼",
+    "name_original": "Thomas Mann",
+    "country": "德国",
+    "reason": "主要由于他的伟大小说《布登勃洛克一家》，它作为当代文学经典作品的地位日益巩固",
+    "db_id": "mann"
+  },
+  {
+    "year": 1930,
+    "name": "辛克莱·刘易斯",
+    "name_original": "Sinclair Lewis",
+    "country": "美国",
+    "reason": "由于他充沛有力、深刻动人的叙述艺术，以及他以机智幽默塑造新人物类型的才能"
+  },
+  {
+    "year": 1931,
+    "name": "埃里克·阿克塞尔·卡尔费尔特",
+    "name_original": "Erik Axel Karlfeldt",
+    "country": "瑞典",
+    "reason": "表彰他的诗作，它们具有强烈的个人风格和艺术上的完美"
+  },
+  {
+    "year": 1932,
+    "name": "约翰·高尔斯华绥",
+    "name_original": "John Galsworthy",
+    "country": "英国",
+    "reason": "由于其卓越的叙述艺术，在《福尔赛世家》中达到巅峰"
+  },
+  {
+    "year": 1933,
+    "name": "伊万·布宁",
+    "name_original": "Ivan Bunin",
+    "country": "俄国",
+    "reason": "表彰他严谨的艺术才能，使俄罗斯古典传统在散文中得以继承"
+  },
+  {
+    "year": 1934,
+    "name": "路易吉·皮兰德娄",
+    "name_original": "Luigi Pirandello",
+    "country": "意大利",
+    "reason": "表彰他果敢而灵巧地复兴了戏剧和舞台艺术"
+  },
+  {
+    "year": 1936,
+    "name": "尤金·奥尼尔",
+    "name_original": "Eugene O'Neill",
+    "country": "美国",
+    "reason": "表彰他剧作中表现的力量、热忱与深沉的感情——它们完全符合悲剧的原始概念"
+  },
+  {
+    "year": 1937,
+    "name": "罗杰·马丁·杜·加尔",
+    "name_original": "Roger Martin du Gard",
+    "country": "法国",
+    "reason": "由于他在长篇小说《蒂博一家》中所表现的艺术魅力和真实性"
+  },
+  {
+    "year": 1938,
+    "name": "赛珍珠",
+    "name_original": "Pearl S. Buck",
+    "country": "美国",
+    "reason": "表彰她对中国农民生活丰富而真实的史诗般描写，以及她传记方面的杰作"
+  },
+  {
+    "year": 1939,
+    "name": "弗兰斯·埃米尔·西兰帕",
+    "name_original": "Frans Eemil Sillanpää",
+    "country": "芬兰",
+    "reason": "由于他对本国农民的深刻了解，以及他刻画农民生活和大自然关系的精湛艺术"
+  },
+  {
+    "year": 1944,
+    "name": "约翰内斯·威廉·延森",
+    "name_original": "Johannes V. Jensen",
+    "country": "丹麦",
+    "reason": "由于他那极富雄心和力量的诗歌创作，将大胆的想象、广阔的视野和充满智慧的探索相结合"
+  },
+  {
+    "year": 1945,
+    "name": "加夫列拉·米斯特拉尔",
+    "name_original": "Gabriela Mistral",
+    "country": "智利",
+    "reason": "表彰她那由强烈感情孕育而成的抒情诗，使她的名字成为拉丁美洲理想主义的象征"
+  },
+  {
+    "year": 1946,
+    "name": "赫尔曼·黑塞",
+    "name_original": "Hermann Hesse",
+    "country": "德国/瑞士",
+    "reason": "表彰他富于灵感的作品，具有遒劲的气势和洞察力，为崇高的人道主义理想和高尚风格提供范例",
+    "db_id": "hesse"
+  },
+  {
+    "year": 1947,
+    "name": "安德烈·纪德",
+    "name_original": "André Gide",
+    "country": "法国",
+    "reason": "表彰他内容广博和艺术意味深长的作品，以对真理的大无畏的热爱和敏锐的心理洞察力呈现了人性的种种问题与处境"
+  },
+  {
+    "year": 1948,
+    "name": "T.S. 艾略特",
+    "name_original": "T.S. Eliot",
+    "country": "英国/美国",
+    "reason": "表彰他对现代诗歌的开创性卓越贡献"
+  },
+  {
+    "year": 1949,
+    "name": "威廉·福克纳",
+    "name_original": "William Faulkner",
+    "country": "美国",
+    "reason": "表彰他对美国现代小说所做的强有力且艺术上无与伦比的贡献",
+    "db_id": "faulkner"
+  },
+  {
+    "year": 1950,
+    "name": "伯特兰·罗素",
+    "name_original": "Bertrand Russell",
+    "country": "英国",
+    "reason": "表彰他捍卫人道主义理想和思想自由的多种多样、意义重大的作品",
+    "db_id": "russell"
+  },
+  {
+    "year": 1951,
+    "name": "帕尔·拉格奎斯特",
+    "name_original": "Pär Lagerkvist",
+    "country": "瑞典",
+    "reason": "由于他通过作品中深刻的艺术和独立的论证，努力为人类面临的永恒问题寻找答案"
+  },
+  {
+    "year": 1952,
+    "name": "弗朗索瓦·莫里亚克",
+    "name_original": "François Mauriac",
+    "country": "法国",
+    "reason": "由于他在小说中深入刻画了人类生活的戏剧性，展现了精神的深度和艺术的力量"
+  },
+  {
+    "year": 1953,
+    "name": "温斯顿·丘吉尔",
+    "name_original": "Winston Churchill",
+    "country": "英国",
+    "reason": "表彰他在描述历史与传记方面的造诣，以及他那捍卫崇高人类价值的光辉演说"
+  },
+  {
+    "year": 1954,
+    "name": "欧内斯特·海明威",
+    "name_original": "Ernest Hemingway",
+    "country": "美国",
+    "reason": "表彰他精通现代叙事艺术，这在其近作《老人与海》中得到充分展现，同时也表彰他对当代文体的影响",
+    "db_id": "hemingway"
+  },
+  {
+    "year": 1955,
+    "name": "哈尔多尔·拉克斯内斯",
+    "name_original": "Halldór Laxness",
+    "country": "冰岛",
+    "reason": "表彰他在作品中所流露的生动的、史诗般的力量，使冰岛原已十分优秀的叙事文学传统更加瑰丽多姿"
+  },
+  {
+    "year": 1956,
+    "name": "胡安·拉蒙·希梅内斯",
+    "name_original": "Juan Ramón Jiménez",
+    "country": "西班牙",
+    "reason": "表彰他的抒情诗，在西班牙语世界为高尚的情操和艺术的纯净提供了典范"
+  },
+  {
+    "year": 1957,
+    "name": "阿尔贝·加缪",
+    "name_original": "Albert Camus",
+    "country": "法国",
+    "reason": "表彰他在文学创作中以明察而热切的目光照亮了我们时代人类良知的种种问题",
+    "db_id": "camus"
+  },
+  {
+    "year": 1958,
+    "name": "鲍里斯·帕斯捷尔纳克",
+    "name_original": "Boris Pasternak",
+    "country": "俄国",
+    "reason": "表彰他在当代抒情诗和伟大的俄罗斯叙事文学传统领域都取得了重大成就"
+  },
+  {
+    "year": 1959,
+    "name": "萨瓦多尔·夸西莫多",
+    "name_original": "Salvatore Quasimodo",
+    "country": "意大利",
+    "reason": "表彰他的抒情诗，以古典的火焰表达了我们时代悲剧性的生命体验"
+  },
+  {
+    "year": 1960,
+    "name": "圣-琼·佩斯",
+    "name_original": "Saint-John Perse",
+    "country": "法国",
+    "reason": "由于他高超的飞越和丰富的想象，以预言家的姿态表达了一种对当代的折射"
+  },
+  {
+    "year": 1961,
+    "name": "伊沃·安德里奇",
+    "name_original": "Ivo Andrić",
+    "country": "南斯拉夫",
+    "reason": "由于他史诗般的力量，以他祖国的历史为题材，描绘了人类的命运和处境"
+  },
+  {
+    "year": 1962,
+    "name": "约翰·斯坦贝克",
+    "name_original": "John Steinbeck",
+    "country": "美国",
+    "reason": "表彰他通过现实主义的、富于想象力的创作，表现出蕴含同情的幽默和对社会的敏锐观察",
+    "db_id": "steinbeck"
+  },
+  {
+    "year": 1963,
+    "name": "乔治·塞菲里斯",
+    "name_original": "Giorgos Seferis",
+    "country": "希腊",
+    "reason": "卓越的抒情诗作，为希腊文化的深沉积淀注入了鲜活的气息"
+  },
+  {
+    "year": 1964,
+    "name": "让-保罗·萨特",
+    "name_original": "Jean-Paul Sartre",
+    "country": "法国",
+    "reason": "表彰他富于思想和充满自由精神及探求真理的探索，已对我们的时代产生了深远的影响",
+    "db_id": "sartre"
+  },
+  {
+    "year": 1965,
+    "name": "米哈伊尔·肖洛霍夫",
+    "name_original": "Mikhail Sholokhov",
+    "country": "俄国",
+    "reason": "表彰他在描写俄国人民生活各历史阶段的顿河史诗中所表现的艺术力量和正直品格"
+  },
+  {
+    "year": 1966,
+    "name": "萨缪尔·约瑟夫·阿格农",
+    "name_original": "Shmuel Yosef Agnon",
+    "country": "以色列",
+    "reason": "表彰他深刻而具特色的叙事艺术，描绘了犹太民族的生活图景"
+  },
+  {
+    "year": 1966,
+    "name": "奈莉·萨克斯",
+    "name_original": "Nelly Sachs",
+    "country": "德国/瑞典",
+    "reason": "表彰她杰出的抒情诗和戏剧作品，以感人的力量阐述了以色列的命运"
+  },
+  {
+    "year": 1967,
+    "name": "米格尔·安赫尔·阿斯图里亚斯",
+    "name_original": "Miguel Ángel Asturias",
+    "country": "危地马拉",
+    "reason": "表彰他出色的文学成就，其作品深深植根于拉丁美洲印第安人的民族气质和传统之中"
+  },
+  {
+    "year": 1968,
+    "name": "川端康成",
+    "name_original": "Yasunari Kawabata",
+    "country": "日本",
+    "reason": "表彰他以敏锐的感受、高超的叙事技巧，表现了日本人的精神实质",
+    "db_id": "kawabata"
+  },
+  {
+    "year": 1969,
+    "name": "塞缪尔·贝克特",
+    "name_original": "Samuel Beckett",
+    "country": "爱尔兰",
+    "reason": "表彰他具有新奇形式的小说和戏剧作品，使现代人从贫困境地中得到振奋",
+    "db_id": "beckett"
+  },
+  {
+    "year": 1970,
+    "name": "亚历山大·索尔仁尼琴",
+    "name_original": "Aleksandr Solzhenitsyn",
+    "country": "俄国",
+    "reason": "表彰他在追求俄罗斯文学不可或缺的传统时具有的道德力量",
+    "db_id": "solzhenitsyn"
+  },
+  {
+    "year": 1971,
+    "name": "巴勃罗·聂鲁达",
+    "name_original": "Pablo Neruda",
+    "country": "智利",
+    "reason": "表彰他的诗篇以自然般的力量复苏了一个大陆的命运和梦想",
+    "db_id": "neruda"
+  },
+  {
+    "year": 1972,
+    "name": "海因里希·伯尔",
+    "name_original": "Heinrich Böll",
+    "country": "德国",
+    "reason": "表彰他的作品，兼有对时代广阔的透视和塑造人物的细腻技巧，对德国文学的复兴做出了贡献"
+  },
+  {
+    "year": 1973,
+    "name": "帕特里克·怀特",
+    "name_original": "Patrick White",
+    "country": "澳大利亚",
+    "reason": "表彰他以史诗般的气魄和心理上深刻的叙事艺术，把一个新大陆引入文学地图"
+  },
+  {
+    "year": 1974,
+    "name": "哈瑞·马丁松",
+    "name_original": "Harry Martinson",
+    "country": "瑞典",
+    "reason": "表彰他的作品透过一滴露珠反映整个宇宙"
+  },
+  {
+    "year": 1974,
+    "name": "埃温特·约翰逊",
+    "name_original": "Eyvind Johnson",
+    "country": "瑞典",
+    "reason": "表彰他高瞻远瞩、为自由服务的叙事艺术"
+  },
+  {
+    "year": 1975,
+    "name": "欧金尼奥·蒙塔莱",
+    "name_original": "Eugenio Montale",
+    "country": "意大利",
+    "reason": "表彰他独树一帜的诗歌创作，以巨大的艺术敏感性和排除谬误与幻想的生活洞察力，阐明了人的价值"
+  },
+  {
+    "year": 1976,
+    "name": "索尔·贝娄",
+    "name_original": "Saul Bellow",
+    "country": "美国",
+    "reason": "表彰他对当代文化富于人性的理解和精妙的分析",
+    "db_id": "bellow"
+  },
+  {
+    "year": 1977,
+    "name": "维森特·阿莱克桑德雷",
+    "name_original": "Vicente Aleixandre",
+    "country": "西班牙",
+    "reason": "表彰他富有创造性的诗歌作品，继承了西班牙抒情诗的传统并融入了现代风格，描述了人在宇宙和当今社会中的状况"
+  },
+  {
+    "year": 1978,
+    "name": "艾萨克·巴什维斯·辛格",
+    "name_original": "Isaac Bashevis Singer",
+    "country": "美国",
+    "reason": "表彰他激情澎湃的叙事艺术，这种艺术扎根于波兰犹太人的文化传统，同时反映了人类的普遍处境"
+  },
+  {
+    "year": 1979,
+    "name": "奥德修斯·埃里蒂斯",
+    "name_original": "Odysseus Elytis",
+    "country": "希腊",
+    "reason": "表彰他的诗以希腊传统为背景，用感觉的力量和理智的敏锐，描写了现代人为自由和创新而奋斗"
+  },
+  {
+    "year": 1980,
+    "name": "切斯瓦夫·米沃什",
+    "name_original": "Czesław Miłosz",
+    "country": "波兰/美国",
+    "reason": "表彰他以不妥协的敏锐洞察力，描述了人类在剧烈冲突世界中的赤裸状态"
+  },
+  {
+    "year": 1981,
+    "name": "埃利亚斯·卡内蒂",
+    "name_original": "Elias Canetti",
+    "country": "英国",
+    "reason": "表彰他的作品具有广阔的视野、丰富的思想和艺术力量"
+  },
+  {
+    "year": 1982,
+    "name": "加西亚·马尔克斯",
+    "name_original": "Gabriel García Márquez",
+    "country": "哥伦比亚",
+    "reason": "表彰他的长篇小说和短篇小说，将幻想与现实结合，反映了一个大陆的生命与冲突",
+    "db_id": "marquez"
+  },
+  {
+    "year": 1983,
+    "name": "威廉·戈尔丁",
+    "name_original": "William Golding",
+    "country": "英国",
+    "reason": "表彰他具有清晰的现实主义叙述艺术以及神话的多样性与普遍性，揭示了当今世界人类的处境"
+  },
+  {
+    "year": 1984,
+    "name": "雅罗斯拉夫·塞弗尔特",
+    "name_original": "Jaroslav Seifert",
+    "country": "捷克",
+    "reason": "表彰他的诗富于独创性、新颖、栩栩如生，表现了人的不屈不挠的精神和多才多艺的自由形象"
+  },
+  {
+    "year": 1985,
+    "name": "克劳德·西蒙",
+    "name_original": "Claude Simon",
+    "country": "法国",
+    "reason": "表彰他通过对人类处境的描写，将诗人和画家的创造性与对时间的深刻意识融合在一起"
+  },
+  {
+    "year": 1986,
+    "name": "沃莱·索因卡",
+    "name_original": "Wole Soyinka",
+    "country": "尼日利亚",
+    "reason": "表彰他以广阔的文化视野和诗意的联想，对生存的戏剧性进行了呈现"
+  },
+  {
+    "year": 1987,
+    "name": "约瑟夫·布罗茨基",
+    "name_original": "Joseph Brodsky",
+    "country": "美国",
+    "reason": "表彰他作品的主题广博、思想清晰、诗意浓郁"
+  },
+  {
+    "year": 1988,
+    "name": "纳吉布·马哈福兹",
+    "name_original": "Naguib Mahfouz",
+    "country": "埃及",
+    "reason": "表彰他通过大量刻画入微的作品，洞察一切的现实主义，唤起人们对自身处境的反思，形成了全人类都适用的阿拉伯叙事艺术",
+    "db_id": "mahfouz"
+  },
+  {
+    "year": 1989,
+    "name": "卡米洛·何塞·塞拉",
+    "name_original": "Camilo José Cela",
+    "country": "西班牙",
+    "reason": "表彰他带有浓郁情感的丰富而精炼的叙事，以同情的笔调描绘了人类的脆弱"
+  },
+  {
+    "year": 1990,
+    "name": "奥克塔维奥·帕斯",
+    "name_original": "Octavio Paz",
+    "country": "墨西哥",
+    "reason": "表彰他充满激情的、视野开阔的文学作品，具有感官的智慧和人文主义的完整"
+  },
+  {
+    "year": 1991,
+    "name": "纳丁·戈迪默",
+    "name_original": "Nadine Gordimer",
+    "country": "南非",
+    "reason": "表彰她以直截了当的史诗般作品，通过对人类生活的深刻描绘，对自由的事业极为有益"
+  },
+  {
+    "year": 1992,
+    "name": "德里克·沃尔科特",
+    "name_original": "Derek Walcott",
+    "country": "圣卢西亚",
+    "reason": "表彰他具有伟大光彩、历史视野的诗歌创作，是多元文化融合的产物"
+  },
+  {
+    "year": 1993,
+    "name": "托妮·莫里森",
+    "name_original": "Toni Morrison",
+    "country": "美国",
+    "reason": "表彰她以富于洞察力和诗意的笔触，在小说中把美国现实的一个重要方面写活了",
+    "db_id": "morrison"
+  },
+  {
+    "year": 1994,
+    "name": "大江健三郎",
+    "name_original": "Kenzaburō Ōe",
+    "country": "日本",
+    "reason": "表彰他以诗意的力量创造了一个想象的世界，将现实与神话凝结成一幅描绘当今人类困境的惶惑画面",
+    "db_id": "oe"
+  },
+  {
+    "year": 1995,
+    "name": "谢默斯·希尼",
+    "name_original": "Seamus Heaney",
+    "country": "爱尔兰",
+    "reason": "表彰他的作品具有抒情诗般的美和伦理深度，使日常生活中的奇迹和活生生的往昔得以升华"
+  },
+  {
+    "year": 1996,
+    "name": "维斯拉瓦·辛波斯卡",
+    "name_original": "Wisława Szymborska",
+    "country": "波兰",
+    "reason": "表彰她的诗歌以精确而反讽的语言，呈现了历史和生物语境中的人类现实片段"
+  },
+  {
+    "year": 1997,
+    "name": "达里奥·福",
+    "name_original": "Dario Fo",
+    "country": "意大利",
+    "reason": "表彰他继承了中世纪流浪艺人的传统，嘲讽权力并维护受压迫者的尊严"
+  },
+  {
+    "year": 1998,
+    "name": "若泽·萨拉马戈",
+    "name_original": "José Saramago",
+    "country": "葡萄牙",
+    "reason": "表彰他以富于想象、同情心和反讽的寓言，持续不断地让我们把握那难以捉摸的现实",
+    "db_id": "saramago"
+  },
+  {
+    "year": 1999,
+    "name": "君特·格拉斯",
+    "name_original": "Günter Grass",
+    "country": "德国",
+    "reason": "表彰他在嬉戏般的黑色寓言中描绘了历史被遗忘的面孔",
+    "db_id": "grass"
+  },
+  {
+    "year": 2000,
+    "name": "高行健",
+    "name_original": "Gao Xingjian",
+    "country": "法国/中国",
+    "reason": "表彰他的作品具有普遍的锋芒，以苦涩的洞察力和语言的机智，为中文小说和戏剧开辟了新的道路"
+  },
+  {
+    "year": 2001,
+    "name": "V.S. 奈保尔",
+    "name_original": "V.S. Naipaul",
+    "country": "英国",
+    "reason": "表彰他将敏锐的叙述和严谨的考察融为一体，驱使我们看清那些被压抑的历史存在"
+  },
+  {
+    "year": 2002,
+    "name": "凯尔泰斯·伊姆雷",
+    "name_original": "Imre Kertész",
+    "country": "匈牙利",
+    "reason": "表彰他在对抗野蛮的历史专制时，坚持了脆弱的个人经验"
+  },
+  {
+    "year": 2003,
+    "name": "J.M. 库切",
+    "name_original": "J.M. Coetzee",
+    "country": "南非",
+    "reason": "表彰他在许多伪装下描绘了局外人的惊人卷入",
+    "db_id": "coetzee"
+  },
+  {
+    "year": 2004,
+    "name": "埃尔弗里德·耶利内克",
+    "name_original": "Elfriede Jelinek",
+    "country": "奥地利",
+    "reason": "表彰她以超凡的语言激情，揭示了社会陈词滥调的荒谬及其压制力量"
+  },
+  {
+    "year": 2005,
+    "name": "哈罗德·品特",
+    "name_original": "Harold Pinter",
+    "country": "英国",
+    "reason": "表彰他在戏剧中揭示了日常闲谈下的悬崖，并强行打开了压迫的封闭房间"
+  },
+  {
+    "year": 2006,
+    "name": "奥尔罕·帕慕克",
+    "name_original": "Orhan Pamuk",
+    "country": "土耳其",
+    "reason": "表彰他在寻找故乡的忧郁灵魂时，发现了文化冲突与融合的新象征",
+    "db_id": "pamuk"
+  },
+  {
+    "year": 2007,
+    "name": "多丽丝·莱辛",
+    "name_original": "Doris Lessing",
+    "country": "英国",
+    "reason": "表彰这位女性经验的史诗作家，以怀疑精神、火焰般的激情和预言般的力量，对分裂的文明进行了审视",
+    "db_id": "lessing"
+  },
+  {
+    "year": 2008,
+    "name": "勒克莱齐奥",
+    "name_original": "J.M.G. Le Clézio",
+    "country": "法国",
+    "reason": "表彰他是一位开拓新起点、富有诗意冒险和感官狂喜的作家，是主流文明之外和之下的人性的探索者"
+  },
+  {
+    "year": 2009,
+    "name": "赫塔·米勒",
+    "name_original": "Herta Müller",
+    "country": "德国/罗马尼亚",
+    "reason": "表彰她以诗歌的精炼和散文的率直，描绘了无家可归者的景观"
+  },
+  {
+    "year": 2010,
+    "name": "马里奥·巴尔加斯·略萨",
+    "name_original": "Mario Vargas Llosa",
+    "country": "秘鲁",
+    "reason": "表彰他对权力结构的制图学描绘，以及对个体反抗、反叛和失败的锐利呈现",
+    "db_id": "llosa"
+  },
+  {
+    "year": 2011,
+    "name": "托马斯·特朗斯特罗默",
+    "name_original": "Tomas Tranströmer",
+    "country": "瑞典",
+    "reason": "表彰他以凝练而通透的意象，给予我们通向现实的全新途径"
+  },
+  {
+    "year": 2012,
+    "name": "莫言",
+    "name_original": "Mo Yan",
+    "country": "中国",
+    "reason": "表彰他以魔幻现实主义将民间故事、历史与当代融为一体",
+    "db_id": "mo-yan"
+  },
+  {
+    "year": 2013,
+    "name": "爱丽丝·门罗",
+    "name_original": "Alice Munro",
+    "country": "加拿大",
+    "reason": "表彰这位当代短篇小说大师",
+    "db_id": "munro"
+  },
+  {
+    "year": 2014,
+    "name": "帕特里克·莫迪亚诺",
+    "name_original": "Patrick Modiano",
+    "country": "法国",
+    "reason": "表彰他用记忆的艺术，展现了最不可理解的人类命运，并揭示了占领时期的生活世界"
+  },
+  {
+    "year": 2015,
+    "name": "斯维特拉娜·阿列克谢耶维奇",
+    "name_original": "Svetlana Alexievich",
+    "country": "白俄罗斯",
+    "reason": "表彰她多声部的写作，是我们时代苦难与勇气的纪念碑"
+  },
+  {
+    "year": 2016,
+    "name": "鲍勃·迪伦",
+    "name_original": "Bob Dylan",
+    "country": "美国",
+    "reason": "表彰他在伟大的美国歌曲传统中创造了全新的诗意表达"
+  },
+  {
+    "year": 2017,
+    "name": "石黑一雄",
+    "name_original": "Kazuo Ishiguro",
+    "country": "英国",
+    "reason": "表彰他在具有强大情感力量的小说中，揭示了我们与世界联系的虚幻感觉之下的深渊"
+  },
+  {
+    "year": 2018,
+    "name": "奥尔加·托卡尔丘克",
+    "name_original": "Olga Tokarczuk",
+    "country": "波兰",
+    "reason": "表彰她以百科全书式的激情，用叙事想象力代表了跨越边界的生活形式"
+  },
+  {
+    "year": 2019,
+    "name": "彼得·汉德克",
+    "name_original": "Peter Handke",
+    "country": "奥地利",
+    "reason": "表彰他在富有语言独创性的作品中，探索了人类经验的边缘和特殊性"
+  },
+  {
+    "year": 2020,
+    "name": "路易丝·格丽克",
+    "name_original": "Louise Glück",
+    "country": "美国",
+    "reason": "表彰她以朴实无华的诗意之声，以精确的美使个体的存在具有普遍性"
+  },
+  {
+    "year": 2021,
+    "name": "阿卜杜勒拉扎克·古尔纳",
+    "name_original": "Abdulrazak Gurnah",
+    "country": "坦桑尼亚/英国",
+    "reason": "表彰他对殖民主义的影响，以及难民在不同文化与大陆之间的命运，所进行的毫不妥协且富有同情心的洞察"
+  },
+  {
+    "year": 2022,
+    "name": "安妮·埃尔诺",
+    "name_original": "Annie Ernaux",
+    "country": "法国",
+    "reason": "表彰她以勇气和临床般的敏锐，揭示了个人记忆的根源、隔阂和集体约束"
+  },
+  {
+    "year": 2023,
+    "name": "约翰·福瑟",
+    "name_original": "Jon Fosse",
+    "country": "挪威",
+    "reason": "表彰他创新的戏剧和散文，为不可言说之物赋予了声音"
+  },
+  {
+    "year": 2024,
+    "name": "韩江",
+    "name_original": "Han Kang",
+    "country": "韩国",
+    "reason": "表彰她以强烈的诗意散文直面历史创伤，并揭露人类生命的脆弱"
+  }
+]

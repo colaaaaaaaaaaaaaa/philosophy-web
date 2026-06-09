@@ -1,0 +1,29 @@
+{
+  "id": "bacon",
+  "name": "弗朗西斯·培根",
+  "name_original": "Francis Bacon",
+  "aliases": ["培根", "Bacon"],
+  "birth": "1561-01-22",
+  "death": "1626-04-09",
+  "nationality": "英国",
+  "era": "early-modern",
+  "schools": ["empiricism"],
+  "region": "british",
+  "intro": "弗朗西斯·培根（Francis Bacon，1561—1626），英国哲学家、法学家，近代经验主义和实验科学的先驱。他批判中世纪经院哲学沉溺于空洞的推理，提出「知识就是力量」——科学的目标不是玄思，而是通过观察和实验来掌控自然、改善人类生活。他诊断了四种阻碍真知的「假相」，并设计了归纳法作为替代亚里士多德三段论的新方法。",
+  "main_ideas": [
+    {
+      "id": "bacon-idols",
+      "term": "四假相说",
+      "term_original": "Idola",
+      "summary": "培根诊断了四种阻碍人类获得真知的「假相」：种族假相（人性的普遍偏见）、洞穴假相（个人教养和习惯的局限）、市场假相（语言的含混和误用）、剧场假相（盲目接受权威哲学体系）。清除这些假相是科学思维的前提。"
+    },
+    {
+      "id": "bacon-induction",
+      "term": "归纳法",
+      "summary": "亚里士多德的三段论只能整理已有的知识，不能发现新知识。真正的科学方法是从观察和实验出发，收集大量事实材料，通过排除法和比较法逐步上升到普遍原理——这是近代实验科学的方法论奠基。"
+    }
+  ],
+  "representative_works": [
+    { "id": "novum-organum", "title": "新工具", "relation": "primary" }
+  ]
+}

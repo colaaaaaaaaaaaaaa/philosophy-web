@@ -1,0 +1,33 @@
+{
+  "id": "leibniz",
+  "name": "戈特弗里德·莱布尼茨",
+  "name_original": "Gottfried Wilhelm Leibniz",
+  "aliases": [
+    "莱布尼茨",
+    "Leibniz"
+  ],
+  "birth": "1646-07-01",
+  "death": "1716-11-14",
+  "nationality": "德国",
+  "era": "early-modern",
+  "schools": [
+    "rationalism"
+  ],
+  "region": "german",
+  "intro": "戈特弗里德·莱布尼茨（Leibniz，1646—1716），德国哲学家、数学家，与牛顿各自独立发明了微积分。他提出「单子论」——世界由无数不可分割的精神实体「单子」构成，每个单子像一面镜子反映整个宇宙。他还提出了著名的「乐观主义」论证：在所有可能世界中，上帝选择了最好的那一个，我们所处的就是最好的世界。",
+  "main_ideas": [
+    {
+      "id": "leibniz-monad",
+      "term": "单子论",
+      "term_original": "Monadology",
+      "summary": "世界的基本单位不是原子，而是「单子」——不可分割、没有窗户的精神实体。每个单子都按内在原则运行，但上帝预先设定了所有单子之间的和谐，这就是「前定和谐」。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "monadology",
+      "title": "单子论",
+      "relation": "primary"
+    }
+  ]
+}

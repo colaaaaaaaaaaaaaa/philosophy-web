@@ -1,0 +1,38 @@
+{
+  "id": "zhu-xi",
+  "name": "朱熹",
+  "name_original": "Zhu Xi",
+  "aliases": [
+    "朱元晦",
+    "朱子"
+  ],
+  "birth": "1130",
+  "death": "1200",
+  "nationality": "中国（南宋）",
+  "era": "medieval",
+  "schools": [
+    "neo-confucianism",
+    "rationalism"
+  ],
+  "region": "chinese",
+  "intro": "朱熹（1130—1200），南宋理学家，宋明理学的集大成者。他将儒家经典重新整理为《四书》，其《四书章句集注》成为此后六百年科举考试的标准教材。朱熹提出「理」是万物的本原和规律，「格物致知」是认识理的方法。他的哲学融合了儒家的伦理、道家的宇宙论和佛学的思辨。",
+  "main_ideas": [
+    {
+      "id": "zhuxi-li-qi",
+      "term": "理与气",
+      "summary": "理是万物的本原和规律（形而上），气是构成万物的材料（形而下）。理在气先，但理气不离。每一事物都有其理，格物就是穷究事物之理。"
+    },
+    {
+      "id": "zhuxi-gewu",
+      "term": "格物致知",
+      "summary": "通过研究事物来获得知识。朱熹主张「今日格一物，明日格一物」，积累到一定量就会豁然贯通，理解万事万物共同的理。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "collected-commentaries",
+      "title": "四书章句集注",
+      "relation": "primary"
+    }
+  ]
+}

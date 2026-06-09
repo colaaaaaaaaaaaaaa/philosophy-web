@@ -1,0 +1,17 @@
+{
+  "id": "meditations",
+  "title": "第一哲学沉思集",
+  "title_original": "Meditationes de Prima Philosophia",
+  "author_id": "descartes",
+  "year": 1641,
+  "type": "book",
+  "summary": "笛卡尔最重要的哲学著作。用六天的沉思，从彻底怀疑出发——怀疑感官、怀疑数学、怀疑一切——直到发现「我思故我在」这个不可动摇的支点，再由此推导出上帝和外部世界的存在。",
+  "key_themes": [
+    "怀疑",
+    "我思",
+    "上帝",
+    "身心二元",
+    "确定性"
+  ],
+  "excerpts": []
+}

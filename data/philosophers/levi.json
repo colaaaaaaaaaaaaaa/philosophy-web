@@ -1,0 +1,29 @@
+{
+  "id": "levi",
+  "name": "普里莫·莱维",
+  "name_original": "Primo Levi",
+  "birth": "1919",
+  "death": "1987",
+  "nationality": "意大利",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "italian",
+  "type": "writer",
+  "intro": "奥斯维辛的幸存者，以化学家的精确和诗人的灵魂记录了人类文明最黑暗的篇章。",
+  "main_ideas": [
+    {
+      "id": "levi-theme",
+      "term": "大屠杀",
+      "summary": "核心主题：大屠杀、记忆、人性、科学、证词"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "if-this-is-a-man",
+      "title": "如果这是一个人",
+      "relation": "primary"
+    }
+  ]
+}

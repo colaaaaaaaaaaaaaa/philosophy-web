@@ -1,0 +1,29 @@
+{
+  "id": "melville",
+  "name": "赫尔曼·梅尔维尔",
+  "name_original": "Herman Melville",
+  "birth": "1819",
+  "death": "1891",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "《白鲸》是美国文学中最伟大的小说之一，对善恶和执念的史诗性探索。",
+  "main_ideas": [
+    {
+      "id": "melville-theme",
+      "term": "执念",
+      "summary": "核心主题：执念、大海、善恶、命运"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "moby-dick",
+      "title": "白鲸",
+      "relation": "primary"
+    }
+  ]
+}

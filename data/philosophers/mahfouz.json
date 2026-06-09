@@ -1,0 +1,29 @@
+{
+  "id": "mahfouz",
+  "name": "纳吉布·马哈福兹",
+  "name_original": "Naguib Mahfouz",
+  "birth": "1911",
+  "death": "2006",
+  "nationality": "埃及",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "egyptian",
+  "type": "writer",
+  "intro": "阿拉伯世界唯一的诺贝尔文学奖得主，以开罗为舞台书写了现代埃及的灵魂。",
+  "main_ideas": [
+    {
+      "id": "mahfouz-theme",
+      "term": "开罗",
+      "summary": "核心主题：开罗、传统、现代、阿拉伯"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "cairo-trilogy",
+      "title": "开罗三部曲",
+      "relation": "primary"
+    }
+  ]
+}

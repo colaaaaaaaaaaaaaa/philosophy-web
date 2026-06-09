@@ -1,0 +1,32 @@
+{
+  "id": "montesquieu",
+  "name": "孟德斯鸠",
+  "name_original": "Montesquieu",
+  "aliases": [
+    "孟德斯鸠",
+    "Montesquieu"
+  ],
+  "birth": "1689-01-18",
+  "death": "1755-02-10",
+  "nationality": "法国",
+  "era": "early-modern",
+  "schools": [
+    "social-contract"
+  ],
+  "region": "french",
+  "intro": "孟德斯鸠（Montesquieu，1689—1755），法国启蒙思想家。他在《论法的精神》中提出「三权分立」——立法、行政、司法三种权力必须分开，互相制衡，才能防止暴政。这一理论成为现代民主制度的基石。",
+  "main_ideas": [
+    {
+      "id": "montesquieu-separation-of-powers",
+      "term": "三权分立",
+      "summary": "当立法权和行政权集中在同一个人或同一个机构手中，自由就不存在了。同样，如果司法权不与立法权和行政权分开，自由也不存在。权力必须分开并互相制衡。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "spirit-of-the-laws",
+      "title": "论法的精神",
+      "relation": "primary"
+    }
+  ]
+}

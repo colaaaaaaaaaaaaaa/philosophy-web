@@ -1,0 +1,29 @@
+{
+  "id": "munro",
+  "name": "艾丽丝·门罗",
+  "name_original": "Alice Munro",
+  "birth": "1931",
+  "death": "2024",
+  "nationality": "加拿大",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "canadian",
+  "type": "writer",
+  "intro": "当代短篇小说的大师，诺贝尔奖得主，以精确到每一个词的克制写出了人生的复杂性。",
+  "main_ideas": [
+    {
+      "id": "munro-theme",
+      "term": "女性",
+      "summary": "核心主题：女性、小镇、时间、秘密、加拿大"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "dear-life",
+      "title": "亲爱的生活",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "lu-xun",
+  "name": "鲁迅",
+  "name_original": "Lu Xun",
+  "birth": "1881",
+  "death": "1936",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "鲁迅（1881—1936），中国现代文学的奠基人。他弃医从文，因为意识到中国人的病不在身体，而在灵魂。他用最锋利的笔解剖了国民性——阿Q的精神胜利法、狂人看到的'吃人'、祥林嫂的悲剧——一百年后读来依然刺痛。他一生都在呐喊，尽管很多时候感到绝望，但他从来没有放下手中的笔。",
+  "main_ideas": [
+    {
+      "id": "lu-xun-theme",
+      "term": "国民性",
+      "summary": "核心主题：国民性、启蒙、呐喊、绝望、希望"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "call-to-arms",
+      "title": "呐喊",
+      "relation": "primary"
+    },
+    {
+      "id": "wild-grass",
+      "title": "野草",
+      "relation": "secondary"
+    }
+  ]
+}

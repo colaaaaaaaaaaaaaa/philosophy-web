@@ -1,0 +1,29 @@
+{
+  "id": "pessoa",
+  "name": "费尔南多·佩索阿",
+  "name_original": "Fernando Pessoa",
+  "birth": "1888",
+  "death": "1935",
+  "nationality": "葡萄牙",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "portuguese",
+  "type": "writer",
+  "intro": "葡萄牙最伟大的现代诗人，一生创造了数十个异名者，每个都有不同的风格和世界观。",
+  "main_ideas": [
+    {
+      "id": "pessoa-theme",
+      "term": "自我",
+      "summary": "核心主题：自我、多重性、存在、异名"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-book-of-disquiet",
+      "title": "惶然录",
+      "relation": "primary"
+    }
+  ]
+}

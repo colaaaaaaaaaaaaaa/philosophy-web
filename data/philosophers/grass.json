@@ -1,0 +1,29 @@
+{
+  "id": "grass",
+  "name": "君特·格拉斯",
+  "name_original": "Günter Grass",
+  "birth": "1927",
+  "death": "2015",
+  "nationality": "德国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "german",
+  "type": "writer",
+  "intro": "诺贝尔奖得主，《铁皮鼓》以荒诞和讽刺重新审视了德国历史。",
+  "main_ideas": [
+    {
+      "id": "grass-theme",
+      "term": "德国",
+      "summary": "核心主题：德国、历史、罪责、荒诞"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-tin-drum",
+      "title": "铁皮鼓",
+      "relation": "primary"
+    }
+  ]
+}

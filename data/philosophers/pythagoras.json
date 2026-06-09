@@ -1,0 +1,32 @@
+{
+  "id": "pythagoras",
+  "name": "毕达哥拉斯",
+  "name_original": "Pythagoras of Samos",
+  "aliases": [
+    "毕达哥拉斯",
+    "Pythagoras"
+  ],
+  "birth": "约前570",
+  "death": "约前497",
+  "nationality": "古希腊（萨摩斯岛）",
+  "era": "axial-age",
+  "schools": [
+    "natural-philosophy",
+    "rationalism"
+  ],
+  "region": "greek",
+  "intro": "毕达哥拉斯（Pythagoras，约前570—前497），古希腊哲学家和数学家。他因不满萨摩斯岛的政治环境而迁居意大利南部的克罗顿，在那里建立了集哲学、数学与宗教于一体的学派。毕达哥拉斯学派发现了音程与数字比例的关系——弦长一半音高八度（2:1的比例）——由此提出「万物皆数」的革命性观点。他们区分了三种生活：牟利者、求名者和沉思者，认为哲学家的沉思生活是最高境界。",
+  "main_ideas": [
+    {
+      "id": "pythagoras-number",
+      "term": "万物皆数",
+      "summary": "毕达哥拉斯学派认为数是万物的本原——不只是抽象符号，而是构成万物的实体。不同的数对应不同的几何形状（三角形数、正方形数），宇宙的秩序就是数的和谐。"
+    },
+    {
+      "id": "pythagoras-harmony",
+      "term": "和谐与比例",
+      "summary": "宇宙的本质是对立面的和谐——限定与无限定、奇与偶、一与多。音乐中弦长比例的发现让毕达哥拉斯相信，同样的数学法则贯穿于天体运行、医学健康和灵魂净化之中。"
+    }
+  ],
+  "representative_works": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "lord-of-the-rings",
+  "title": "指环王",
+  "title_original": "The Lord of the Rings",
+  "author_id": "tolkien",
+  "year": 1954,
+  "type": "book",
+  "summary": "霍比特人弗罗多肩负摧毁至尊魔戒的使命，踏上穿越中土世界的旅程。宏大如创世神话。",
+  "key_themes": [
+    "神话",
+    "善恶",
+    "权力",
+    "友谊",
+    "牺牲"
+  ],
+  "excerpts": []
+}

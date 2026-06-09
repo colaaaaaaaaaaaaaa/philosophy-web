@@ -1,0 +1,768 @@
+[
+  {
+    "text": "未经审视的人生不值得过。",
+    "author": "苏格拉底",
+    "author_id": "socrates",
+    "work": "申辩篇"
+  },
+  {
+    "text": "我只知道一件事，那就是我一无所知。",
+    "author": "苏格拉底",
+    "author_id": "socrates"
+  },
+  {
+    "text": "认识你自己。",
+    "author": "苏格拉底",
+    "author_id": "socrates"
+  },
+  {
+    "text": "凡是伟大的，都必定会带来争议。",
+    "author": "柏拉图",
+    "author_id": "plato",
+    "work": "理想国"
+  },
+  {
+    "text": "洞穴里的人只能看到墙上的影子，却以为那就是真实。",
+    "author": "柏拉图",
+    "author_id": "plato",
+    "work": "理想国"
+  },
+  {
+    "text": "人是万物的尺度。",
+    "author": "普罗泰戈拉"
+  },
+  {
+    "text": "人不能两次踏进同一条河流。",
+    "author": "赫拉克利特"
+  },
+  {
+    "text": "幸福是灵魂合乎德性的活动。",
+    "author": "亚里士多德",
+    "author_id": "aristotle",
+    "work": "尼各马可伦理学"
+  },
+  {
+    "text": "我们是我们反复做的事。因此，卓越不是一种行为，而是一种习惯。",
+    "author": "亚里士多德",
+    "author_id": "aristotle"
+  },
+  {
+    "text": "教育的根是苦的，但果实是甜的。",
+    "author": "亚里士多德",
+    "author_id": "aristotle"
+  },
+  {
+    "text": "不要为明天忧虑，因为明天自有明天的忧虑。",
+    "author": "奥古斯丁",
+    "author_id": "augustine"
+  },
+  {
+    "text": "时间是什么？没人问我时，我知道；有人问我时，我却不知道了。",
+    "author": "奥古斯丁",
+    "author_id": "augustine",
+    "work": "忏悔录"
+  },
+  {
+    "text": "万物在哭泣中被造。",
+    "author": "普罗提诺",
+    "author_id": "plotinus"
+  },
+  {
+    "text": "因为荒谬，所以信仰。",
+    "author": "德尔图良"
+  },
+  {
+    "text": "我思故我在。",
+    "author": "笛卡尔",
+    "author_id": "descartes",
+    "work": "谈谈方法"
+  },
+  {
+    "text": "读好书，就像在和历史上最优秀的人对话。",
+    "author": "笛卡尔",
+    "author_id": "descartes"
+  },
+  {
+    "text": "知识就是力量。",
+    "author": "培根",
+    "author_id": "bacon"
+  },
+  {
+    "text": "适度的愉悦，是所有快乐中最纯粹的。",
+    "author": "培根",
+    "author_id": "bacon"
+  },
+  {
+    "text": "人生而自由，却无往不在枷锁之中。",
+    "author": "卢梭",
+    "author_id": "rousseau",
+    "work": "社会契约论"
+  },
+  {
+    "text": "人是生而自由的，但到处都受到束缚。",
+    "author": "卢梭",
+    "author_id": "rousseau"
+  },
+  {
+    "text": "我不同意你的观点，但我誓死捍卫你说话的权利。",
+    "author": "伏尔泰",
+    "author_id": "voltaire"
+  },
+  {
+    "text": "两件东西让我心中充满永远新鲜、与日俱增的惊奇与敬畏：头顶的星空和心中的道德法则。",
+    "author": "康德",
+    "author_id": "kant",
+    "work": "实践理性批判"
+  },
+  {
+    "text": "敢于认知！要有勇气运用你自己的理智。",
+    "author": "康德",
+    "author_id": "kant"
+  },
+  {
+    "text": "存在即被感知。",
+    "author": "贝克莱",
+    "author_id": "berkeley"
+  },
+  {
+    "text": "人的心灵是一块白板，所有的知识都来自经验。",
+    "author": "洛克",
+    "author_id": "locke"
+  },
+  {
+    "text": "理性是且只应当是激情的奴隶。",
+    "author": "休谟",
+    "author_id": "hume"
+  },
+  {
+    "text": "从'是'推不出'应当'。",
+    "author": "休谟",
+    "author_id": "hume"
+  },
+  {
+    "text": "神即自然。",
+    "author": "斯宾诺莎",
+    "author_id": "spinoza"
+  },
+  {
+    "text": "自由是对必然的认识。",
+    "author": "斯宾诺莎",
+    "author_id": "spinoza"
+  },
+  {
+    "text": "我们生活在所有可能世界中最好的那一个。",
+    "author": "莱布尼茨",
+    "author_id": "leibniz"
+  },
+  {
+    "text": "人不过是一根芦苇，自然界中最脆弱的东西，但他是一根会思想的芦苇。",
+    "author": "帕斯卡"
+  },
+  {
+    "text": "凡是现实的都是合理的，凡是合理的都是现实的。",
+    "author": "黑格尔",
+    "author_id": "hegel"
+  },
+  {
+    "text": "密涅瓦的猫头鹰只在黄昏起飞。",
+    "author": "黑格尔",
+    "author_id": "hegel"
+  },
+  {
+    "text": "人生就像钟摆，在痛苦和无聊之间来回摆动。",
+    "author": "叔本华",
+    "author_id": "schopenhauer"
+  },
+  {
+    "text": "人可以做他想做的，却不能要他想要的。",
+    "author": "叔本华",
+    "author_id": "schopenhauer"
+  },
+  {
+    "text": "上帝已死。",
+    "author": "尼采",
+    "author_id": "nietzsche"
+  },
+  {
+    "text": "杀不死我的，使我更强大。",
+    "author": "尼采",
+    "author_id": "nietzsche"
+  },
+  {
+    "text": "当你凝视深渊时，深渊也在凝视你。",
+    "author": "尼采",
+    "author_id": "nietzsche"
+  },
+  {
+    "text": "人是一根绳索，架在动物与超人之间。",
+    "author": "尼采",
+    "author_id": "nietzsche"
+  },
+  {
+    "text": "那些听不见音乐的人以为跳舞的人都疯了。",
+    "author": "尼采",
+    "author_id": "nietzsche"
+  },
+  {
+    "text": "焦虑是自由的眩晕。",
+    "author": "克尔凯郭尔",
+    "author_id": "kierkegaard"
+  },
+  {
+    "text": "信仰的跳跃——在没有任何客观保证的情况下纵身一跃。",
+    "author": "克尔凯郭尔",
+    "author_id": "kierkegaard"
+  },
+  {
+    "text": "哲学家们只是用不同的方式解释世界，问题在于改变世界。",
+    "author": "马克思",
+    "author_id": "marx"
+  },
+  {
+    "text": "宗教是人民的鸦片。",
+    "author": "马克思",
+    "author_id": "marx"
+  },
+  {
+    "text": "做一个不满足的苏格拉底，比做一个满足的傻瓜更好。",
+    "author": "密尔",
+    "author_id": "mill"
+  },
+  {
+    "text": "最大多数人的最大幸福，是衡量对错的尺度。",
+    "author": "边沁",
+    "author_id": "bentham"
+  },
+  {
+    "text": "所有人对所有人的战争。",
+    "author": "霍布斯",
+    "author_id": "hobbes",
+    "work": "利维坦"
+  },
+  {
+    "text": "存在先于本质。",
+    "author": "萨特",
+    "author_id": "sartre"
+  },
+  {
+    "text": "人被判决为自由的。",
+    "author": "萨特",
+    "author_id": "sartre"
+  },
+  {
+    "text": "他人即地狱。",
+    "author": "萨特",
+    "author_id": "sartre"
+  },
+  {
+    "text": "重要的不是治愈，而是带着病痛活下去。",
+    "author": "加缪",
+    "author_id": "camus"
+  },
+  {
+    "text": "应当想象西西弗斯是幸福的。",
+    "author": "加缪",
+    "author_id": "camus",
+    "work": "西西弗斯神话"
+  },
+  {
+    "text": "真正严肃的哲学问题只有一个，那就是自杀。",
+    "author": "加缪",
+    "author_id": "camus",
+    "work": "西西弗斯神话"
+  },
+  {
+    "text": "在隆冬，我终于知道，我身上有一个不可战胜的夏天。",
+    "author": "加缪",
+    "author_id": "camus"
+  },
+  {
+    "text": "语言的边界就是世界的边界。",
+    "author": "维特根斯坦",
+    "author_id": "wittgenstein",
+    "work": "逻辑哲学论"
+  },
+  {
+    "text": "对于不可说的东西，必须保持沉默。",
+    "author": "维特根斯坦",
+    "author_id": "wittgenstein",
+    "work": "逻辑哲学论"
+  },
+  {
+    "text": "意义即使用。",
+    "author": "维特根斯坦",
+    "author_id": "wittgenstein",
+    "work": "哲学研究"
+  },
+  {
+    "text": "回到事物本身。",
+    "author": "胡塞尔",
+    "author_id": "husserl"
+  },
+  {
+    "text": "人是向死而生的存在。",
+    "author": "海德格尔",
+    "author_id": "heidegger",
+    "work": "存在与时间"
+  },
+  {
+    "text": "语言是存在的家。",
+    "author": "海德格尔",
+    "author_id": "heidegger"
+  },
+  {
+    "text": "任何存在的事物，只要能被记录在书本上，就不存在了。",
+    "author": "福柯",
+    "author_id": "foucault"
+  },
+  {
+    "text": "权力不是被占有的，而是被行使的。",
+    "author": "福柯",
+    "author_id": "foucault"
+  },
+  {
+    "text": "书写是中心的缺席。",
+    "author": "德里达",
+    "author_id": "derrida"
+  },
+  {
+    "text": "哲学的价值很大程度上在于它的不确定性。",
+    "author": "罗素",
+    "author_id": "russell"
+  },
+  {
+    "text": "宁愿痛苦，不要麻木。",
+    "author": "罗素",
+    "author_id": "russell"
+  },
+  {
+    "text": "己所不欲，勿施于人。",
+    "author": "孔子",
+    "author_id": "confucius",
+    "work": "论语"
+  },
+  {
+    "text": "学而时习之，不亦说乎。",
+    "author": "孔子",
+    "author_id": "confucius"
+  },
+  {
+    "text": "知之为知之，不知为不知，是知也。",
+    "author": "孔子",
+    "author_id": "confucius"
+  },
+  {
+    "text": "道可道，非常道。",
+    "author": "老子",
+    "author_id": "laozi",
+    "work": "道德经"
+  },
+  {
+    "text": "上善若水。水善利万物而不争。",
+    "author": "老子",
+    "author_id": "laozi",
+    "work": "道德经"
+  },
+  {
+    "text": "天地不仁，以万物为刍狗。",
+    "author": "老子",
+    "author_id": "laozi",
+    "work": "道德经"
+  },
+  {
+    "text": "天下莫柔弱于水，而攻坚强者莫之能胜。",
+    "author": "老子",
+    "author_id": "laozi"
+  },
+  {
+    "text": "子非鱼，安知鱼之乐。",
+    "author": "庄子",
+    "author_id": "zhuangzi"
+  },
+  {
+    "text": "不知周之梦为蝴蝶与，蝴蝶之梦为周与。",
+    "author": "庄子",
+    "author_id": "zhuangzi"
+  },
+  {
+    "text": "吾生也有涯，而知也无涯。",
+    "author": "庄子",
+    "author_id": "zhuangzi"
+  },
+  {
+    "text": "民为贵，社稷次之，君为轻。",
+    "author": "孟子",
+    "author_id": "mencius"
+  },
+  {
+    "text": "尽信书，则不如无书。",
+    "author": "孟子",
+    "author_id": "mencius"
+  },
+  {
+    "text": "知行合一。",
+    "author": "王阳明",
+    "author_id": "wang-yangming"
+  },
+  {
+    "text": "心外无物，心外无理。",
+    "author": "王阳明",
+    "author_id": "wang-yangming"
+  },
+  {
+    "text": "格物致知。",
+    "author": "朱熹",
+    "author_id": "zhu-xi"
+  },
+  {
+    "text": "色即是空，空即是色。",
+    "author": "佛陀",
+    "author_id": "buddha"
+  },
+  {
+    "text": "一切有为法，如梦幻泡影，如露亦如电，应作如是观。",
+    "author": "佛陀",
+    "author_id": "buddha"
+  },
+  {
+    "text": "生存还是毁灭，这是一个值得思考的问题。",
+    "author": "莎士比亚",
+    "author_id": "shakespeare",
+    "work": "哈姆雷特"
+  },
+  {
+    "text": "世界是一个舞台，所有的男男女女不过是其中的演员。",
+    "author": "莎士比亚",
+    "author_id": "shakespeare"
+  },
+  {
+    "text": "爱所有人，信任少数人，不负任何人。",
+    "author": "莎士比亚",
+    "author_id": "shakespeare"
+  },
+  {
+    "text": "堂吉诃德不是疯子，他只是拒绝接受世界的平庸。",
+    "author": "塞万提斯",
+    "author_id": "cervantes"
+  },
+  {
+    "text": "今天，妈妈死了。也许是在昨天，我搞不清。",
+    "author": "加缪",
+    "author_id": "camus",
+    "work": "局外人"
+  },
+  {
+    "text": "一个人只要学会了读书，就永远不会再孤独了。",
+    "author": "雨果",
+    "author_id": "hugo"
+  },
+  {
+    "text": "人生最大的幸福，就是确信有人爱我们。",
+    "author": "雨果",
+    "author_id": "hugo"
+  },
+  {
+    "text": "包法利夫人就是我。",
+    "author": "福楼拜",
+    "author_id": "flaubert"
+  },
+  {
+    "text": "幸福的家庭都是相似的，不幸的家庭各有各的不幸。",
+    "author": "托尔斯泰",
+    "author_id": "tolstoy",
+    "work": "安娜·卡列尼娜"
+  },
+  {
+    "text": "人不是因为美丽才可爱，而是因为可爱才美丽。",
+    "author": "托尔斯泰",
+    "author_id": "tolstoy"
+  },
+  {
+    "text": "我们这一生，既非人们想的那么好，也非那么坏。",
+    "author": "莫泊桑"
+  },
+  {
+    "text": "美是可怕的，也是可怕的——因为它是不可知的。",
+    "author": "陀思妥耶夫斯基",
+    "author_id": "dostoevsky"
+  },
+  {
+    "text": "如果没有上帝，一切都被允许。",
+    "author": "陀思妥耶夫斯基",
+    "author_id": "dostoevsky",
+    "work": "卡拉马佐夫兄弟"
+  },
+  {
+    "text": "美将拯救世界。",
+    "author": "陀思妥耶夫斯基",
+    "author_id": "dostoevsky"
+  },
+  {
+    "text": "人可以被毁灭，但不能被打败。",
+    "author": "海明威",
+    "author_id": "hemingway",
+    "work": "老人与海"
+  },
+  {
+    "text": "这个世界是一个美好的地方，值得为它奋斗。",
+    "author": "海明威",
+    "author_id": "hemingway"
+  },
+  {
+    "text": "我们继续奋力向前，逆水行舟，被不断地向后推，推向过去。",
+    "author": "菲茨杰拉德",
+    "author_id": "fitzgerald",
+    "work": "了不起的盖茨比"
+  },
+  {
+    "text": "不要在孤独中死去——如果你有故事要讲。",
+    "author": "马尔克斯",
+    "author_id": "marquez"
+  },
+  {
+    "text": "生命中真正重要的不是你遭遇了什么，而是你记住了哪些事，又是如何铭记的。",
+    "author": "马尔克斯",
+    "author_id": "marquez"
+  },
+  {
+    "text": "无论走到哪里，都应该记住，过去都是假的。",
+    "author": "马尔克斯",
+    "author_id": "marquez",
+    "work": "百年孤独"
+  },
+  {
+    "text": "我从来不为了文学以外的东西写作。",
+    "author": "博尔赫斯",
+    "author_id": "borges"
+  },
+  {
+    "text": "天堂就应该是图书馆的样子。",
+    "author": "博尔赫斯",
+    "author_id": "borges"
+  },
+  {
+    "text": "满纸荒唐言，一把辛酸泪。都云作者痴，谁解其中味。",
+    "author": "曹雪芹",
+    "author_id": "cao-xueqin",
+    "work": "红楼梦"
+  },
+  {
+    "text": "其实地上本没有路，走的人多了，也便成了路。",
+    "author": "鲁迅",
+    "author_id": "lu-xun"
+  },
+  {
+    "text": "沉默啊，沉默啊！不在沉默中爆发，就在沉默中灭亡。",
+    "author": "鲁迅",
+    "author_id": "lu-xun"
+  },
+  {
+    "text": "哀其不幸，怒其不争。",
+    "author": "鲁迅",
+    "author_id": "lu-xun"
+  },
+  {
+    "text": "世界上最痛苦的三角恋是：我爱食物，但食物不爱我。",
+    "author": "萧伯纳"
+  },
+  {
+    "text": "人生有两个悲剧：一个是心愿无法达成，另一个是达成了。",
+    "author": "萧伯纳"
+  },
+  {
+    "text": "我们都在阴沟里，但总有人在仰望星空。",
+    "author": "王尔德",
+    "author_id": "wilde"
+  },
+  {
+    "text": "做你自己吧，因为别人已经有人做了。",
+    "author": "王尔德",
+    "author_id": "wilde"
+  },
+  {
+    "text": "如果你想要彩虹，你就得忍受雨。",
+    "author": "D.H. 劳伦斯",
+    "author_id": "lawrence"
+  },
+  {
+    "text": "一个人的实质，不在于他向你显露的那一面，而在于他所不能向你显露的那一面。",
+    "author": "纪伯伦"
+  },
+  {
+    "text": "如果你因为失去了太阳而流泪，那么你也将失去群星了。",
+    "author": "泰戈尔"
+  },
+  {
+    "text": "世界以痛吻我，要我报之以歌。",
+    "author": "泰戈尔"
+  },
+  {
+    "text": "穿过县界长长的隧道，便是雪国。",
+    "author": "川端康成",
+    "author_id": "kawabata",
+    "work": "雪国"
+  },
+  {
+    "text": "等待戈多。戈多始终没有来。",
+    "author": "贝克特",
+    "author_id": "beckett",
+    "work": "等待戈多"
+  },
+  {
+    "text": "老大哥在看着你。",
+    "author": "奥威尔",
+    "author_id": "orwell",
+    "work": "1984"
+  },
+  {
+    "text": "所有动物一律平等，但有些动物比其他动物更加平等。",
+    "author": "奥威尔",
+    "author_id": "orwell",
+    "work": "动物庄园"
+  },
+  {
+    "text": "战争即和平，自由即奴役，无知即力量。",
+    "author": "奥威尔",
+    "author_id": "orwell",
+    "work": "1984"
+  },
+  {
+    "text": "人是唯一会脸红的动物，也是唯一需要脸红的动物。",
+    "author": "马克·吐温",
+    "author_id": "twain"
+  },
+  {
+    "text": "永远不要让学校干扰你的教育。",
+    "author": "马克·吐温",
+    "author_id": "twain"
+  },
+  {
+    "text": "你若要喜爱你自己的价值，你就得给世界创造价值。",
+    "author": "歌德",
+    "author_id": "goethe"
+  },
+  {
+    "text": "知道是不够的；我们必须运用。愿意是不够的；我们必须行动。",
+    "author": "歌德",
+    "author_id": "goethe"
+  },
+  {
+    "text": "我们热爱的事物定义了我们。",
+    "author": "歌德",
+    "author_id": "goethe"
+  },
+  {
+    "text": "对一个作家而言，最大的奖赏不是赞誉，而是被阅读。",
+    "author": "卡夫卡",
+    "author_id": "kafka"
+  },
+  {
+    "text": "一本书，必须是一把能劈开我们心中冰封的海洋的斧子。",
+    "author": "卡夫卡",
+    "author_id": "kafka"
+  },
+  {
+    "text": "通往真理的道路只有一条：嘲笑一切。",
+    "author": "卡夫卡",
+    "author_id": "kafka"
+  },
+  {
+    "text": "真正的发现之旅不在于寻找新风景，而在于拥有新的眼睛。",
+    "author": "普鲁斯特",
+    "author_id": "proust"
+  },
+  {
+    "text": "我们记忆最清晰的事情，恰恰是最应该被忘记的。",
+    "author": "伍尔夫",
+    "author_id": "woolf"
+  },
+  {
+    "text": "一个女人如果要写小说，她必须有钱和一间自己的房间。",
+    "author": "伍尔夫",
+    "author_id": "woolf"
+  },
+  {
+    "text": "不去试图定义不可定义之物。",
+    "author": "贝克特",
+    "author_id": "beckett"
+  },
+  {
+    "text": "美不是一种需要，而是一种狂喜。",
+    "author": "纪伯伦"
+  },
+  {
+    "text": "你生来就是孤独的。",
+    "author": "里尔克",
+    "author_id": "rilke"
+  },
+  {
+    "text": "要有耐心对你心里尚未解决的一切……去爱问题本身。",
+    "author": "里尔克",
+    "author_id": "rilke",
+    "work": "给青年诗人的信"
+  },
+  {
+    "text": "雪落在所有的生者和死者身上。",
+    "author": "乔伊斯",
+    "author_id": "joyce",
+    "work": "都柏林人"
+  },
+  {
+    "text": "历史是一个我正试图从中醒来的噩梦。",
+    "author": "乔伊斯",
+    "author_id": "joyce"
+  },
+  {
+    "text": "没有什么比一个人的想象力更能约束他了。",
+    "author": "纳博科夫",
+    "author_id": "nabokov"
+  },
+  {
+    "text": "我辽阔广大，我包罗万象。",
+    "author": "惠特曼",
+    "author_id": "whitman",
+    "work": "草叶集"
+  },
+  {
+    "text": "希望是一个长着羽毛的东西，它栖息在灵魂里。",
+    "author": "狄金森",
+    "author_id": "dickinson"
+  },
+  {
+    "text": "不要温和地走进那个良夜。",
+    "author": "狄兰·托马斯"
+  },
+  {
+    "text": "回忆若能下酒，往事便可作一场宿醉。",
+    "author": "简媜"
+  },
+  {
+    "text": "人生若只如初见，何事秋风悲画扇。",
+    "author": "纳兰性德"
+  },
+  {
+    "text": "大江东去，浪淘尽，千古风流人物。",
+    "author": "苏轼",
+    "author_id": "su-shi"
+  },
+  {
+    "text": "人有悲欢离合，月有阴晴圆缺，此事古难全。",
+    "author": "苏轼",
+    "author_id": "su-shi"
+  },
+  {
+    "text": "一蓑烟雨任平生。",
+    "author": "苏轼",
+    "author_id": "su-shi"
+  },
+  {
+    "text": "举杯邀明月，对影成三人。",
+    "author": "李白",
+    "author_id": "li-bai"
+  },
+  {
+    "text": "天生我材必有用，千金散尽还复来。",
+    "author": "李白",
+    "author_id": "li-bai"
+  }
+]

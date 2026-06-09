@@ -1,0 +1,29 @@
+{
+  "id": "baudelaire",
+  "name": "波德莱尔",
+  "name_original": "Charles Baudelaire",
+  "birth": "1821",
+  "death": "1867",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "波德莱尔（Charles Baudelaire，1821—1867），现代主义诗歌的开创者。他从巴黎街头的腐尸、妓女和乞丐中提炼出前所未有的美——'你给了我泥土，我把它变成了黄金。'《恶之花》出版后他被法庭罚款，六首诗被禁——直到1949年才解禁。他用最难看的材料铸造了现代诗歌的基石。",
+  "main_ideas": [
+    {
+      "id": "baudelaire-theme",
+      "term": "美",
+      "summary": "核心主题：美、恶、都市、颓废、现代性"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "les-fleurs-du-mal",
+      "title": "恶之花",
+      "relation": "primary"
+    }
+  ]
+}

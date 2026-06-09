@@ -1,0 +1,34 @@
+{
+  "id": "orwell",
+  "name": "乔治·奥威尔",
+  "name_original": "George Orwell",
+  "birth": "1903",
+  "death": "1950",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "乔治·奥威尔（George Orwell，1903—1950），二十世纪最重要的政治作家。他为了体验贫困去巴黎的厨房洗盘子、在伦敦街头流浪；他在西班牙内战中颈部中弹；他在苏格兰偏远的朱拉岛上用肺结核的最后力气完成了《1984》。他四十六岁时去世——但他的警告'老大哥在看着你'在每一个时代都会找到新的回响。",
+  "main_ideas": [
+    {
+      "id": "orwell-theme",
+      "term": "极权",
+      "summary": "核心主题：极权、语言、自由、阶级、谎言"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "nineteen-eighty-four",
+      "title": "1984",
+      "relation": "primary"
+    },
+    {
+      "id": "animal-farm",
+      "title": "动物庄园",
+      "relation": "secondary"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rushdie",
+  "name": "萨尔曼·鲁西迪",
+  "name_original": "Salman Rushdie",
+  "birth": "1947",
+  "death": "",
+  "nationality": "英国/印度",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "魔幻现实主义与后殖民叙事的结合，《午夜之子》重新想象了印度的独立与分裂。",
+  "main_ideas": [
+    {
+      "id": "rushdie-theme",
+      "term": "后殖民",
+      "summary": "核心主题：后殖民、身份、魔幻、印度、流亡"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "midnights-children",
+      "title": "午夜之子",
+      "relation": "primary"
+    }
+  ]
+}

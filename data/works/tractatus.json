@@ -1,0 +1,17 @@
+{
+  "id": "tractatus",
+  "title": "逻辑哲学论",
+  "title_original": "Tractatus Logico-Philosophicus",
+  "author_id": "wittgenstein",
+  "year": 1921,
+  "type": "book",
+  "summary": "维特根斯坦早期哲学的代表作，全书由编号的短句构成，从「世界是事实的总和」开始层层推演，最终以「对于不可说的东西，必须保持沉默」结束。他宣称解决了所有哲学问题——然后放弃哲学去当了小学老师。十年后他回来推翻了自己的全部理论。",
+  "key_themes": [
+    "语言",
+    "世界",
+    "逻辑",
+    "可说/不可说",
+    "沉默"
+  ],
+  "excerpts": []
+}

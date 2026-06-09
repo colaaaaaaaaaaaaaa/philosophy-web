@@ -1,0 +1,34 @@
+{
+  "id": "berkeley",
+  "name": "乔治·贝克莱",
+  "name_original": "George Berkeley",
+  "aliases": [
+    "贝克莱",
+    "Berkeley"
+  ],
+  "birth": "1685-03-12",
+  "death": "1753-01-14",
+  "nationality": "爱尔兰",
+  "era": "early-modern",
+  "schools": [
+    "empiricism",
+    "idealism"
+  ],
+  "region": "british",
+  "intro": "乔治·贝克莱（Berkeley，1685—1753），爱尔兰哲学家、主教。他把经验主义推向了一个惊人结论：物质不存在。我们感知到的只有观念，而观念只能存在于心灵中。「存在即被感知」——但万物的观念持续存在是因为它们被上帝的心灵持续感知。",
+  "main_ideas": [
+    {
+      "id": "berkeley-esse-est-percipi",
+      "term": "存在即被感知",
+      "term_original": "Esse est percipi",
+      "summary": "物质实体的存在是一个幻觉。我们以为有一个「桌子」独立于我们的感知而存在，但实际上只有颜色、硬度、形状这些可感知的性质。这些性质都是观念，观念只能存在于心灵中。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "principles-human-knowledge",
+      "title": "人类知识原理",
+      "relation": "primary"
+    }
+  ]
+}

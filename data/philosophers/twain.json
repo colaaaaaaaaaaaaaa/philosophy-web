@@ -1,0 +1,29 @@
+{
+  "id": "twain",
+  "name": "马克·吐温",
+  "name_original": "Mark Twain",
+  "birth": "1835",
+  "death": "1910",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "美国文学的奠基人之一，以幽默和犀利的笔触书写了美国河畔的童年和美国社会的不公。",
+  "main_ideas": [
+    {
+      "id": "twain-theme",
+      "term": "童年",
+      "summary": "核心主题：童年、自由、种族、美国、讽刺"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "huckleberry-finn",
+      "title": "哈克贝利·费恩历险记",
+      "relation": "primary"
+    }
+  ]
+}

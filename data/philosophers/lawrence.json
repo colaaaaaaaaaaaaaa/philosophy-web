@@ -1,0 +1,34 @@
+{
+  "id": "lawrence",
+  "name": "D.H. 劳伦斯",
+  "name_original": "D.H. Lawrence",
+  "birth": "1885",
+  "death": "1930",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "以大胆的情欲描写和工业文明批判著称。",
+  "main_ideas": [
+    {
+      "id": "lawrence-theme",
+      "term": "性",
+      "summary": "核心主题：性、自然、工业、关系"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "lady-chatterleys-lover",
+      "title": "查泰莱夫人的情人",
+      "relation": "primary"
+    },
+    {
+      "id": "sons-and-lovers",
+      "title": "儿子与情人",
+      "relation": "secondary"
+    }
+  ]
+}

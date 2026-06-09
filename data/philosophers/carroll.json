@@ -1,0 +1,29 @@
+{
+  "id": "carroll",
+  "name": "刘易斯·卡罗尔",
+  "name_original": "Lewis Carroll",
+  "birth": "1832",
+  "death": "1898",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "数学家和逻辑学家，却写出了世界上最疯狂、最美丽的两本儿童/成人童话。",
+  "main_ideas": [
+    {
+      "id": "carroll-theme",
+      "term": "荒诞",
+      "summary": "核心主题：荒诞、逻辑、梦境、童年、语言游戏"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "alice-in-wonderland",
+      "title": "爱丽丝漫游奇境",
+      "relation": "primary"
+    }
+  ]
+}

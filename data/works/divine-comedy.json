@@ -1,0 +1,17 @@
+{
+  "id": "divine-comedy",
+  "title": "神曲",
+  "title_original": "Divina Commedia",
+  "author_id": "dante",
+  "year": 1320,
+  "type": "book",
+  "summary": "但丁穿越地狱、炼狱和天堂的旅程。这不仅是中世纪神学的集大成，也是一个人对爱与救赎的终极追问。",
+  "key_themes": [
+    "地狱",
+    "天堂",
+    "救赎",
+    "爱",
+    "神学"
+  ],
+  "excerpts": []
+}

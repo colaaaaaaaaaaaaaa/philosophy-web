@@ -1,0 +1,50 @@
+{
+  "id": "kafka",
+  "name": "弗朗茨·卡夫卡",
+  "name_original": "Franz Kafka",
+  "aliases": [
+    "卡夫卡",
+    "Kafka"
+  ],
+  "birth": "1883-07-03",
+  "death": "1924-06-03",
+  "nationality": "奥匈帝国（捷克）",
+  "era": "literature",
+  "schools": [
+    "literature",
+    "existentialism"
+  ],
+  "region": "german",
+  "type": "writer",
+  "intro": "弗朗茨·卡夫卡（Franz Kafka，1883—1924），用德语写作的捷克犹太裔作家。他在布拉格一家保险公司做着小职员，业余在深夜的房间里写下那些令人窒息的噩梦——人变成甲虫、被莫名其妙的罪名逮捕、在官僚迷宫中永远等待。他临终嘱托好友烧毁所有手稿，好友没有照做——于是我们认识了卡夫卡，也认识了自己。",
+  "main_ideas": [
+    {
+      "id": "kafka-absurd",
+      "term": "卡夫卡式",
+      "term_original": "Kafkaesque",
+      "summary": "个体在一个庞大、冷漠、无法理解的官僚体系中挣扎，想寻求正义或答案却永远找不到——不是被拒绝，而是被无限拖延。"
+    },
+    {
+      "id": "kafka-guilt",
+      "term": "无名的罪",
+      "summary": "卡夫卡的主人公常常被指控犯了某种罪，却不知道自己到底做错了什么。这种无对象的负罪感——有罪却不知罪名——是现代人最深的焦虑。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-trial",
+      "title": "审判",
+      "relation": "primary"
+    },
+    {
+      "id": "the-metamorphosis",
+      "title": "变形记",
+      "relation": "primary"
+    },
+    {
+      "id": "the-castle",
+      "title": "城堡",
+      "relation": "secondary"
+    }
+  ]
+}

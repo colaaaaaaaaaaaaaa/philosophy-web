@@ -1,0 +1,17 @@
+{
+  "id": "begriffsschrift",
+  "title": "概念文字",
+  "title_original": "Begriffsschrift",
+  "author_id": "frege",
+  "year": 1879,
+  "type": "book",
+  "summary": "弗雷格在这本不到一百页的小书中发明了现代数理逻辑——谓词逻辑和量词理论。它标志着逻辑学自亚里士多德以来的第一次根本性革命，为罗素、维特根斯坦以及整个分析哲学传统奠定了技术基础。",
+  "key_themes": [
+    "逻辑",
+    "谓词",
+    "量词",
+    "推理",
+    "数学基础"
+  ],
+  "excerpts": []
+}

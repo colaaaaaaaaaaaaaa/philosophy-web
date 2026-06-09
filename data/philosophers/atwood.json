@@ -1,0 +1,29 @@
+{
+  "id": "atwood",
+  "name": "玛格丽特·阿特伍德",
+  "name_original": "Margaret Atwood",
+  "birth": "1939",
+  "death": "",
+  "nationality": "加拿大",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "canadian",
+  "type": "writer",
+  "intro": "加拿大最重要的小说家和诗人，以科幻外衣探讨性别、权力和生态的终极问题。",
+  "main_ideas": [
+    {
+      "id": "atwood-theme",
+      "term": "性别",
+      "summary": "核心主题：性别、权力、生态、反乌托邦、叙事"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-handmaids-tale",
+      "title": "使女的故事",
+      "relation": "primary"
+    }
+  ]
+}

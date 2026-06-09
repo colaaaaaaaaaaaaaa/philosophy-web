@@ -1,0 +1,29 @@
+{
+  "id": "eco",
+  "name": "翁贝托·艾柯",
+  "name_original": "Umberto Eco",
+  "birth": "1932",
+  "death": "2016",
+  "nationality": "意大利",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "italian",
+  "type": "writer",
+  "intro": "符号学家和小说家，《玫瑰的名字》让中世纪修道院变成了推理与哲学的迷宫。",
+  "main_ideas": [
+    {
+      "id": "eco-theme",
+      "term": "符号",
+      "summary": "核心主题：符号、知识、中世纪、迷宫、侦探"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-name-of-the-rose",
+      "title": "玫瑰的名字",
+      "relation": "primary"
+    }
+  ]
+}

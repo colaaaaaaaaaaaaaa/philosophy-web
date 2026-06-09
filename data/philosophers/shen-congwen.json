@@ -1,0 +1,29 @@
+{
+  "id": "shen-congwen",
+  "name": "沈从文",
+  "name_original": "Shen Congwen",
+  "birth": "1902",
+  "death": "1988",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "以湘西边城为背景，写出了中国最纯净、最忧伤的小说。",
+  "main_ideas": [
+    {
+      "id": "shen-congwen-theme",
+      "term": "乡土",
+      "summary": "核心主题：乡土、纯真、悲剧、湘西、人性"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "border-town",
+      "title": "边城",
+      "relation": "primary"
+    }
+  ]
+}

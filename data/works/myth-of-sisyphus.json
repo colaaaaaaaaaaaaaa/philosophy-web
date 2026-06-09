@@ -1,0 +1,33 @@
+{
+  "id": "myth-of-sisyphus",
+  "title": "西西弗斯神话",
+  "title_original": "Le Mythe de Sisyphe",
+  "author_id": "camus",
+  "year": 1942,
+  "type": "essay",
+  "summary": "《西西弗斯神话》是加缪最重要的哲学随笔，以希腊神话中西西弗斯被诸神惩罚永远推石上山的故事为隐喻，探讨了「自杀」这个哲学基本问题——在一个没有意义的世界里，人是否应该自杀？加缪的回答是：不。认识到世界的荒诞是第一步，但更关键的是在荒诞中保持清醒和反抗。",
+  "key_themes": ["荒诞", "自杀", "反抗", "自由", "幸福"],
+  "excerpts": [
+    {
+      "id": "sisyphus-opening",
+      "chapter": "荒诞与自杀",
+      "context": "全书开篇即抛出核心命题——自杀是唯一真正严肃的哲学问题。",
+      "text": "真正严肃的哲学问题只有一个，那就是自杀。判断人生是否值得活下去，这等于回答哲学的基本问题。所有其他的问题——世界是否有三维、精神有九种还是十二种范畴——都是次要的，都不过是游戏。",
+      "text_original": "Il n'y a qu'un problème philosophique vraiment sérieux : c'est le suicide. Juger que la vie vaut ou ne vaut pas la peine d'être vécue, c'est répondre à la question fondamentale de la philosophie.",
+      "highlight_sentences": [
+        "真正严肃的哲学问题只有一个，那就是自杀"
+      ]
+    },
+    {
+      "id": "sisyphus-ending",
+      "chapter": "西西弗斯神话",
+      "context": "全书最著名的结尾。西西弗斯的幸福不在于推石上山的结果，而在于他的行动本身——他看清了自己的命运，但仍然坚持向前。",
+      "text": "我把西西弗斯留在山脚下。人们总是看见他身上的重负。而西西弗斯却告诉我们，最高的虔诚是否认诸神并且搬掉石头。他也认为那是他的命运。他的岩石是他的事。同样，当荒诞的人审视自己的痛苦时，一切偶像都哑然失声。宇宙突然恢复寂静，无数微小的惊叹声便从大地升起。无意识的、隐秘的呼唤，各色人物的催促，都是必不可少的反面和胜利的代价。没有不带阴影的阳光，必须认识黑夜。荒诞的人说「是」，从此他的努力就再也停不下来了。如果说有一种个人的命运，就没有更高一等的命运。或者至少只有一种他认为是不可避免且可鄙的命运。至于其他，他知道自己才是他生命的主人。在这微妙时刻，人回望自己的人生，西西弗斯回到巨石旁。在那微小的枢轴上，他想起了那一系列与他自身命运相关的行动，这命运是他自己创造的，在他记忆的注视下融为一体，不久将由他的死亡封存。……我让西西弗斯留在山脚下！人们总会重新再见到他的重负。但西西弗斯教导我们以更高的忠诚否定诸神，举起巨石。他也认为，一切皆好。从此这个没有主宰的宇宙，在他看来，既不贫瘠，也不徒劳。石头的每一个原子，夜色弥漫的山峦的每一片矿岩，本身就形成一个世界。向着山顶的奋斗本身，就足以填满一个人的心灵。应当想象西西弗斯是幸福的。",
+      "text_original": "Je laisse Sisyphe au bas de la montagne ! On retrouve toujours son fardeau. Mais Sisyphe enseigne la fidélité supérieure qui nie les dieux et soulève les rochers. Lui aussi juge que tout est bien. Cet univers désormais sans maître ne lui paraît ni stérile ni futile. Chacun des grains de cette pierre, chaque éclat minéral de cette montagne pleine de nuit, à lui seul, forme un monde. La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. Il faut imaginer Sisyphe heureux.",
+      "highlight_sentences": [
+        "向着山顶的奋斗本身，就足以填满一个人的心灵",
+        "应当想象西西弗斯是幸福的"
+      ]
+    }
+  ]
+}

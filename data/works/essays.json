@@ -1,0 +1,16 @@
+{
+  "id": "essays",
+  "title": "随笔集",
+  "title_original": "Essais",
+  "author_id": "montaigne",
+  "year": 1580,
+  "type": "book",
+  "summary": "蒙田在乡间书斋中写下的散文集，以自我为对象、以怀疑为方法——'我知道什么？'",
+  "key_themes": [
+    "自我",
+    "怀疑",
+    "友谊",
+    "死亡"
+  ],
+  "excerpts": []
+}

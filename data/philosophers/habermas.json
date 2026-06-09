@@ -1,0 +1,31 @@
+{
+  "id": "habermas",
+  "name": "尤尔根·哈贝马斯",
+  "name_original": "Jürgen Habermas",
+  "aliases": [
+    "哈贝马斯",
+    "Habermas"
+  ],
+  "birth": "1929-06-18",
+  "nationality": "德国",
+  "era": "contemporary",
+  "schools": [
+    "critical-theory"
+  ],
+  "region": "german",
+  "intro": "尤尔根·哈贝马斯（Habermas，1929—），法兰克福学派第二代代表人物。他从阿多诺的悲观批判转向了建设性的「交往行为理论」——理想的社会不是通过暴力或金钱整合，而是通过自由平等的对话和论证。他的「公共领域」概念为现代民主讨论提供了理论基础。",
+  "main_ideas": [
+    {
+      "id": "habermas-communicative-action",
+      "term": "交往理性",
+      "summary": "理性不是孤独思考者的独白，而是人们在对话中通过论证达成共识的能力。理想的对话情境应当是：所有参与者都有平等机会发言，只服从「更好的论证的力量」，不受权力和金钱的干扰。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "communicative-action",
+      "title": "交往行为理论",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hemingway",
+  "name": "欧内斯特·海明威",
+  "name_original": "Ernest Hemingway",
+  "birth": "1899",
+  "death": "1961",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "欧内斯特·海明威（Ernest Hemingway，1899—1961），以最少的词语写出了最大的力量。他参加过一战、西班牙内战和二战，在巴黎做过穷记者，在古巴钓过马林鱼——他把自己活成了一个神话。他的'冰山理论'——只写露出水面的八分之一，让读者去感受水下那八分之七——改变了英语小说的写法。1961年，他像他父亲一样用猎枪结束了自己的生命。",
+  "main_ideas": [
+    {
+      "id": "hemingway-theme",
+      "term": "战争",
+      "summary": "核心主题：战争、勇气、失败、死亡、冰山理论"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-old-man-and-the-sea",
+      "title": "老人与海",
+      "relation": "primary"
+    },
+    {
+      "id": "the-sun-also-rises",
+      "title": "太阳照常升起",
+      "relation": "secondary"
+    }
+  ]
+}

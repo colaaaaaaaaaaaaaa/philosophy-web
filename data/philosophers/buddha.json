@@ -1,0 +1,32 @@
+{
+  "id": "buddha",
+  "name": "乔达摩·悉达多",
+  "name_original": "Siddhartha Gautama",
+  "aliases": [
+    "佛陀",
+    "释迦牟尼",
+    "Buddha"
+  ],
+  "birth": "约前563",
+  "death": "约前483",
+  "nationality": "古印度（迦毗罗卫）",
+  "era": "axial-age",
+  "schools": [
+    "buddhism"
+  ],
+  "region": "indian",
+  "intro": "乔达摩·悉达多（约前563—前483），古印度迦毗罗卫国的王子，29岁放弃王宫生活出家求道，35岁在菩提树下觉悟，被尊称为「佛陀」（觉悟者）。他发现了「四圣谛」和「八正道」，创立了佛教——不是信仰一个神，而是通过修行和智慧解脱痛苦。",
+  "main_ideas": [
+    {
+      "id": "buddha-four-noble-truths",
+      "term": "四圣谛",
+      "summary": "苦谛：人生充满痛苦；集谛：痛苦的根源是渴爱和执著；灭谛：消灭渴爱就能消灭痛苦；道谛：通过八正道可以到达痛苦的止息。"
+    },
+    {
+      "id": "buddha-eightfold-path",
+      "term": "八正道",
+      "summary": "到达解脱的八条正确道路：正见、正思惟、正语、正业、正命、正精进、正念、正定。不是极端苦行，也不是放纵享乐，而是「中道」。"
+    }
+  ],
+  "representative_works": []
+}

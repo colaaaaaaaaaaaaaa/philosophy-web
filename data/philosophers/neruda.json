@@ -1,0 +1,29 @@
+{
+  "id": "neruda",
+  "name": "巴勃罗·聂鲁达",
+  "name_original": "Pablo Neruda",
+  "birth": "1904",
+  "death": "1973",
+  "nationality": "智利",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chilean",
+  "type": "writer",
+  "intro": "巴勃罗·聂鲁达（Pablo Neruda，1904—1973），智利诗人，拉丁美洲的抒情声音。他二十岁时写下《二十首情诗和一首绝望的歌》，让整个西班牙语世界的恋人在背诵中相爱。后来他成为外交官和政治活动家，在皮诺切特政变后十二天去世——他的葬礼变成了圣地亚哥街头的第一次公开抗议。",
+  "main_ideas": [
+    {
+      "id": "neruda-theme",
+      "term": "爱情",
+      "summary": "核心主题：爱情、政治、拉丁美洲、自然、日常"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "twenty-love-poems",
+      "title": "二十首情诗和一首绝望的歌",
+      "relation": "primary"
+    }
+  ]
+}

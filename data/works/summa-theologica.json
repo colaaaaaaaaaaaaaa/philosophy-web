@@ -1,0 +1,17 @@
+{
+  "id": "summa-theologica",
+  "title": "神学大全",
+  "title_original": "Summa Theologica",
+  "author_id": "aquinas",
+  "year": 1274,
+  "type": "book",
+  "summary": "阿奎那未完成的巨著，经院哲学的巅峰之作。以严格的辩论体写成，系统阐述了关于上帝、创世、人性、道德、基督和圣礼的全部神学问题。每个问题先列出反对意见，再给出权威回答，最后逐一驳斥反对意见——堪称中世纪逻辑推理的最完美典范。",
+  "key_themes": [
+    "上帝",
+    "自然神学",
+    "道德",
+    "灵魂",
+    "恩典"
+  ],
+  "excerpts": []
+}

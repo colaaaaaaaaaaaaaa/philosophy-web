@@ -1,0 +1,34 @@
+{
+  "id": "lao-she",
+  "name": "老舍",
+  "name_original": "Lao She",
+  "birth": "1899",
+  "death": "1966",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "北京味儿的语言大师，《骆驼祥子》是中国现代文学中最好的城市小说。",
+  "main_ideas": [
+    {
+      "id": "lao-she-theme",
+      "term": "北京",
+      "summary": "核心主题：北京、底层、命运、幽默、悲剧"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "rickshaw-boy",
+      "title": "骆驼祥子",
+      "relation": "primary"
+    },
+    {
+      "id": "teahouse",
+      "title": "茶馆",
+      "relation": "secondary"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "fitzgerald",
+  "name": "菲茨杰拉德",
+  "name_original": "F. Scott Fitzgerald",
+  "birth": "1896",
+  "death": "1940",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "爵士时代的代言人，《了不起的盖茨比》是美国梦最华美而又最悲凉的寓言。",
+  "main_ideas": [
+    {
+      "id": "fitzgerald-theme",
+      "term": "美国梦",
+      "summary": "核心主题：美国梦、财富、爱情、幻灭、爵士时代"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-great-gatsby",
+      "title": "了不起的盖茨比",
+      "relation": "primary"
+    }
+  ]
+}

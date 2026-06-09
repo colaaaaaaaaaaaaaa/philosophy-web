@@ -1,0 +1,29 @@
+{
+  "id": "pushkin",
+  "name": "普希金",
+  "name_original": "Alexander Pushkin",
+  "birth": "1799",
+  "death": "1837",
+  "nationality": "俄国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "russian",
+  "type": "writer",
+  "intro": "俄国文学之父、现代俄语的奠基者。",
+  "main_ideas": [
+    {
+      "id": "pushkin-theme",
+      "term": "自由",
+      "summary": "核心主题：自由、爱情、命运、俄罗斯"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "eugene-onegin",
+      "title": "叶甫盖尼·奥涅金",
+      "relation": "primary"
+    }
+  ]
+}

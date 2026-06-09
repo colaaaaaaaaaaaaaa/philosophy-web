@@ -1,0 +1,29 @@
+{
+  "id": "mill",
+  "name": "约翰·斯图亚特·密尔",
+  "name_original": "John Stuart Mill",
+  "aliases": ["密尔", "穆勒", "Mill"],
+  "birth": "1806-05-20",
+  "death": "1873-05-08",
+  "nationality": "英国",
+  "era": "19th-century",
+  "schools": ["utilitarianism", "empiricism"],
+  "region": "british",
+  "intro": "约翰·斯图亚特·密尔（John Stuart Mill，1806—1873），英国哲学家、经济学家，功利主义的修正者和自由主义的经典阐述者。他由父亲以极其严苛的方式在家教育——3岁学希腊文，8岁学拉丁文——青年时期经历了严重的抑郁。他修正了边沁的功利主义：快乐不仅有量的区别，也有质的高低——「做一个不满足的苏格拉底，比做一个满足的傻瓜更好」。他在《论自由》中为个人自由划下了近代最有力的界限：只要不伤害他人，个人有权做任何事。",
+  "main_ideas": [
+    {
+      "id": "mill-quality-pleasure",
+      "term": "快乐的质与量",
+      "summary": "边沁认为所有快乐在质上没有区别，密尔不同意。他认为理智的快乐、道德的快乐在质上高于感官快乐——读过莎士比亚的人不会愿意用这种快乐去换推积木的快乐。"
+    },
+    {
+      "id": "mill-harm-principle",
+      "term": "伤害原则",
+      "summary": "只有为了防止对他人造成伤害，社会才有正当理由干涉个人自由。「在只关乎他自己的那部分行为上，他的独立是绝对的。对于他自己、对于他自己的身体和心灵，个人就是主权者。」"
+    }
+  ],
+  "representative_works": [
+    { "id": "on-liberty", "title": "论自由", "relation": "primary" },
+    { "id": "utilitarianism-book", "title": "功利主义", "relation": "primary" }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "frege",
+  "name": "戈特洛布·弗雷格",
+  "name_original": "Gottlob Frege",
+  "aliases": [
+    "弗雷格",
+    "Frege"
+  ],
+  "birth": "1848-11-08",
+  "death": "1925-07-26",
+  "nationality": "德国",
+  "era": "contemporary",
+  "schools": [
+    "analytic",
+    "logical-atomism"
+  ],
+  "region": "german",
+  "intro": "戈特洛布·弗雷格（Frege，1848—1925），德国数学家、逻辑学家，分析哲学的真正起点。他发明了现代数理逻辑（谓词逻辑），区分了「含义」和「指称」这对概念，开启了语言哲学的全新方向。他的工作对罗素、维特根斯坦以及整个分析哲学传统产生了决定性影响。",
+  "main_ideas": [
+    {
+      "id": "frege-sense-reference",
+      "term": "含义与指称",
+      "term_original": "Sinn und Bedeutung",
+      "summary": "两个表达式可以指称同一个对象却有不同的含义。「晨星」和「昏星」都是金星，但含义不同。这是因为他理解了语言不仅仅是贴标签——表达式的含义决定了它的认知价值。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "begriffsschrift",
+      "title": "概念文字",
+      "relation": "primary"
+    }
+  ]
+}

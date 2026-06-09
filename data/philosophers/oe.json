@@ -1,0 +1,29 @@
+{
+  "id": "oe",
+  "name": "大江健三郎",
+  "name_original": "Kenzaburō Ōe",
+  "birth": "1935",
+  "death": "2025",
+  "nationality": "日本",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "japanese",
+  "type": "writer",
+  "intro": "诺贝尔文学奖得主，以存在主义的视角书写战后日本的精神危机。",
+  "main_ideas": [
+    {
+      "id": "oe-theme",
+      "term": "战后",
+      "summary": "核心主题：战后、残疾、存在、责任、日本"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "a-personal-matter",
+      "title": "个人的体验",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "alice-in-wonderland",
+  "title": "爱丽丝漫游奇境",
+  "title_original": "Alice's Adventures in Wonderland",
+  "author_id": "carroll",
+  "year": 1865,
+  "type": "book",
+  "summary": "爱丽丝追着白兔掉进了兔子洞。这既是写给孩子的童话，也是写给成人关于语言和逻辑的哲学游戏。",
+  "key_themes": [
+    "荒诞",
+    "逻辑",
+    "梦境",
+    "童年",
+    "语言"
+  ],
+  "excerpts": []
+}

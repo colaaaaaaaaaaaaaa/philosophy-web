@@ -1,0 +1,29 @@
+{
+  "id": "turgenev",
+  "name": "屠格涅夫",
+  "name_original": "Ivan Turgenev",
+  "birth": "1818",
+  "death": "1883",
+  "nationality": "俄国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "russian",
+  "type": "writer",
+  "intro": "将俄罗斯文学带入欧洲视野的第一人，以优雅的散文和精准的心理描写著称。",
+  "main_ideas": [
+    {
+      "id": "turgenev-theme",
+      "term": "父子",
+      "summary": "核心主题：父子、爱情、虚无主义、俄罗斯"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "fathers-and-sons",
+      "title": "父与子",
+      "relation": "primary"
+    }
+  ]
+}

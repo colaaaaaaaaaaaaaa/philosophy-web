@@ -1,0 +1,38 @@
+{
+  "id": "rousseau",
+  "name": "让-雅克·卢梭",
+  "name_original": "Jean-Jacques Rousseau",
+  "aliases": [
+    "卢梭",
+    "Rousseau"
+  ],
+  "birth": "1712-06-28",
+  "death": "1778-07-02",
+  "nationality": "瑞士/法国",
+  "era": "early-modern",
+  "schools": [
+    "social-contract"
+  ],
+  "region": "french",
+  "intro": "让-雅克·卢梭（Rousseau，1712—1778），启蒙时代最矛盾的思想家。他一面批判文明使人堕落，赞美「高贵的野蛮人」；一面写出《社会契约论》，奠定了现代民主的理论基础。他的名言「人生而自由，却无往不在枷锁之中」至今振聋发聩。",
+  "main_ideas": [
+    {
+      "id": "rousseau-general-will",
+      "term": "公意",
+      "term_original": "Volonté Générale",
+      "summary": "真正的政治权威来自「公意」——全体人民的共同意志，而不是多数人的私意。当人服从公意时，他其实是在服从自己。这既可以是激进民主的理论基础，也可能为集体压制个人提供借口。"
+    },
+    {
+      "id": "rousseau-noble-savage",
+      "term": "自然状态与文明批判",
+      "summary": "自然状态下的人是和平、自足的「高贵的野蛮人」。文明——私有制、社会等级、艺术科学——使人变得虚伪、贪婪、不自由。进步不是幸福，而是堕落。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "social-contract",
+      "title": "社会契约论",
+      "relation": "primary"
+    }
+  ]
+}

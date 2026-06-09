@@ -1,0 +1,34 @@
+{
+  "id": "bolano",
+  "name": "罗贝托·波拉尼奥",
+  "name_original": "Roberto Bolaño",
+  "birth": "1953",
+  "death": "2003",
+  "nationality": "智利",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chilean",
+  "type": "writer",
+  "intro": "拉丁美洲文学的最后一位天才，《2666》是一部关于暴力和文学的巨型小说。",
+  "main_ideas": [
+    {
+      "id": "bolano-theme",
+      "term": "暴力",
+      "summary": "核心主题：暴力、文学、流亡、墨西哥"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "2666",
+      "title": "2666",
+      "relation": "primary"
+    },
+    {
+      "id": "the-savage-detectives",
+      "title": "荒野侦探",
+      "relation": "secondary"
+    }
+  ]
+}

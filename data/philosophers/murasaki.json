@@ -1,0 +1,29 @@
+{
+  "id": "murasaki",
+  "name": "紫式部",
+  "name_original": "Murasaki Shikibu",
+  "birth": "约973",
+  "death": "约1014",
+  "nationality": "日本",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "japanese",
+  "type": "writer",
+  "intro": "《源氏物语》是世界文学史上第一部长篇小说，也是日本美学精神的源头。",
+  "main_ideas": [
+    {
+      "id": "murasaki-theme",
+      "term": "物哀",
+      "summary": "核心主题：物哀、宫廷、爱情、美学、无常"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-tale-of-genji",
+      "title": "源氏物语",
+      "relation": "primary"
+    }
+  ]
+}

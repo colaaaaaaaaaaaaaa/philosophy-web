@@ -1,0 +1,37 @@
+{
+  "id": "kierkegaard",
+  "name": "索伦·克尔凯郭尔",
+  "name_original": "Søren Kierkegaard",
+  "aliases": [
+    "克尔凯郭尔",
+    "Kierkegaard"
+  ],
+  "birth": "1813-05-05",
+  "death": "1855-11-11",
+  "nationality": "丹麦",
+  "era": "19th-century",
+  "schools": [
+    "existentialism"
+  ],
+  "region": "danish",
+  "intro": "索伦·克尔凯郭尔（Kierkegaard，1813—1855），丹麦哲学家，存在主义之父。他反对黑格尔的宏大体系，认为哲学应该关注「那一个孤独的、存在的个体」。他提出人生有三种境界——审美的、伦理的、宗教的——真正的信仰需要「信仰的跳跃」，在荒诞和不确定中纵身一跃。",
+  "main_ideas": [
+    {
+      "id": "kierkegaard-leap-of-faith",
+      "term": "信仰的跳跃",
+      "summary": "理性无法证明上帝的存在，信仰无法被理性论证。真正的信仰是一种冒险——在没有任何客观保证的情况下，纵身一跃。亚伯拉罕献祭以撒就是这种信仰的典范：从伦理角度看这是谋杀，但信仰超越了伦理。"
+    },
+    {
+      "id": "kierkegaard-stages",
+      "term": "人生三境界",
+      "summary": "审美境界：追求感官快乐，最终导致厌倦和绝望；伦理境界：承担责任和道德义务，但无法摆脱罪恶感；宗教境界：与上帝建立个人性的关系，活出真实的自我。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "fear-and-trembling",
+      "title": "恐惧与战栗",
+      "relation": "primary"
+    }
+  ]
+}

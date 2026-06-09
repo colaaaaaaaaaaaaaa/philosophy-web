@@ -1,0 +1,29 @@
+{
+  "id": "zola",
+  "name": "左拉",
+  "name_original": "Émile Zola",
+  "birth": "1840",
+  "death": "1902",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "自然主义文学的代表，以科学般的精确描写社会底层。",
+  "main_ideas": [
+    {
+      "id": "zola-theme",
+      "term": "自然主义",
+      "summary": "核心主题：自然主义、遗传、社会、工人"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "germinal",
+      "title": "萌芽",
+      "relation": "primary"
+    }
+  ]
+}

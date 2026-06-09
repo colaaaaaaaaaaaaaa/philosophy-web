@@ -1,0 +1,29 @@
+{
+  "id": "ibsen",
+  "name": "易卜生",
+  "name_original": "Henrik Ibsen",
+  "birth": "1828",
+  "death": "1906",
+  "nationality": "挪威",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "norwegian",
+  "type": "writer",
+  "intro": "现代戏剧之父，将舞台变成了探讨社会问题和个体自由的思想实验场。",
+  "main_ideas": [
+    {
+      "id": "ibsen-theme",
+      "term": "个人",
+      "summary": "核心主题：个人、社会、女性、自由、谎言"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "a-dolls-house",
+      "title": "玩偶之家",
+      "relation": "primary"
+    }
+  ]
+}

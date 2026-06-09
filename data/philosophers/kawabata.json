@@ -1,0 +1,34 @@
+{
+  "id": "kawabata",
+  "name": "川端康成",
+  "name_original": "Yasunari Kawabata",
+  "birth": "1899",
+  "death": "1972",
+  "nationality": "日本",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "japanese",
+  "type": "writer",
+  "intro": "川端康成（Yasunari Kawabata，1899—1972），第一位获得诺贝尔文学奖的日本作家。他的一生都在寻找'日本的灵魂'——一种在虚无之美中浮现的哀愁。他在获奖演讲中引用道元禅师的'春花秋月杜鹃夏，冬雪皑皑寒意加'。四年后，他在自己的工作室里用煤气自杀——没有留下任何遗言。",
+  "main_ideas": [
+    {
+      "id": "kawabata-theme",
+      "term": "物哀",
+      "summary": "核心主题：物哀、虚无、美、死亡、日本"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "snow-country",
+      "title": "雪国",
+      "relation": "primary"
+    },
+    {
+      "id": "the-sound-of-the-mountain",
+      "title": "山音",
+      "relation": "secondary"
+    }
+  ]
+}

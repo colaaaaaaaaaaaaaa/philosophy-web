@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "key": "confucianism",
+      "label": "儒家",
+      "links": [
+        { "label": "CText 儒家经典", "url": "https://ctext.org/confucianism/zh", "desc": "中国哲学书电子化计划·儒家文献库，收录十三经及历代儒学家著作原文" },
+        { "label": "SEP: Confucius", "url": "https://plato.stanford.edu/entries/confucius/", "desc": "斯坦福哲学百科·孔子词条，英文权威学术概述" },
+        { "label": "SEP: Mencius", "url": "https://plato.stanford.edu/entries/mencius/", "desc": "斯坦福哲学百科·孟子词条" },
+        { "label": "IEP: Confucius", "url": "https://iep.utm.edu/confucius/", "desc": "互联网哲学百科·孔子词条" }
+      ]
+    },
+    {
+      "key": "taoism",
+      "label": "道家",
+      "links": [
+        { "label": "CText 道家经典", "url": "https://ctext.org/daoism/zh", "desc": "中国哲学书电子化计划·道家文献库，收录老庄列及历代道家注疏" },
+        { "label": "SEP: Laozi", "url": "https://plato.stanford.edu/entries/laozi/", "desc": "斯坦福哲学百科·老子词条" },
+        { "label": "SEP: Zhuangzi", "url": "https://plato.stanford.edu/entries/zhuangzi/", "desc": "斯坦福哲学百科·庄子词条" },
+        { "label": "IEP: Laozi", "url": "https://iep.utm.edu/laozi/", "desc": "互联网哲学百科·老子词条" },
+        { "label": "Terebess Tao", "url": "https://terebess.hu/english/tao/_index.html", "desc": "道教与道家经典英译汇编，收录多种译本比较" }
+      ]
+    },
+    {
+      "key": "buddhism",
+      "label": "佛家",
+      "links": [
+        { "label": "CBETA 中华电子佛典", "url": "https://www.cbeta.org/", "desc": "最权威的汉文佛典全文数据库，收录大正藏、卍续藏等全部经典原文" },
+        { "label": "SEP: Buddha", "url": "https://plato.stanford.edu/entries/buddha/", "desc": "斯坦福哲学百科·佛陀词条" },
+        { "label": "SEP: Chinese Buddhist Philosophy", "url": "https://plato.stanford.edu/entries/buddhism-chinese/", "desc": "斯坦福哲学百科·中国佛教哲学词条" },
+        { "label": "Access to Insight", "url": "https://www.accesstoinsight.org/", "desc": "上座部佛教经典英译，最丰富的巴利三藏英文资源" },
+        { "label": "佛学数位图书馆", "url": "https://buddhism.lib.ntu.edu.tw/", "desc": "台大佛学数位图书馆，中文学术论文与经典检索" }
+      ]
+    },
+    {
+      "key": "western",
+      "label": "西方哲学综合",
+      "links": [
+        { "label": "Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/", "desc": "SEP，最权威的哲学在线百科全书，所有词条由专家撰写并持续更新" },
+        { "label": "Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/", "desc": "IEP，开放获取的同行评审哲学百科，更适合入门阅读" },
+        { "label": "PhilPapers", "url": "https://philpapers.org/", "desc": "全球最大的哲学文献索引，可查最新论文和研究动态" },
+        { "label": "Philosophy Bites", "url": "https://philosophybites.com/", "desc": "著名哲学播客，每期 20 分钟与哲学家对谈一个核心概念" },
+        { "label": "Early Modern Texts", "url": "https://www.earlymoderntexts.com/", "desc": "近代哲学经典著作的现代英语改写版，笛卡尔、休谟、康德等" }
+      ]
+    },
+    {
+      "key": "chinese",
+      "label": "中国哲学综合",
+      "links": [
+        { "label": "中国哲学书电子化计划", "url": "https://ctext.org/zh", "desc": "CText，最全面的先秦两汉文献原文数据库，支持中英对照检索" },
+        { "label": "SEP: Chinese Philosophy", "url": "https://plato.stanford.edu/entries/chinese-philosophy/", "desc": "斯坦福哲学百科·中国哲学综述词条" },
+        { "label": "国学大师", "url": "https://www.guoxuedashi.net/", "desc": "收录经史子集原文、古籍影印本和历代注释" },
+        { "label": "IEP: Chinese Philosophy", "url": "https://iep.utm.edu/category/traditions/chinese/", "desc": "互联网哲学百科·中国哲学分类索引" }
+      ]
+    }
+  ]
+}

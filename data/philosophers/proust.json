@@ -1,0 +1,29 @@
+{
+  "id": "proust",
+  "name": "马塞尔·普鲁斯特",
+  "name_original": "Marcel Proust",
+  "birth": "1871",
+  "death": "1922",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "马塞尔·普鲁斯特（Marcel Proust，1871—1922），用生命最后十六年在床上写出了三干多页的《追忆似水年华》。他患有严重哮喘，房间的窗户永远关着，墙上贴着软木隔绝噪音。他在这间密室里，通过一块玛德莱娜蛋糕的味道打开了整个逝去的世界——证明了记忆不是时间的敌人，而是时间的另一种形态。",
+  "main_ideas": [
+    {
+      "id": "proust-theme",
+      "term": "时间",
+      "summary": "核心主题：时间、记忆、爱情、艺术、社会"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "in-search-of-lost-time",
+      "title": "追忆似水年华",
+      "relation": "primary"
+    }
+  ]
+}

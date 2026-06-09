@@ -1,0 +1,32 @@
+{
+  "id": "voltaire",
+  "name": "伏尔泰",
+  "name_original": "Voltaire",
+  "aliases": [
+    "伏尔泰",
+    "Voltaire"
+  ],
+  "birth": "1694-11-21",
+  "death": "1778-05-30",
+  "nationality": "法国",
+  "era": "early-modern",
+  "schools": [
+    "empiricism"
+  ],
+  "region": "french",
+  "intro": "伏尔泰（Voltaire，1694—1778），法国启蒙运动的旗帜人物。他以犀利的讽刺和机智的笔调批判宗教狂热、政治专制和愚昧迷信。他推崇英国的洛克和牛顿，主张宗教宽容、言论自由和理性。他的名言「我不同意你的观点，但我誓死捍卫你说话的权利」说出了自由的真谛。",
+  "main_ideas": [
+    {
+      "id": "voltaire-tolerance",
+      "term": "宗教宽容与理性",
+      "summary": "宗教狂热是人类最大的灾难之一。不同的信仰应该互相宽容，社会应以理性和法律而非教条来治理。但他不是一个无神论者，而是一个自然神论者——上帝创造了世界后不再干预。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "candide",
+      "title": "老实人",
+      "relation": "primary"
+    }
+  ]
+}

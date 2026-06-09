@@ -1,0 +1,34 @@
+{
+  "id": "zhang-ailing",
+  "name": "张爱玲",
+  "name_original": "Eileen Chang",
+  "birth": "1920",
+  "death": "1995",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "中国现代文学中最敏锐的都市观察者，以冷酷的笔写出了男女之间最真实的情感算计。",
+  "main_ideas": [
+    {
+      "id": "zhang-ailing-theme",
+      "term": "爱情",
+      "summary": "核心主题：爱情、都市、女性、苍凉、上海"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "love-in-a-fallen-city",
+      "title": "倾城之恋",
+      "relation": "primary"
+    },
+    {
+      "id": "the-golden-cangue",
+      "title": "金锁记",
+      "relation": "secondary"
+    }
+  ]
+}

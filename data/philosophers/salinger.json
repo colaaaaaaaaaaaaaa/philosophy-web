@@ -1,0 +1,29 @@
+{
+  "id": "salinger",
+  "name": "J.D. 塞林格",
+  "name_original": "J.D. Salinger",
+  "birth": "1919",
+  "death": "2010",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "《麦田里的守望者》是青春期焦虑的永恒代言。",
+  "main_ideas": [
+    {
+      "id": "salinger-theme",
+      "term": "青春",
+      "summary": "核心主题：青春、伪善、纯洁、反叛"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "catcher-in-the-rye",
+      "title": "麦田里的守望者",
+      "relation": "primary"
+    }
+  ]
+}

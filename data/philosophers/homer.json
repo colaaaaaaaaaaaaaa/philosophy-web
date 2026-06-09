@@ -1,0 +1,34 @@
+{
+  "id": "homer",
+  "name": "荷马",
+  "name_original": "Homer",
+  "birth": "约前8世纪",
+  "death": "",
+  "nationality": "古希腊",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "greek",
+  "type": "writer",
+  "intro": "古希腊盲诗人，相传为《伊利亚特》和《奥德赛》的作者，西方文学的源头。",
+  "main_ideas": [
+    {
+      "id": "homer-theme",
+      "term": "史诗",
+      "summary": "核心主题：史诗、英雄、命运、战争、漂泊"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "iliad",
+      "title": "伊利亚特",
+      "relation": "primary"
+    },
+    {
+      "id": "odyssey",
+      "title": "奥德赛",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hesse",
+  "name": "赫尔曼·黑塞",
+  "name_original": "Hermann Hesse",
+  "birth": "1877",
+  "death": "1962",
+  "nationality": "德国/瑞士",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "german",
+  "type": "writer",
+  "intro": "赫尔曼·黑塞（Hermann Hesse，1877—1962），一生探索自我的边界。他从德国逃到瑞士，从基督教转向东方智慧——他的每一部小说都是一次精神的自传。《悉达多》只用了几周就写完了前半部，然后他整整卡了一年半写不出后半部——因为他自己也还没有渡过那条河。",
+  "main_ideas": [
+    {
+      "id": "hesse-theme",
+      "term": "自我",
+      "summary": "核心主题：自我、精神、东方、成长、艺术"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "siddhartha",
+      "title": "悉达多",
+      "relation": "primary"
+    },
+    {
+      "id": "steppenwolf",
+      "title": "荒原狼",
+      "relation": "secondary"
+    }
+  ]
+}

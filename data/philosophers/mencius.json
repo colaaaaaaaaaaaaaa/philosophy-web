@@ -1,0 +1,28 @@
+{
+  "id": "mencius",
+  "name": "孟子",
+  "name_original": "Mencius",
+  "aliases": ["孟轲", "Mencius"],
+  "birth": "约前372",
+  "death": "约前289",
+  "nationality": "中国（战国·邹国）",
+  "era": "axial-age",
+  "schools": ["confucianism"],
+  "region": "chinese",
+  "intro": "孟子（约前372—前289），名轲，战国时期儒家代表人物，被后世尊为「亚圣」。他发展了孔子的仁学，提出性善论和仁政思想。与孔子相比，孟子更加雄辩、更具战斗精神，他的「民为贵，社稷次之，君为轻」在两千多年前就是最激进的政治主张。",
+  "main_ideas": [
+    {
+      "id": "mencius-good-nature",
+      "term": "性善论",
+      "summary": "人性本善，就像水自然向下流一样。人天生有恻隐之心、羞恶之心、辞让之心、是非之心，这是仁、义、礼、智的四端。恶来自后天环境和选择。"
+    },
+    {
+      "id": "mencius-people-first",
+      "term": "民贵君轻",
+      "summary": "人民是最重要的，国家其次，君主最轻。如果君主不仁，人民有权推翻他——这不是弑君，而是诛一独夫。"
+    }
+  ],
+  "representative_works": [
+    { "id": "mencius-book", "title": "孟子", "relation": "primary" }
+  ]
+}

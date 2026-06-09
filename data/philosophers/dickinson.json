@@ -1,0 +1,29 @@
+{
+  "id": "dickinson",
+  "name": "艾米莉·狄金森",
+  "name_original": "Emily Dickinson",
+  "birth": "1830",
+  "death": "1886",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "艾米莉·狄金森（Emily Dickinson，1830—1886），隐居了一辈子的诗人。她在马萨诸塞州阿默斯特的房间里，穿着白色连衣裙，写了近一千八百首诗——生前只发表了不到十首。她的诗没有标题，以破折号代替标点，以大写字母赋予平凡词汇以雷霆之力。她死后她妹妹在抽屉里发现了这些诗——改变了英语诗歌的方向。",
+  "main_ideas": [
+    {
+      "id": "dickinson-theme",
+      "term": "死亡",
+      "summary": "核心主题：死亡、永恒、自然、灵魂、孤独"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "dickinson-poems",
+      "title": "狄金森诗选",
+      "relation": "primary"
+    }
+  ]
+}

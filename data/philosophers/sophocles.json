@@ -1,0 +1,29 @@
+{
+  "id": "sophocles",
+  "name": "索福克勒斯",
+  "name_original": "Sophocles",
+  "birth": "约前496",
+  "death": "约前406",
+  "nationality": "古希腊",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "greek",
+  "type": "writer",
+  "intro": "古希腊三大悲剧诗人之一，《俄狄浦斯王》的作者，将希腊悲剧推向完美。",
+  "main_ideas": [
+    {
+      "id": "sophocles-theme",
+      "term": "命运",
+      "summary": "核心主题：命运、悲剧、人性、自由意志"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "oedipus-rex",
+      "title": "俄狄浦斯王",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "nietzsche",
+  "name": "弗里德里希·尼采",
+  "name_original": "Friedrich Nietzsche",
+  "aliases": [
+    "尼采"
+  ],
+  "birth": "1844-10-15",
+  "death": "1900-08-25",
+  "nationality": "德国",
+  "era": "19th-century",
+  "schools": [
+    "existentialism",
+    "nihilism"
+  ],
+  "region": "german",
+  "intro": "弗里德里希·尼采（Friedrich Nietzsche，1844—1900），德国哲学家，西方哲学史上最具颠覆性、也最富争议的思想家之一。他宣称「上帝已死」，批判基督教道德为「奴隶道德」，提出「权力意志」、「超人」和「永恒轮回」等概念。尼采的写作风格不同于传统哲学，采用格言体和散文诗，充满激情与挑衅。他对后来的存在主义、后现代主义产生了深远影响。",
+  "main_ideas": [
+    {
+      "id": "nietzsche-god-is-dead",
+      "term": "上帝已死",
+      "term_original": "Gott ist tot",
+      "summary": "现代社会已经不再真正相信上帝，传统道德的基础已经崩塌。这不是要庆祝的事，而是一个巨大的危机——旧的价值观失效了，人类必须自己创造新的价值。"
+    },
+    {
+      "id": "nietzsche-will-to-power",
+      "term": "权力意志",
+      "term_original": "Wille zur Macht",
+      "summary": "生命最根本的驱动力不是生存，也不是快乐，而是追求力量的增长——不是统治他人的力量，而是自我超越的力量。"
+    },
+    {
+      "id": "nietzsche-ubermensch",
+      "term": "超人",
+      "term_original": "Übermensch",
+      "summary": "超人是能够超越传统道德、自己创造价值的人。他不是天生的强者，而是那些经历了虚无主义而不陷入绝望，反而以此为起点创造新意义的人。",
+      "detail": "超人（Übermensch）是尼采在《查拉图斯特拉如是说》中提出的核心概念。超人的关键特征：\n\n1. **自我立法** — 不盲从外在的道德规范，自己为自己设立价值标准\n2. **热爱命运**（Amor fati）— 接受并热爱生命中的一切，包括痛苦与苦难\n3. **大地性** — 不再把希望寄托在彼岸/天堂，而是全情投入此世的生活\n\n超人是「人」与未来之间的一座桥，而不是一个既定的目标。每个人都可以在自我超越的过程中接近超人。"
+    },
+    {
+      "id": "nietzsche-eternal-recurrence",
+      "term": "永恒轮回",
+      "term_original": "Ewige Wiederkunft",
+      "summary": "如果生命将无限次地重复，每一个瞬间都将在完全相同的顺序中永无止境地重演——你是否能够拥抱这一事实？这是对生命最极端的肯定。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "thus-spoke-zarathustra",
+      "title": "查拉图斯特拉如是说",
+      "relation": "primary"
+    },
+    {
+      "id": "beyond-good-and-evil",
+      "title": "善恶的彼岸",
+      "relation": "primary"
+    },
+    {
+      "id": "genealogy-of-morals",
+      "title": "论道德的谱系",
+      "relation": "secondary"
+    }
+  ]
+}

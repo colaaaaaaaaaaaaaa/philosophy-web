@@ -1,0 +1,32 @@
+{
+  "id": "existentialism-is-a-humanism",
+  "title": "存在主义是一种人道主义",
+  "title_original": "L'existentialisme est un humanisme",
+  "author_id": "sartre",
+  "year": 1946,
+  "type": "lecture",
+  "summary": "这是萨特1946年在巴黎发表的一篇著名演讲，后整理出版。面对外界对存在主义的种种误解和攻击——说它是悲观主义、不道德、纵容为所欲为——萨特以清晰有力的语言为存在主义辩护，阐述了「存在先于本质」的核心命题，以及人的自由与责任的不可分割。这篇演讲是理解存在主义最好的入门读物。",
+  "key_themes": ["存在先于本质", "自由", "责任", "人道主义", "自欺"],
+  "excerpts": [
+    {
+      "id": "sartre-humanism-1",
+      "chapter": "存在先于本质",
+      "context": "萨特用裁纸刀作比喻，说明人造物和人的根本区别——物是先有本质（设计意图）后有存在，而人相反。",
+      "text": "我们说存在先于本质，是什么意思呢？意思就是说，人首先存在、出现、登场，然后才定义他自己。……人不是别的什么，人只是他自己所造就的东西。这就是存在主义的第一原理。",
+      "text_original": "Que signifie ici que l'existence précède l'essence ? Cela signifie que l'homme existe d'abord, se rencontre, surgit dans le monde, et qu'il se définit après.",
+      "highlight_sentences": [
+        "人首先存在、出现、登场，然后才定义他自己"
+      ]
+    },
+    {
+      "id": "sartre-humanism-2",
+      "chapter": "责任与焦虑",
+      "context": "萨特论证了「人被判决为自由的」——我们无法逃避选择，不选择本身也是一种选择，而每一次选择都是在为人类画像。",
+      "text": "人被判决为自由的。被判决，是因为他没有创造自己；然而他又是自由的，因为一旦被抛入这个世界，他就要对自己所做的一切负责。",
+      "text_original": "L'homme est condamné à être libre. Condamné, parce qu'il ne s'est pas créé lui-même, et par ailleurs cependant libre, parce qu'une fois jeté dans le monde, il est responsable de tout ce qu'il fait.",
+      "highlight_sentences": [
+        "人被判决为自由的"
+      ]
+    }
+  ]
+}

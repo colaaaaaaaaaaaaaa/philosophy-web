@@ -1,0 +1,17 @@
+{
+  "id": "politics",
+  "title": "政治学",
+  "title_original": "Politica",
+  "author_id": "aristotle",
+  "year": -340,
+  "type": "book",
+  "summary": "亚里士多德系统分析城邦政治的著作。他提出「人是政治的动物」，分析了六种政体类型及其优劣，论证了最好的政体是兼具民主与贵族优点的「 polity 」（混合政体），为西方政治学奠定了基础。",
+  "key_themes": [
+    "城邦",
+    "政体",
+    "公民",
+    "正义",
+    "法治"
+  ],
+  "excerpts": []
+}

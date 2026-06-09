@@ -1,0 +1,29 @@
+{
+  "id": "lorca",
+  "name": "加西亚·洛尔迦",
+  "name_original": "Federico García Lorca",
+  "birth": "1898",
+  "death": "1936",
+  "nationality": "西班牙",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "spanish",
+  "type": "writer",
+  "intro": "西班牙20世纪最伟大的诗人，以安达卢西亚的节奏唱出了吉普赛人、死亡和爱的悲歌。",
+  "main_ideas": [
+    {
+      "id": "lorca-theme",
+      "term": "死亡",
+      "summary": "核心主题：死亡、爱情、吉普赛、西班牙、戏剧"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "romancero-gitano",
+      "title": "吉普赛谣曲集",
+      "relation": "primary"
+    }
+  ]
+}

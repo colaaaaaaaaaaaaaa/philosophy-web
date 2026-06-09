@@ -1,0 +1,34 @@
+{
+  "id": "rilke",
+  "name": "里尔克",
+  "name_original": "Rainer Maria Rilke",
+  "birth": "1875",
+  "death": "1926",
+  "nationality": "奥地利",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "german",
+  "type": "writer",
+  "intro": "20世纪最重要的德语诗人之一，在孤独中写下了关于存在、死亡与艺术的最优美的诗篇。",
+  "main_ideas": [
+    {
+      "id": "rilke-theme",
+      "term": "孤独",
+      "summary": "核心主题：孤独、死亡、艺术、爱、物"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "duineser-elegien",
+      "title": "杜伊诺哀歌",
+      "relation": "primary"
+    },
+    {
+      "id": "letters-to-a-young-poet",
+      "title": "给青年诗人的信",
+      "relation": "secondary"
+    }
+  ]
+}

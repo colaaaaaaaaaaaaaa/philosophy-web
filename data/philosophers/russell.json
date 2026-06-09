@@ -1,0 +1,33 @@
+{
+  "id": "russell",
+  "name": "伯特兰·罗素",
+  "name_original": "Bertrand Russell",
+  "aliases": [
+    "罗素",
+    "Russell"
+  ],
+  "birth": "1872-05-18",
+  "death": "1970-02-02",
+  "nationality": "英国",
+  "era": "contemporary",
+  "schools": [
+    "analytic",
+    "logical-atomism"
+  ],
+  "region": "british",
+  "intro": "伯特兰·罗素（Bertrand Russell，1872—1970），英国哲学家、数学家、社会活动家，分析哲学的奠基人之一。他与怀特海合著的《数学原理》试图从逻辑推导出全部数学。他毕生致力于将哲学从模糊的玄思转变为精确的逻辑分析。他也是著名的和平主义者和公共知识分子，1950年获诺贝尔文学奖。",
+  "main_ideas": [
+    {
+      "id": "russell-logical-analysis",
+      "term": "逻辑分析",
+      "summary": "哲学的任务是将复杂的命题分解为最简单的逻辑成分。很多哲学伪问题源于语言的表面语法误导了我们对逻辑结构的理解。罗素的「摹状词理论」通过逻辑分析消解了「不存在的东西如何能被谈论」的难题。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "problems-of-philosophy",
+      "title": "哲学问题",
+      "relation": "primary"
+    }
+  ]
+}

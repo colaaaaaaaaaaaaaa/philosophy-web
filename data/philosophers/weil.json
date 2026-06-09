@@ -1,0 +1,29 @@
+{
+  "id": "weil",
+  "name": "西蒙娜·薇依",
+  "name_original": "Simone Weil",
+  "birth": "1909",
+  "death": "1943",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "法国神秘主义哲学家和散文家，以极端的道德严肃性思考了苦难、注意力与上帝。",
+  "main_ideas": [
+    {
+      "id": "weil-theme",
+      "term": "苦难",
+      "summary": "核心主题：苦难、注意力、上帝、劳动、根"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "gravity-and-grace",
+      "title": "重负与神恩",
+      "relation": "primary"
+    }
+  ]
+}

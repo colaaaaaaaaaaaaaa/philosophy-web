@@ -1,0 +1,29 @@
+{
+  "id": "delillo",
+  "name": "唐·德里罗",
+  "name_original": "Don DeLillo",
+  "birth": "1936",
+  "death": "",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "后现代文学的核心人物，《白噪音》解剖了消费社会对死亡的恐惧。",
+  "main_ideas": [
+    {
+      "id": "delillo-theme",
+      "term": "死亡",
+      "summary": "核心主题：死亡、消费、媒体、语言、美国"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "white-noise",
+      "title": "白噪音",
+      "relation": "primary"
+    }
+  ]
+}

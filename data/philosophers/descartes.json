@@ -1,0 +1,30 @@
+{
+  "id": "descartes",
+  "name": "勒内·笛卡尔",
+  "name_original": "René Descartes",
+  "aliases": ["笛卡尔", "Descartes"],
+  "birth": "1596-03-31",
+  "death": "1650-02-11",
+  "nationality": "法国",
+  "era": "early-modern",
+  "schools": ["rationalism", "skepticism"],
+  "region": "french",
+  "intro": "勒内·笛卡尔（René Descartes，1596—1650），法国哲学家、数学家，近代理性主义之父。他决心找到不可怀疑的确定性基础，于是怀疑一切——包括感官、数学乃至自身存在——直到发现「我思故我在」这一个不可怀疑的起点。他也是解析几何的发明者，将哲学和数学统一在理性的旗帜下。",
+  "main_ideas": [
+    {
+      "id": "descartes-cogito",
+      "term": "我思故我在",
+      "term_original": "Cogito, ergo sum",
+      "summary": "即使我怀疑一切，我在怀疑这件事本身不可怀疑。而怀疑是一种思想活动，所以「我思」是确定的；既然有思想活动，必须有一个思想者存在——「我在」。这是笛卡尔哲学的第一原理。"
+    },
+    {
+      "id": "descartes-dualism",
+      "term": "心物二元论",
+      "summary": "心灵和物质是两种完全不同的实体。心灵的本质是思维（不占空间），物质的本质是广延（占有空间）。这带来了一个至今未解的问题：心灵如何与身体互动？"
+    }
+  ],
+  "representative_works": [
+    { "id": "meditations", "title": "第一哲学沉思集", "relation": "primary" },
+    { "id": "discourse-on-method", "title": "谈谈方法", "relation": "secondary" }
+  ]
+}

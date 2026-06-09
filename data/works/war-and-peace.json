@@ -1,0 +1,17 @@
+{
+  "id": "war-and-peace",
+  "title": "战争与和平",
+  "title_original": "War and Peace",
+  "author_id": "tolstoy",
+  "year": 1869,
+  "type": "book",
+  "summary": "拿破仑战争背景下，五个俄国贵族家族的生活在历史的洪流中展开。托尔斯泰追问：历史是谁创造的？",
+  "key_themes": [
+    "战争",
+    "和平",
+    "历史",
+    "爱情",
+    "死亡"
+  ],
+  "excerpts": []
+}

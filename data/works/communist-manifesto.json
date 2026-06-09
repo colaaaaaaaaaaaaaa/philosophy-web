@@ -1,0 +1,17 @@
+{
+  "id": "communist-manifesto",
+  "title": "共产党宣言",
+  "title_original": "Manifest der Kommunistischen Partei",
+  "author_id": "marx",
+  "year": 1848,
+  "type": "book",
+  "summary": "马克思与恩格斯合著，也许是世界上最著名的政治小册子。开篇那句「一个幽灵，共产主义的幽灵，在欧洲游荡」之后，以精炼有力的笔触阐述了历史唯物主义的核心观点——迄今为止一切社会的历史都是阶级斗争的历史——并号召全世界无产者联合起来。",
+  "key_themes": [
+    "阶级斗争",
+    "资产阶级",
+    "无产阶级",
+    "共产主义",
+    "革命"
+  ],
+  "excerpts": []
+}

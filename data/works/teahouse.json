@@ -1,0 +1,17 @@
+{
+  "id": "teahouse",
+  "title": "茶馆",
+  "title_original": "Teahouse",
+  "author_id": "lao-she",
+  "year": 1957,
+  "type": "book",
+  "summary": "北京裕泰茶馆，从清末到民国到解放前夕，三个时代在这个小茶馆里上演了中国半个世纪的变迁。",
+  "key_themes": [
+    "北京",
+    "时代",
+    "变迁",
+    "茶馆",
+    "中国"
+  ],
+  "excerpts": []
+}

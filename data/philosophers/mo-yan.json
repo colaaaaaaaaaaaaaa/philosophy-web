@@ -1,0 +1,34 @@
+{
+  "id": "mo-yan",
+  "name": "莫言",
+  "name_original": "Mo Yan",
+  "birth": "1955",
+  "death": "",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "诺贝尔文学奖得主，以魔幻现实主义重写了中国乡土经验。",
+  "main_ideas": [
+    {
+      "id": "mo-yan-theme",
+      "term": "乡土",
+      "summary": "核心主题：乡土、魔幻、历史、生命、欲望"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "red-sorghum",
+      "title": "红高粱家族",
+      "relation": "primary"
+    },
+    {
+      "id": "life-and-death-are-wearing-me-out",
+      "title": "生死疲劳",
+      "relation": "secondary"
+    }
+  ]
+}

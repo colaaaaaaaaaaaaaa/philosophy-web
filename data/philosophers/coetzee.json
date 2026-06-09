@@ -1,0 +1,29 @@
+{
+  "id": "coetzee",
+  "name": "J.M. 库切",
+  "name_original": "J.M. Coetzee",
+  "birth": "1940",
+  "death": "",
+  "nationality": "南非/澳大利亚",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "southafrican",
+  "type": "writer",
+  "intro": "诺贝尔奖得主，以冷静而准确的笔触解剖了殖民、暴力和人的尊严。",
+  "main_ideas": [
+    {
+      "id": "coetzee-theme",
+      "term": "殖民",
+      "summary": "核心主题：殖民、暴力、动物、尊严、南非"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "disgrace",
+      "title": "耻",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "thales",
+  "name": "泰勒斯",
+  "name_original": "Thales of Miletus",
+  "aliases": [
+    "泰勒斯",
+    "Thales"
+  ],
+  "birth": "约前624",
+  "death": "约前546",
+  "nationality": "古希腊（米利都）",
+  "era": "axial-age",
+  "schools": [
+    "natural-philosophy"
+  ],
+  "region": "greek",
+  "intro": "泰勒斯（Thales，约前624—前546），古希腊米利都学派创始人，西方哲学史上第一位哲学家。他第一个提出「万物本原是什么」的问题并尝试用自然而非神话来回答——他认为万物的本原是「水」。他也是数学家、天文学家，据说成功预测了日食。",
+  "main_ideas": [
+    {
+      "id": "thales-water",
+      "term": "水是万物的本原",
+      "summary": "泰勒斯认为水是一切事物的原始基质——大地浮在水上，万物由水产生，最终又复归于水。这是人类第一次用自然原因解释世界的尝试。"
+    }
+  ],
+  "representative_works": []
+}

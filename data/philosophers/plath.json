@@ -1,0 +1,29 @@
+{
+  "id": "plath",
+  "name": "西尔维亚·普拉斯",
+  "name_original": "Sylvia Plath",
+  "birth": "1932",
+  "death": "1963",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "自白派诗歌的代表，以极度坦诚的语言书写了女性、疯狂和死亡。",
+  "main_ideas": [
+    {
+      "id": "plath-theme",
+      "term": "死亡",
+      "summary": "核心主题：死亡、疯狂、女性、身体、父权"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-bell-jar",
+      "title": "钟形罩",
+      "relation": "primary"
+    }
+  ]
+}

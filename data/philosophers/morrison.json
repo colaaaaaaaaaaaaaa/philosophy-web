@@ -1,0 +1,29 @@
+{
+  "id": "morrison",
+  "name": "托妮·莫里森",
+  "name_original": "Toni Morrison",
+  "birth": "1931",
+  "death": "2019",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "以诗意的语言重构了美国黑人的历史、创伤和精神世界。",
+  "main_ideas": [
+    {
+      "id": "morrison-theme",
+      "term": "种族",
+      "summary": "核心主题：种族、创伤、母爱、历史、美国"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "beloved",
+      "title": "宠儿",
+      "relation": "primary"
+    }
+  ]
+}

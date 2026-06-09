@@ -1,0 +1,43 @@
+{
+  "id": "augustine",
+  "name": "奥古斯丁",
+  "name_original": "Augustine of Hippo",
+  "aliases": [
+    "奥古斯丁",
+    "Augustine"
+  ],
+  "birth": "354",
+  "death": "430",
+  "nationality": "罗马帝国（北非）",
+  "era": "medieval",
+  "schools": [
+    "scholasticism",
+    "idealism"
+  ],
+  "region": "roman",
+  "intro": "奥古斯丁（Augustine，354—430），基督教哲学奠基人之一，从摩尼教徒到皈依基督教，其自传《忏悔录》是西方文学中第一部真正的自传。他提出「原罪」说和「上帝之城」的概念，深刻影响了西方神学、政治哲学和内省文学传统。",
+  "main_ideas": [
+    {
+      "id": "augustine-free-will",
+      "term": "自由意志与原罪",
+      "summary": "上帝赋予人自由意志，但亚当误用了它，原罪由此进入世界。人靠自己的意志无法得救，需要上帝的恩典。恶不是实体，而是善的缺乏。"
+    },
+    {
+      "id": "augustine-city-of-god",
+      "term": "上帝之城",
+      "summary": "人类历史是「上帝之城」和「地上之城」的斗争。前者以爱上帝为根基，后者以爱自己为根基。基督徒虽生活在尘世，但真正的归属在天上。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "confessions",
+      "title": "忏悔录",
+      "relation": "primary"
+    },
+    {
+      "id": "city-of-god",
+      "title": "上帝之城",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "spinoza",
+  "name": "巴鲁赫·斯宾诺莎",
+  "name_original": "Baruch Spinoza",
+  "aliases": [
+    "斯宾诺莎",
+    "Spinoza"
+  ],
+  "birth": "1632-11-24",
+  "death": "1677-02-21",
+  "nationality": "荷兰",
+  "era": "early-modern",
+  "schools": [
+    "rationalism",
+    "pantheism"
+  ],
+  "region": "dutch",
+  "intro": "巴鲁赫·斯宾诺莎（Baruch Spinoza，1632—1677），荷兰哲学家，理性主义三巨头之一。他因异端思想被犹太社区驱逐，终身以磨镜片为生，过着极其简朴的生活。他提出「神即自然」的泛神论——上帝不是超越世界的人格神，而是自然本身。他的《伦理学》用几何学的公理-定理形式写成，追求数学般严格的哲学论证。",
+  "main_ideas": [
+    {
+      "id": "spinoza-god-nature",
+      "term": "神即自然",
+      "term_original": "Deus sive Natura",
+      "summary": "神和自然是同一个东西。不存在超越世界的人格神，万物都是神/自然的样式。理解了自然的必然规律，就理解了神。这被视为泛神论和唯物主义的先驱。"
+    },
+    {
+      "id": "spinoza-freedom",
+      "term": "自由是对必然的认识",
+      "summary": "真正的自由不是任性而为，而是理解事物的必然规律，并按照这种理解去行动。当你知道自己为什么做某事，你就不再是被动的奴隶。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "ethics-spinoza",
+      "title": "伦理学",
+      "relation": "primary"
+    }
+  ]
+}

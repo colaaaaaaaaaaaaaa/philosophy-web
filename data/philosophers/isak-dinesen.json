@@ -1,0 +1,29 @@
+{
+  "id": "isak-dinesen",
+  "name": "伊萨克·迪内森",
+  "name_original": "Isak Dinesen (Karen Blixen)",
+  "birth": "1885",
+  "death": "1962",
+  "nationality": "丹麦",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "danish",
+  "type": "writer",
+  "intro": "以《走出非洲》闻名，她将讲故事变成了最高的艺术。",
+  "main_ideas": [
+    {
+      "id": "isak-dinesen-theme",
+      "term": "非洲",
+      "summary": "核心主题：非洲、故事、命运、贵族"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "out-of-africa",
+      "title": "走出非洲",
+      "relation": "primary"
+    }
+  ]
+}

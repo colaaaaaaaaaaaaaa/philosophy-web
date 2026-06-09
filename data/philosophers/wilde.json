@@ -1,0 +1,29 @@
+{
+  "id": "wilde",
+  "name": "奥斯卡·王尔德",
+  "name_original": "Oscar Wilde",
+  "birth": "1854",
+  "death": "1900",
+  "nationality": "爱尔兰",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "唯美主义运动的灵魂人物，一生践行「为艺术而艺术」。",
+  "main_ideas": [
+    {
+      "id": "wilde-theme",
+      "term": "美",
+      "summary": "核心主题：美、道德、青春、艺术、社会"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-picture-of-dorian-gray",
+      "title": "道林·格雷的画像",
+      "relation": "primary"
+    }
+  ]
+}

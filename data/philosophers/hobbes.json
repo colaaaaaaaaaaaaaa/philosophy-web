@@ -1,0 +1,28 @@
+{
+  "id": "hobbes",
+  "name": "托马斯·霍布斯",
+  "name_original": "Thomas Hobbes",
+  "aliases": ["霍布斯", "Hobbes"],
+  "birth": "1588-04-05",
+  "death": "1679-12-04",
+  "nationality": "英国",
+  "era": "early-modern",
+  "schools": ["empiricism", "social-contract", "materialism"],
+  "region": "british",
+  "intro": "托马斯·霍布斯（Thomas Hobbes，1588—1679），英国哲学家，近代政治哲学的奠基人之一。他以机械唯物主义解释人类和世界——包括思想在内的一切都是运动中的物质。他在《利维坦》中描绘了「所有人对所有人的战争」的自然状态，论证人们必须通过社会契约让渡权利给一个绝对主权者来换取和平与安全。他的一句名言至今令人颤栗：在自然状态下，人生「孤独、贫困、肮脏、粗野且短暂」。",
+  "main_ideas": [
+    {
+      "id": "hobbes-state-of-nature",
+      "term": "自然状态与利维坦",
+      "summary": "在没有政府的状态下，人人为生存而战——「所有人对所有人的战争」。恐惧使人理性，理性使人订立社会契约：大家放弃各自为战的权利，赋予一个绝对主权者（利维坦）来维持和平。"
+    },
+    {
+      "id": "hobbes-mechanism",
+      "term": "机械唯物主义",
+      "summary": "整个宇宙——包括人的思想和情感——都可以用运动中的物质来解释。感觉是外部物体对我们的压力，思想是大脑中微小运动的痕迹。没有非物质的心灵，一切皆物质。"
+    }
+  ],
+  "representative_works": [
+    { "id": "leviathan", "title": "利维坦", "relation": "primary" }
+  ]
+}

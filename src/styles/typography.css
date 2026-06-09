@@ -1,0 +1,68 @@
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+  letter-spacing: var(--tracking-wide);
+}
+
+h1 { font-size: var(--text-3xl); font-family: var(--font-serif); font-weight: 700; }
+h2 { font-size: var(--text-xl); font-family: var(--font-serif); font-weight: 600; }
+h3 { font-size: var(--text-lg); font-weight: 600; }
+h4 { font-size: var(--text-base); font-weight: 600; }
+
+p {
+  margin-bottom: 0.75em;
+  line-height: var(--leading-relaxed);
+}
+
+p:last-child { margin-bottom: 0; }
+
+strong {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+blockquote {
+  margin: var(--space-md) 0;
+  padding: var(--space-md) var(--space-lg);
+  border-left: 3px solid var(--color-accent-soft);
+  background: var(--color-accent-bg);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/* ── Reading text ── */
+.reading-text {
+  font-family: var(--font-serif);
+  font-size: 1.125em;
+  line-height: var(--leading-loose);
+  max-width: var(--max-width-reading);
+  text-align: justify;
+  letter-spacing: 0.01em;
+  color: var(--color-text);
+}
+
+.reading-text mark {
+  background: var(--color-highlight);
+  color: var(--color-highlight-text);
+  padding: 0.1em 0.2em;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+/* ── Responsive type ── */
+@media (max-width: 768px) {
+  :root {
+    --text-3xl: 2rem;
+    --text-2xl: 1.5rem;
+    --text-xl: 1.25rem;
+    --text-lg: 1.125rem;
+    --text-base: 1rem;
+  }
+
+  .reading-text {
+    font-size: 1em;
+    line-height: 1.85;
+  }
+}

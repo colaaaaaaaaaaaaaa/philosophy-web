@@ -1,0 +1,62 @@
+{
+  "id": "camus",
+  "name": "阿尔贝·加缪",
+  "name_original": "Albert Camus",
+  "aliases": [
+    "加缪"
+  ],
+  "birth": "1913-11-07",
+  "death": "1960-01-04",
+  "nationality": "法国",
+  "era": "contemporary",
+  "schools": [
+    "existentialism",
+    "absurdism"
+  ],
+  "region": "french",
+  "intro": "阿尔贝·加缪（Albert Camus，1913—1960），法国作家、哲学家，存在主义与荒诞主义代表人物，1957年诺贝尔文学奖得主。他认为世界是荒诞的，但人应当在荒诞中反抗，而不是陷入虚无。代表作包括《局外人》《西西弗斯神话》《鼠疫》等。",
+  "main_ideas": [
+    {
+      "id": "camus-absurd",
+      "term": "荒诞",
+      "term_original": "L'Absurde",
+      "summary": "人在寻求意义的过程中与无意义的世界相遇，这种冲突就是荒诞。认识到荒诞不是终点，而是起点。",
+      "detail": "加缪认为，人天生渴望意义和秩序，但世界本身是冷漠、无意义的。当人的理性需求与世界的不合理性相遇，就产生了荒诞感。\n\n**三种对待荒诞的方式：**\n\n1. **生理自杀** — 放弃生命，逃避问题\n2. **哲学自杀** — 跳入宗教信仰或某种绝对理念，放弃理性追问\n3. **反抗** — 接受荒诞，在其中生活，保持清醒和尊严\n\n加缪认为前两种都是逃避，唯有反抗才是面对荒诞的正确姿态。"
+    },
+    {
+      "id": "camus-revolt",
+      "term": "反抗",
+      "term_original": "La Révolte",
+      "summary": "在认识到世界的荒诞之后，仍然坚持生活、坚持行动，这就是反抗。西西弗斯推石上山就是反抗的象征。",
+      "detail": "反抗不是暴力革命，而是一种态度：明知努力可能徒劳，仍然全力以赴；明知世界不公，仍然追求正义；明知生命终将结束，仍然热爱生活。\n\n在《西西弗斯神话》结尾，加缪写道：「应当想象西西弗斯是幸福的。」因为他在推石上山的每一次努力中找到了意义——或者说，他不需要意义，他的行动本身就是对荒诞的胜利。"
+    },
+    {
+      "id": "camus-stranger",
+      "term": "局外人",
+      "term_original": "L'Étranger",
+      "summary": "一个拒绝社会约定、不表演感情、忠于自身真实感受的人，被社会视为异类并加以惩罚。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-stranger",
+      "title": "局外人",
+      "relation": "primary"
+    },
+    {
+      "id": "myth-of-sisyphus",
+      "title": "西西弗斯神话",
+      "relation": "primary"
+    },
+    {
+      "id": "the-plague",
+      "title": "鼠疫",
+      "relation": "primary"
+    },
+    {
+      "id": "the-fall",
+      "title": "堕落",
+      "relation": "secondary"
+    }
+  ]
+}

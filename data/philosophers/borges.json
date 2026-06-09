@@ -1,0 +1,29 @@
+{
+  "id": "borges",
+  "name": "豪尔赫·路易斯·博尔赫斯",
+  "name_original": "Jorge Luis Borges",
+  "birth": "1899",
+  "death": "1986",
+  "nationality": "阿根廷",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "argentine",
+  "type": "writer",
+  "intro": "豪尔赫·路易斯·博尔赫斯（Jorge Luis Borges，1899—1986），阿根廷国家图书馆馆长，却在中年失明。他说命运同时给了他八十万册书和黑暗——于是他开始在脑海中构建无限的图书馆、分岔的花园和镜中的迷宫。他的短篇小说不是对现实的模仿，而是对现实的发明。每一个读过博尔赫斯的人，都再也无法用原来的方式看世界。",
+  "main_ideas": [
+    {
+      "id": "borges-theme",
+      "term": "迷宫",
+      "summary": "核心主题：迷宫、无限、书籍、时间、现实"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "ficciones",
+      "title": "小径分岔的花园",
+      "relation": "primary"
+    }
+  ]
+}

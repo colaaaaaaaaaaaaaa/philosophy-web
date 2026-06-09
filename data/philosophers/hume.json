@@ -1,0 +1,38 @@
+{
+  "id": "hume",
+  "name": "大卫·休谟",
+  "name_original": "David Hume",
+  "aliases": [
+    "休谟",
+    "Hume"
+  ],
+  "birth": "1711-05-07",
+  "death": "1776-08-25",
+  "nationality": "英国（苏格兰）",
+  "era": "early-modern",
+  "schools": [
+    "empiricism",
+    "skepticism"
+  ],
+  "region": "british",
+  "intro": "大卫·休谟（David Hume，1711—1776），苏格兰哲学家，经验主义的顶点。他把经验主义推到极致，得出了最激进的结论：因果性只是习惯联想、自我只是一束知觉、理性不能证明道德。他自称这些怀疑让他感到「哲学忧郁」，但清醒的头脑正是在这种不确定性中生活的智慧。",
+  "main_ideas": [
+    {
+      "id": "hume-causation",
+      "term": "因果只是习惯联想",
+      "summary": "我们看到A总是跟着B，就以为A「导致」了B。但我们从来没有感知到「因果力」本身。因果关系不是客观规律，而是心灵的习惯性联想。"
+    },
+    {
+      "id": "hume-is-ought",
+      "term": "是与应当的鸿沟",
+      "summary": "从「是什么」不能推岀「应当怎样」。事实陈述和道德陈述之间存在逻辑鸿沟。不能因为某事自然发生，就认为它是好的。这就是著名的「休谟法则」。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "treatise-human-nature",
+      "title": "人性论",
+      "relation": "primary"
+    }
+  ]
+}

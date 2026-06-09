@@ -1,0 +1,29 @@
+{
+  "id": "stendhal",
+  "name": "司汤达",
+  "name_original": "Stendhal",
+  "birth": "1783",
+  "death": "1842",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "法国现实主义文学先驱，《红与黑》是心理小说的奠基之作。",
+  "main_ideas": [
+    {
+      "id": "stendhal-theme",
+      "term": "野心",
+      "summary": "核心主题：野心、爱情、社会、个人"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-red-and-the-black",
+      "title": "红与黑",
+      "relation": "primary"
+    }
+  ]
+}

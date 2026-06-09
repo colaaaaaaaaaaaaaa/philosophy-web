@@ -1,0 +1,17 @@
+{
+  "id": "dickinson-poems",
+  "title": "狄金森诗选",
+  "title_original": "The Poems of Emily Dickinson",
+  "author_id": "dickinson",
+  "year": 1890,
+  "type": "book",
+  "summary": "狄金森一生写了近1800首诗，以极短的破折号和大写字母写出了关于死亡、永恒和灵魂最深邃的诗篇。",
+  "key_themes": [
+    "死亡",
+    "永恒",
+    "自然",
+    "灵魂",
+    "孤独"
+  ],
+  "excerpts": []
+}

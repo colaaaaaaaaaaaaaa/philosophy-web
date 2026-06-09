@@ -1,0 +1,29 @@
+{
+  "id": "bellow",
+  "name": "索尔·贝娄",
+  "name_original": "Saul Bellow",
+  "birth": "1915",
+  "death": "2005",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "诺贝尔奖得主，以知识分子视角深入探索了现代都市中人的内心生活。",
+  "main_ideas": [
+    {
+      "id": "bellow-theme",
+      "term": "知识分子",
+      "summary": "核心主题：知识分子、都市、存在、美国"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "herzog",
+      "title": "赫索格",
+      "relation": "primary"
+    }
+  ]
+}

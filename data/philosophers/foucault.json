@@ -1,0 +1,40 @@
+{
+  "id": "foucault",
+  "name": "米歇尔·福柯",
+  "name_original": "Michel Foucault",
+  "aliases": [
+    "福柯",
+    "Foucault"
+  ],
+  "birth": "1926-10-15",
+  "death": "1984-06-25",
+  "nationality": "法国",
+  "era": "contemporary",
+  "schools": [
+    "post-structuralism",
+    "structuralism"
+  ],
+  "region": "french",
+  "intro": "米歇尔·福柯（Foucault，1926—1984），法国哲学家，20世纪后期最具影响力的思想家之一。他研究那些被社会视为「理所当然」的事物——疯癫、疾病、犯罪、性——是如何在历史上被权力和知识共同建构出来的。他的「知识即权力」推翻了我们对科学中立性的幻想：「疯人」、「病人」、「罪犯」不是被发现的事实，而是被制造的身份。",
+  "main_ideas": [
+    {
+      "id": "foucault-power-knowledge",
+      "term": "知识-权力",
+      "term_original": "Pouvoir-savoir",
+      "summary": "知识和权力不是对立的——不是「知识让我们从权力中解放」，而是权力生产知识，知识反过来巩固权力。精神病学「发现」了疯子，同时也为监禁他们提供了科学依据。"
+    },
+    {
+      "id": "foucault-panopticon",
+      "term": "全景敞视",
+      "term_original": "Panoptique",
+      "summary": "现代权力不靠暴力拷打，而靠「监视的目光」。全景监狱的囚犯因为不知道是否正在被看守，就学会了自我规训。现代社会的学校、医院、工厂、社交媒体——都是全景监狱的变体。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "discipline-and-punish",
+      "title": "规训与惩罚",
+      "relation": "primary"
+    }
+  ]
+}

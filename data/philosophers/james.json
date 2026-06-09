@@ -1,0 +1,29 @@
+{
+  "id": "james",
+  "name": "亨利·詹姆斯",
+  "name_original": "Henry James",
+  "birth": "1843",
+  "death": "1916",
+  "nationality": "美国/英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "现代心理小说的先驱，在欧美文化的夹缝中精致地描绘了意识的内在景观。",
+  "main_ideas": [
+    {
+      "id": "james-theme",
+      "term": "意识",
+      "summary": "核心主题：意识、欧美、艺术、心理"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-portrait-of-a-lady",
+      "title": "一位女士的画像",
+      "relation": "primary"
+    }
+  ]
+}

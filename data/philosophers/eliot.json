@@ -1,0 +1,29 @@
+{
+  "id": "eliot",
+  "name": "乔治·艾略特",
+  "name_original": "George Eliot",
+  "birth": "1819",
+  "death": "1880",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "维多利亚时代最深刻的心理小说家，以哲学般的洞察力描绘人的道德选择。",
+  "main_ideas": [
+    {
+      "id": "eliot-theme",
+      "term": "道德",
+      "summary": "核心主题：道德、社区、命运、女性"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "middlemarch",
+      "title": "米德尔马契",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "beckett",
+  "name": "塞缪尔·贝克特",
+  "name_original": "Samuel Beckett",
+  "birth": "1906",
+  "death": "1989",
+  "nationality": "爱尔兰/法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "塞缪尔·贝克特（Samuel Beckett，1906—1989），荒诞派戏剧的代表人物。他用法语写作，因为用母语英语'太容易了'，用法语才能'有意识地写得贫乏'。《等待戈多》首演时，观众分成两派在剧院里打了起来——但这出关于两个流浪汉在一棵树下等一个永远不会来的人的戏，后来被投票为二十世纪最重要的英语戏剧。",
+  "main_ideas": [
+    {
+      "id": "beckett-theme",
+      "term": "等待",
+      "summary": "核心主题：等待、荒诞、沉默、失败、语言"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "waiting-for-godot",
+      "title": "等待戈多",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "xunzi",
+  "name": "荀子",
+  "name_original": "Xunzi",
+  "aliases": ["荀况", "Xunzi"],
+  "birth": "约前313",
+  "death": "约前238",
+  "nationality": "中国（战国·赵国）",
+  "era": "axial-age",
+  "schools": ["confucianism", "materialism"],
+  "region": "chinese",
+  "intro": "荀子（约前313—前238），名况，战国末期儒家思想家。与孟子相反，他主张「性恶论」——人性天生趋利避害，善是后天教化出来的。荀子的思想更为现实主义，他的学生韩非和李斯成为了法家的代表。",
+  "main_ideas": [
+    {
+      "id": "xunzi-evil-nature",
+      "term": "性恶论",
+      "summary": "人生来就有贪利、嫉恶、好声色的欲望，顺着这些欲望发展就是恶。但人可以通过礼法和教化改造自己——「人之性恶，其善者伪也」。「伪」是人为的意思，善是努力的结果。"
+    }
+  ],
+  "representative_works": [
+    { "id": "xunzi-book", "title": "荀子", "relation": "primary" }
+  ]
+}

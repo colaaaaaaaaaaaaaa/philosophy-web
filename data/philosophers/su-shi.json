@@ -1,0 +1,29 @@
+{
+  "id": "su-shi",
+  "name": "苏轼",
+  "name_original": "Su Shi",
+  "birth": "1037",
+  "death": "1101",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "中国文学史上最全面的天才——诗、词、文、书、画无一不精，以豁达的态度面对人生的跌宕。",
+  "main_ideas": [
+    {
+      "id": "su-shi-theme",
+      "term": "豁达",
+      "summary": "核心主题：豁达、自然、人生、困境"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "su-shi-poems",
+      "title": "东坡全集",
+      "relation": "primary"
+    }
+  ]
+}

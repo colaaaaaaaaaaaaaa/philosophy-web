@@ -1,0 +1,17 @@
+{
+  "id": "hamlet",
+  "title": "哈姆雷特",
+  "title_original": "Hamlet",
+  "author_id": "shakespeare",
+  "year": 1601,
+  "type": "book",
+  "summary": "丹麦王子哈姆雷特在父亲被叔父谋杀后装疯复仇的故事。'生存还是毁灭'的独白是一个人的全部困惑。",
+  "key_themes": [
+    "复仇",
+    "疯狂",
+    "死亡",
+    "道德",
+    "存在"
+  ],
+  "excerpts": []
+}

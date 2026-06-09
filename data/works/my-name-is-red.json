@@ -1,0 +1,17 @@
+{
+  "id": "my-name-is-red",
+  "title": "我的名字叫红",
+  "title_original": "Benim Adım Kırmızı",
+  "author_id": "pamuk",
+  "year": 1998,
+  "type": "book",
+  "summary": "16世纪伊斯坦布尔的细密画坊中，一位画师被谋杀。每一章都由不同人物——包括尸体、金币、红色本身——来叙述。",
+  "key_themes": [
+    "东西方",
+    "艺术",
+    "伊斯坦布尔",
+    "细密画",
+    "谋杀"
+  ],
+  "excerpts": []
+}

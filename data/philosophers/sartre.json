@@ -1,0 +1,57 @@
+{
+  "id": "sartre",
+  "name": "让-保罗·萨特",
+  "name_original": "Jean-Paul Sartre",
+  "aliases": [
+    "萨特"
+  ],
+  "birth": "1905-06-21",
+  "death": "1980-04-15",
+  "nationality": "法国",
+  "era": "contemporary",
+  "schools": [
+    "existentialism",
+    "phenomenology",
+    "marxism"
+  ],
+  "region": "french",
+  "intro": "让-保罗·萨特（Jean-Paul Sartre，1905—1980），法国哲学家、作家、政治活动家，存在主义的核心代表人物。他拒绝接受1964年诺贝尔文学奖，是第一位主动拒绝诺贝尔奖的人。萨特将存在主义概括为「存在先于本质」——人首先存在、出现、登场，然后才通过自己的选择和行动来定义自己是谁。他与伴侣西蒙娜·德·波伏娃共同构成了二十世纪法国思想界的核心。",
+  "main_ideas": [
+    {
+      "id": "sartre-existence-precedes-essence",
+      "term": "存在先于本质",
+      "term_original": "L'existence précède l'essence",
+      "summary": "人不像一把剪刀——剪刀在被制造出来之前，它的用途（本质）已经设计好了。人则相反：先存在于世上，然后通过自由选择和行动来创造自己的本质。",
+      "detail": "这是萨特存在主义的出发点。如果上帝不存在，就没有一个预先设定好的「人性」。人不是被设计出来的，而是被「扔」到这个世界上的。\n\n这意味着：\n- **没有预设的人性** — 你是什么取决于你做了什么\n- **人是自由的** — 不能以「天性如此」或「身不由己」为借口\n- **人必须为自己负责** — 你的选择不仅定义了你，也为全人类树立了一个榜样\n\n萨特说：「人被判决为自由的。」自由不是恩赐，而是一种无法逃避的责任。"
+    },
+    {
+      "id": "sartre-bad-faith",
+      "term": "自欺",
+      "term_original": "Mauvaise foi",
+      "summary": "当一个人假装自己不是自由的、把自己当成一个被决定的「东西」来逃避责任时，他就在自欺。例如服务员只把自己当成「服务员」的角色，而逃避了自己作为自由个体的全部可能性。"
+    },
+    {
+      "id": "sartre-hell-is-others",
+      "term": "他人即地狱",
+      "term_original": "L'enfer, c'est les autres",
+      "summary": "他人的目光将我们客体化，使我们感到被审视、被定义。但他人也是我们认识自己的镜子。真正的自由需要在他人的注视下保持自我。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "being-and-nothingness",
+      "title": "存在与虚无",
+      "relation": "primary"
+    },
+    {
+      "id": "existentialism-is-a-humanism",
+      "title": "存在主义是一种人道主义",
+      "relation": "primary"
+    },
+    {
+      "id": "nausea",
+      "title": "恶心",
+      "relation": "secondary"
+    }
+  ]
+}

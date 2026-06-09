@@ -1,0 +1,39 @@
+{
+  "id": "husserl",
+  "name": "埃德蒙德·胡塞尔",
+  "name_original": "Edmund Husserl",
+  "aliases": [
+    "胡塞尔",
+    "Husserl"
+  ],
+  "birth": "1859-04-08",
+  "death": "1938-04-27",
+  "nationality": "德国",
+  "era": "contemporary",
+  "schools": [
+    "phenomenology"
+  ],
+  "region": "german",
+  "intro": "埃德蒙德·胡塞尔（Husserl，1859—1938），现象学创始人。他试图让哲学成为一门「严格的科学」，提出「回到事物本身」——悬置我们对世界的一切预设和理论，直接描述意识中呈现的现象。他的「意向性」概念（一切意识都是关于某物的意识）深刻影响了海德格尔、萨特和整个欧陆哲学传统。",
+  "main_ideas": [
+    {
+      "id": "husserl-phenomenological-epoche",
+      "term": "现象学悬置",
+      "term_original": "Epoché",
+      "summary": "将我们对世界的所有预设——科学知识、常识信念、是否存在外部世界——全部「放进括号」悬置起来。然后纯粹描述意识中直接给予的东西。不是否认世界的存在，而是回到比存在判断更原初的经验层面。"
+    },
+    {
+      "id": "husserl-intentionality",
+      "term": "意向性",
+      "term_original": "Intentionalität",
+      "summary": "意识总是「关于」某物的意识——我看见一棵树，我记得一首歌，我害怕死亡。意识不是空的容器，而是一束指向世界的光。这是现象学的出发点：研究意识如何构造对象。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "logical-investigations",
+      "title": "逻辑研究",
+      "relation": "primary"
+    }
+  ]
+}

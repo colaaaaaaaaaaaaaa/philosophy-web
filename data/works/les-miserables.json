@@ -1,0 +1,17 @@
+{
+  "id": "les-miserables",
+  "title": "悲惨世界",
+  "title_original": "Les Misérables",
+  "author_id": "hugo",
+  "year": 1862,
+  "type": "book",
+  "summary": "因偷一块面包被判十九年的冉阿让，化名重生却始终被追捕。以史诗笔触书写了底层人民的苦难和人性的救赎。",
+  "key_themes": [
+    "正义",
+    "法律",
+    "革命",
+    "救赎",
+    "苦难"
+  ],
+  "excerpts": []
+}

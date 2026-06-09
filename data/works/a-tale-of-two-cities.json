@@ -1,0 +1,17 @@
+{
+  "id": "a-tale-of-two-cities",
+  "title": "双城记",
+  "title_original": "A Tale of Two Cities",
+  "author_id": "dickens",
+  "year": 1859,
+  "type": "book",
+  "summary": "'那是最好的时代，也是最坏的时代。'以法国大革命为背景，律师卡顿为了心爱的露西代替她丈夫走上了断头台。",
+  "key_themes": [
+    "革命",
+    "牺牲",
+    "爱情",
+    "巴黎",
+    "伦敦"
+  ],
+  "excerpts": []
+}

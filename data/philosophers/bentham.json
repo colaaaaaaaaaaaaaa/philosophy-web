@@ -1,0 +1,28 @@
+{
+  "id": "bentham",
+  "name": "杰里米·边沁",
+  "name_original": "Jeremy Bentham",
+  "aliases": ["边沁", "Bentham"],
+  "birth": "1748-02-15",
+  "death": "1832-06-06",
+  "nationality": "英国",
+  "era": "19th-century",
+  "schools": ["utilitarianism"],
+  "region": "british",
+  "intro": "杰里米·边沁（Jeremy Bentham，1748—1832），英国哲学家、法学家，功利主义创始人。他提出「最大多数人的最大幸福」作为衡量一切行为、法律和制度的唯一标准。他的功利主义不是抽象的哲学游戏，而是旨在改革英国法律和社会的激进方案——他设计的「全景监狱」成为福柯分析现代权力的经典案例。",
+  "main_ideas": [
+    {
+      "id": "bentham-utility",
+      "term": "功利原则",
+      "summary": "自然将人置于痛苦和快乐的主宰之下。判断一个行为对不对，唯一的标准是它是否增进了幸福或减少了痛苦。所有快乐在质上没有区别——针戏与诗歌一样好，只要带来等量快乐。"
+    },
+    {
+      "id": "bentham-hedonic-calculus",
+      "term": "快乐计算法",
+      "summary": "边沁试图用数学方法计算快乐：强度、持续时间、确定性、远近程度、繁殖力、纯度、广度（受多少人影响）。政策制定者应该选择对这些指标总和最大的方案。"
+    }
+  ],
+  "representative_works": [
+    { "id": "principles-of-morals", "title": "道德与立法原理导论", "relation": "primary" }
+  ]
+}

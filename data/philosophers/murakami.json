@@ -1,0 +1,34 @@
+{
+  "id": "murakami",
+  "name": "村上春树",
+  "name_original": "Haruki Murakami",
+  "birth": "1949",
+  "death": "",
+  "nationality": "日本",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "japanese",
+  "type": "writer",
+  "intro": "将超现实与现实、流行文化与严肃文学无缝融合，影响了全世界的读者。",
+  "main_ideas": [
+    {
+      "id": "murakami-theme",
+      "term": "孤独",
+      "summary": "核心主题：孤独、超现实、爵士、寻找、青春"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "norwegian-wood",
+      "title": "挪威的森林",
+      "relation": "primary"
+    },
+    {
+      "id": "kafka-on-the-shore",
+      "title": "海边的卡夫卡",
+      "relation": "secondary"
+    }
+  ]
+}

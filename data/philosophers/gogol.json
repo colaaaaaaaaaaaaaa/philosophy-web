@@ -1,0 +1,34 @@
+{
+  "id": "gogol",
+  "name": "果戈理",
+  "name_original": "Nikolai Gogol",
+  "birth": "1809",
+  "death": "1852",
+  "nationality": "俄国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "russian",
+  "type": "writer",
+  "intro": "俄国现实主义文学的奠基人，以荒诞的笔触写尽俄罗斯的官僚与灵魂。",
+  "main_ideas": [
+    {
+      "id": "gogol-theme",
+      "term": "荒诞",
+      "summary": "核心主题：荒诞、官僚、灵魂、俄罗斯"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "dead-souls",
+      "title": "死魂灵",
+      "relation": "primary"
+    },
+    {
+      "id": "the-overcoat",
+      "title": "外套",
+      "relation": "secondary"
+    }
+  ]
+}

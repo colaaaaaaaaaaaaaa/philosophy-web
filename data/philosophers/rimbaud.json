@@ -1,0 +1,29 @@
+{
+  "id": "rimbaud",
+  "name": "兰波",
+  "name_original": "Arthur Rimbaud",
+  "birth": "1854",
+  "death": "1891",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "天才少年诗人，16-20岁间写完了全部作品后永远离开了文学，改变了现代诗歌的面貌。",
+  "main_ideas": [
+    {
+      "id": "rimbaud-theme",
+      "term": "通感",
+      "summary": "核心主题：通感、幻觉、自由、少年"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "a-season-in-hell",
+      "title": "地狱一季",
+      "relation": "primary"
+    }
+  ]
+}

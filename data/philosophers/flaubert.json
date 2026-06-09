@@ -1,0 +1,29 @@
+{
+  "id": "flaubert",
+  "name": "福楼拜",
+  "name_original": "Gustave Flaubert",
+  "birth": "1821",
+  "death": "1880",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "福楼拜（Gustave Flaubert，1821—1880），为文学献身的苦行僧。他每天写作十二个小时，有时只写出一个句子——但那个句子必须是唯一正确的。《包法利夫人》花了他五年，当朋友问他爱玛的原型是谁时，他回答：'包法利夫人就是我。'小说出版后他被控伤风败俗上了法庭——'文艺不能无耻到这种地步'——他赢了。",
+  "main_ideas": [
+    {
+      "id": "flaubert-theme",
+      "term": "现实主义",
+      "summary": "核心主题：现实主义、平庸、激情、文体"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "madame-bovary",
+      "title": "包法利夫人",
+      "relation": "primary"
+    }
+  ]
+}

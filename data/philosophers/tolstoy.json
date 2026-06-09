@@ -1,0 +1,34 @@
+{
+  "id": "tolstoy",
+  "name": "列夫·托尔斯泰",
+  "name_original": "Leo Tolstoy",
+  "birth": "1828",
+  "death": "1910",
+  "nationality": "俄国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "russian",
+  "type": "writer",
+  "intro": "列夫·托尔斯泰（Leo Tolstoy，1828—1910），俄国文学的巨人，也是一生都在与自己的良心搏斗的人。他出身贵族，却追求简朴的农民生活；他写出了《战争与和平》这样浩瀚的史诗，晚年却宣称一切艺术都是无用的。他82岁时离家出走，死在了一个小火车站——一生都在寻找真实的路上。",
+  "main_ideas": [
+    {
+      "id": "tolstoy-theme",
+      "term": "战争",
+      "summary": "核心主题：战争、和平、爱情、死亡、道德"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "war-and-peace",
+      "title": "战争与和平",
+      "relation": "primary"
+    },
+    {
+      "id": "anna-karenina",
+      "title": "安娜·卡列尼娜",
+      "relation": "primary"
+    }
+  ]
+}

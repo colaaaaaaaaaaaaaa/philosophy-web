@@ -1,0 +1,34 @@
+{
+  "id": "marquez",
+  "name": "加西亚·马尔克斯",
+  "name_original": "Gabriel García Márquez",
+  "birth": "1927",
+  "death": "2014",
+  "nationality": "哥伦比亚",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "colombian",
+  "type": "writer",
+  "intro": "加西亚·马尔克斯（Gabriel García Márquez，1927—2014），哥伦比亚记者和小说家，魔幻现实主义的大师。他说他写的所有奇幻——黄蝴蝶、升天的少女、四年不停的雨——都是他外祖母讲故事的语调：以最平静的口吻讲述最不可能的事。《百年孤独》的初稿他写了十八个月，每天抽六包烟，家里的车卖了付邮费把稿子寄给出版社——剩下的就是文学史了。",
+  "main_ideas": [
+    {
+      "id": "marquez-theme",
+      "term": "魔幻",
+      "summary": "核心主题：魔幻、孤独、历史、家族、时间"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "one-hundred-years-of-solitude",
+      "title": "百年孤独",
+      "relation": "primary"
+    },
+    {
+      "id": "love-in-the-time-of-cholera",
+      "title": "霍乱时期的爱情",
+      "relation": "secondary"
+    }
+  ]
+}

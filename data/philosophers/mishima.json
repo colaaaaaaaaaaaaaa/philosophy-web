@@ -1,0 +1,34 @@
+{
+  "id": "mishima",
+  "name": "三岛由纪夫",
+  "name_original": "Yukio Mishima",
+  "birth": "1925",
+  "death": "1970",
+  "nationality": "日本",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "japanese",
+  "type": "writer",
+  "intro": "三岛由纪夫（Yukio Mishima，1925—1970），日本战后文学最耀眼也最骇人的天才。他三度入围诺贝尔文学奖，同时沉迷于健美、剑道和极端民族主义。他以极其精致的文体写出了《金阁寺》——一个口吃僧人对美的执念最终以烧毁金阁寺告终——这简直是他自己命运的预演。1970年他在自卫队总部切腹自杀。",
+  "main_ideas": [
+    {
+      "id": "mishima-theme",
+      "term": "美",
+      "summary": "核心主题：美、死亡、武士道、肉体、毁灭"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-temple-of-the-golden-pavilion",
+      "title": "金阁寺",
+      "relation": "primary"
+    },
+    {
+      "id": "confessions-of-a-mask",
+      "title": "假面的告白",
+      "relation": "secondary"
+    }
+  ]
+}

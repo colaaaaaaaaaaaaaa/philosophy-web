@@ -1,0 +1,29 @@
+{
+  "id": "austen",
+  "name": "简·奥斯汀",
+  "name_original": "Jane Austen",
+  "birth": "1775",
+  "death": "1817",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "简·奥斯汀（Jane Austen，1775—1817），英国文学中最精致的社会观察者。她一生未婚，在汉普郡乡村的牧师住宅里，在一张小桌子上用极小的字迹写下了六部完美的小说。她从不写英雄和战争——只写'三四个乡村家庭'的客厅、舞会和散步。但正是在这方寸之地，她用反讽做手术刀，解剖了整个阶级社会。",
+  "main_ideas": [
+    {
+      "id": "austen-theme",
+      "term": "爱情",
+      "summary": "核心主题：爱情、婚姻、阶级、反讽、女性"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "pride-and-prejudice",
+      "title": "傲慢与偏见",
+      "relation": "primary"
+    }
+  ]
+}

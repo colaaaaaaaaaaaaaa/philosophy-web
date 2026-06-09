@@ -1,0 +1,30 @@
+{
+  "id": "heidegger",
+  "name": "马丁·海德格尔",
+  "name_original": "Martin Heidegger",
+  "aliases": ["海德格尔", "Heidegger"],
+  "birth": "1889-09-26",
+  "death": "1976-05-26",
+  "nationality": "德国",
+  "era": "contemporary",
+  "schools": ["phenomenology", "existentialism"],
+  "region": "german",
+  "intro": "马丁·海德格尔（Heidegger，1889—1976），20世纪最有影响力也最富争议的哲学家。他追问「存在」本身的意义——不是问这个或那个存在者是什么，而是问「存在者存在」这件事意味着什么。他的《存在与时间》分析了人的「此在」——我们不是中性的观察者，而是被抛入世界、操心着、终有一死的存在者。",
+  "main_ideas": [
+    {
+      "id": "heidegger-dasein",
+      "term": "此在",
+      "term_original": "Dasein",
+      "summary": "人是特殊的「此在」——我们是唯一会追问存在意义的存在者。我们不是与世界对立的「主体」，而是「在世存在」——在世界之中的、沉浸于日常操劳的、与他人共在的。"
+    },
+    {
+      "id": "heidegger-being-toward-death",
+      "term": "向死而生",
+      "term_original": "Sein-zum-Tode",
+      "summary": "直面死亡是获得本真生活的关键。大多数人逃避死亡——「人总是会死的，但不是我，不是现在」。只有真正接受了自己的必死性，才能从日常的麻木中醒来，珍惜每一个瞬间，活出属于自己的生命。"
+    }
+  ],
+  "representative_works": [
+    { "id": "being-and-time", "title": "存在与时间", "relation": "primary" }
+  ]
+}

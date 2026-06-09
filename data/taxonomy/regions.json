@@ -1,0 +1,114 @@
+[
+  {
+    "key": "western",
+    "label": "西方"
+  },
+  {
+    "key": "eastern",
+    "label": "东方"
+  },
+  {
+    "key": "chinese",
+    "label": "中国"
+  },
+  {
+    "key": "indian",
+    "label": "印度"
+  },
+  {
+    "key": "german",
+    "label": "德国"
+  },
+  {
+    "key": "french",
+    "label": "法国"
+  },
+  {
+    "key": "british",
+    "label": "英国"
+  },
+  {
+    "key": "greek",
+    "label": "希腊"
+  },
+  {
+    "key": "roman",
+    "label": "罗马"
+  },
+  {
+    "key": "american",
+    "label": "美国"
+  },
+  {
+    "key": "dutch",
+    "label": "荷兰"
+  },
+  {
+    "key": "danish",
+    "label": "丹麦"
+  },
+  {
+    "key": "italian",
+    "label": "意大利"
+  },
+  {
+    "key": "spanish",
+    "label": "西班牙"
+  },
+  {
+    "key": "russian",
+    "label": "俄国"
+  },
+  {
+    "key": "japanese",
+    "label": "日本"
+  },
+  {
+    "key": "argentine",
+    "label": "阿根廷"
+  },
+  {
+    "key": "colombian",
+    "label": "哥伦比亚"
+  },
+  {
+    "key": "chilean",
+    "label": "智利"
+  },
+  {
+    "key": "peruvian",
+    "label": "秘鲁"
+  },
+  {
+    "key": "portuguese",
+    "label": "葡萄牙"
+  },
+  {
+    "key": "czech",
+    "label": "捷克"
+  },
+  {
+    "key": "turkish",
+    "label": "土耳其"
+  },
+  {
+    "key": "canadian",
+    "label": "加拿大"
+  },
+  {
+    "key": "norwegian",
+    "label": "挪威"
+  },
+  {
+    "key": "swedish",
+    "label": "瑞典"
+  },
+  {
+    "key": "egyptian",
+    "label": "埃及"
+  },
+  {
+    "key": "southafrican",
+    "label": "南非"
+  }
+]

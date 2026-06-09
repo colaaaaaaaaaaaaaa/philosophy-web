@@ -1,0 +1,29 @@
+{
+  "id": "conrad",
+  "name": "约瑟夫·康拉德",
+  "name_original": "Joseph Conrad",
+  "birth": "1857",
+  "death": "1924",
+  "nationality": "英国（波兰裔）",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "用英语写作的波兰裔作家，深入探索了人性在极端处境下的黑暗。",
+  "main_ideas": [
+    {
+      "id": "conrad-theme",
+      "term": "黑暗",
+      "summary": "核心主题：黑暗、殖民地、人性、海洋"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "heart-of-darkness",
+      "title": "黑暗的心",
+      "relation": "primary"
+    }
+  ]
+}

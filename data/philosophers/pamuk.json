@@ -1,0 +1,29 @@
+{
+  "id": "pamuk",
+  "name": "奥尔罕·帕慕克",
+  "name_original": "Orhan Pamuk",
+  "birth": "1952",
+  "death": "",
+  "nationality": "土耳其",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "turkish",
+  "type": "writer",
+  "intro": "横跨东西方文化的土耳其作家，在伊斯坦布尔的街头巷尾里探寻身份与记忆。",
+  "main_ideas": [
+    {
+      "id": "pamuk-theme",
+      "term": "东西方",
+      "summary": "核心主题：东西方、身份、伊斯坦布尔、记忆、细密画"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "my-name-is-red",
+      "title": "我的名字叫红",
+      "relation": "primary"
+    }
+  ]
+}

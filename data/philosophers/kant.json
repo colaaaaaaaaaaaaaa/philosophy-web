@@ -1,0 +1,56 @@
+{
+  "id": "kant",
+  "name": "伊曼努尔·康德",
+  "name_original": "Immanuel Kant",
+  "aliases": [
+    "康德"
+  ],
+  "birth": "1724-04-22",
+  "death": "1804-02-12",
+  "nationality": "普鲁士（德国）",
+  "era": "early-modern",
+  "schools": [
+    "kantianism",
+    "idealism"
+  ],
+  "region": "german",
+  "intro": "伊曼努尔·康德（Immanuel Kant，1724—1804），德国古典哲学创始人，启蒙运动最后一位主要哲学家。他一生未离开过家乡柯尼斯堡，生活极其规律，却掀起了一场哲学上的「哥白尼革命」——不是知识符合对象，而是对象符合知识。他的三大批判重新奠基了形而上学、伦理学和美学。",
+  "main_ideas": [
+    {
+      "id": "kant-categorical-imperative",
+      "term": "绝对命令",
+      "term_original": "Kategorischer Imperativ",
+      "summary": "道德法则必须是普遍可适用、无条件遵守的理性法则。只按照你同时愿意它成为普遍法则的准则去行动。",
+      "detail": "康德的道德哲学建立在一个核心原则之上：道德法则不是来自经验、宗教或情感，而是来自纯粹实践理性。\n\n**绝对命令的三种表述：**\n\n1. **普遍法则公式**：只按照你同时愿意它成为一条普遍法则的准则去行动\n2. **人性公式**：永远不要把人性——无论是你自己还是他人——仅仅当作手段，而要始终同时当作目的\n3. **自律公式**：每个理性存在者都是道德法则的立法者\n\n绝对命令不是告诉你「做什么」，而是告诉你「怎么判断」——在做任何事之前，问自己：如果所有人都这样做，这个世界还能成立吗？"
+    },
+    {
+      "id": "kant-phenomena-noumena",
+      "term": "现象与物自体",
+      "term_original": "Phänomen und Noumenon",
+      "summary": "人类只能认知现象界（事物向我们呈现的样子），物自体（事物本身）超越经验，不可知。这是康德哲学「哥白尼革命」的核心。"
+    },
+    {
+      "id": "kant-sapere-aude",
+      "term": "敢于认知",
+      "term_original": "Sapere Aude",
+      "summary": "启蒙就是人类摆脱自我招致的未成年状态。要有勇气运用你自己的理智。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "critique-of-pure-reason",
+      "title": "纯粹理性批判",
+      "relation": "primary"
+    },
+    {
+      "id": "critique-of-practical-reason",
+      "title": "实践理性批判",
+      "relation": "primary"
+    },
+    {
+      "id": "groundwork-metaphysics-of-morals",
+      "title": "道德形而上学奠基",
+      "relation": "secondary"
+    }
+  ]
+}

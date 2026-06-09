@@ -1,0 +1,29 @@
+{
+  "id": "du-fu",
+  "name": "杜甫",
+  "name_original": "Du Fu",
+  "birth": "712",
+  "death": "770",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "中国诗圣，以沉郁顿挫的笔力记录了安史之乱中人民的苦难。",
+  "main_ideas": [
+    {
+      "id": "du-fu-theme",
+      "term": "苦难",
+      "summary": "核心主题：苦难、历史、家国、人民"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "du-fu-poems",
+      "title": "杜工部集",
+      "relation": "primary"
+    }
+  ]
+}

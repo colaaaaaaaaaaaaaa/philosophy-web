@@ -1,0 +1,29 @@
+{
+  "id": "cortazar",
+  "name": "胡利奥·科塔萨尔",
+  "name_original": "Julio Cortázar",
+  "birth": "1914",
+  "death": "1984",
+  "nationality": "阿根廷",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "argentine",
+  "type": "writer",
+  "intro": "拉丁美洲文学爆炸的核心人物，以游戏般的叙事打破现实的边界。",
+  "main_ideas": [
+    {
+      "id": "cortazar-theme",
+      "term": "游戏",
+      "summary": "核心主题：游戏、现实、幻境、自由"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "hopscotch",
+      "title": "跳房子",
+      "relation": "primary"
+    }
+  ]
+}

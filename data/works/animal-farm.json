@@ -1,0 +1,17 @@
+{
+  "id": "animal-farm",
+  "title": "动物庄园",
+  "title_original": "Animal Farm",
+  "author_id": "orwell",
+  "year": 1945,
+  "type": "book",
+  "summary": "庄园里的动物赶走了人类农场主。猪逐渐篡夺了权力，修改了戒律——'所有动物一律平等，但有些动物更加平等。'",
+  "key_themes": [
+    "革命",
+    "极权",
+    "背叛",
+    "寓言",
+    "平等"
+  ],
+  "excerpts": []
+}

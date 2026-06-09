@@ -1,0 +1,29 @@
+{
+  "id": "kundera",
+  "name": "米兰·昆德拉",
+  "name_original": "Milan Kundera",
+  "birth": "1929",
+  "death": "2023",
+  "nationality": "捷克/法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "czech",
+  "type": "writer",
+  "intro": "以哲学的方式写小说，探讨了存在的轻与重、记忆与遗忘。",
+  "main_ideas": [
+    {
+      "id": "kundera-theme",
+      "term": "存在",
+      "summary": "核心主题：存在、轻重、媚俗、流亡、记忆"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-unbearable-lightness-of-being",
+      "title": "生命中不能承受之轻",
+      "relation": "primary"
+    }
+  ]
+}

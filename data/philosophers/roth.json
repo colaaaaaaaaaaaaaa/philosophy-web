@@ -1,0 +1,29 @@
+{
+  "id": "roth",
+  "name": "菲利普·罗斯",
+  "name_original": "Philip Roth",
+  "birth": "1933",
+  "death": "2018",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "以惊人的坦诚描绘了美国犹太人的身份、欲望和历史困境。",
+  "main_ideas": [
+    {
+      "id": "roth-theme",
+      "term": "犹太",
+      "summary": "核心主题：犹太、美国、欲望、身份、老化"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "american-pastoral",
+      "title": "美国牧歌",
+      "relation": "primary"
+    }
+  ]
+}

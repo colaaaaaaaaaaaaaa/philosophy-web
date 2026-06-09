@@ -1,0 +1,29 @@
+{
+  "id": "strindberg",
+  "name": "斯特林堡",
+  "name_original": "August Strindberg",
+  "birth": "1849",
+  "death": "1912",
+  "nationality": "瑞典",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "swedish",
+  "type": "writer",
+  "intro": "瑞典现代文学的开创者，以极端的主观性探索了两性战争和灵魂的黑暗。",
+  "main_ideas": [
+    {
+      "id": "strindberg-theme",
+      "term": "两性",
+      "summary": "核心主题：两性、疯狂、权力、自然主义"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "miss-julie",
+      "title": "朱莉小姐",
+      "relation": "primary"
+    }
+  ]
+}

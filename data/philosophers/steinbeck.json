@@ -1,0 +1,29 @@
+{
+  "id": "steinbeck",
+  "name": "约翰·斯坦贝克",
+  "name_original": "John Steinbeck",
+  "birth": "1902",
+  "death": "1968",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "以深切的同情描绘了大萧条时期美国底层人民的挣扎。",
+  "main_ideas": [
+    {
+      "id": "steinbeck-theme",
+      "term": "大萧条",
+      "summary": "核心主题：大萧条、穷人、美国、土地、愤怒"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-grapes-of-wrath",
+      "title": "愤怒的葡萄",
+      "relation": "primary"
+    }
+  ]
+}

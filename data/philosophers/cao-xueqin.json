@@ -1,0 +1,29 @@
+{
+  "id": "cao-xueqin",
+  "name": "曹雪芹",
+  "name_original": "Cao Xueqin",
+  "birth": "约1715",
+  "death": "约1763",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "曹雪芹（约1715—约1763），中国最伟大小说的作者。他出身于显赫的江宁织造曹家，少年时亲历了家族的繁华与衰败。晚年他在北京西郊的黄叶村贫病交加中写作《红楼梦》——'满纸荒唐言，一把辛酸泪'——只完成了前八十回便去世了。这部未完成的小说，至今仍是汉语文学中不可逾越的高峰。",
+  "main_ideas": [
+    {
+      "id": "cao-xueqin-theme",
+      "term": "爱情",
+      "summary": "核心主题：爱情、家族、幻灭、美学、社会"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "dream-of-the-red-chamber",
+      "title": "红楼梦",
+      "relation": "primary"
+    }
+  ]
+}

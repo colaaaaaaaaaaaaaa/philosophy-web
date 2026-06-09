@@ -1,0 +1,33 @@
+{
+  "id": "adorno",
+  "name": "西奥多·阿多诺",
+  "name_original": "Theodor W. Adorno",
+  "aliases": [
+    "阿多诺",
+    "Adorno"
+  ],
+  "birth": "1903-09-11",
+  "death": "1969-08-06",
+  "nationality": "德国",
+  "era": "contemporary",
+  "schools": [
+    "critical-theory",
+    "marxism"
+  ],
+  "region": "german",
+  "intro": "西奥多·阿多诺（Adorno，1903—1969），德国哲学家、社会学家，法兰克福学派的核心人物。他批判资本主义「文化产业」——流行音乐、商业电影、大众娱乐——不是满足人的需求，而是制造虚假需求，使人变成被动的消费者。他在奥斯维辛之后追问：在极端的恶发生之后，诗歌还能写吗？哲学还能做什么？",
+  "main_ideas": [
+    {
+      "id": "adorno-culture-industry",
+      "term": "文化产业批判",
+      "summary": "大众文化不是自发的民间表达，而是工厂化生产的商品。它用廉价娱乐麻醉人的批判能力，让人满足于「虚假幸福」，不再质疑社会的压迫结构。自由时间变成了另一种消费。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "dialectic-of-enlightenment",
+      "title": "启蒙辩证法",
+      "relation": "primary"
+    }
+  ]
+}

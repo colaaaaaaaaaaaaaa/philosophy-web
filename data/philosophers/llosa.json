@@ -1,0 +1,29 @@
+{
+  "id": "llosa",
+  "name": "马里奥·巴尔加斯·略萨",
+  "name_original": "Mario Vargas Llosa",
+  "birth": "1936",
+  "death": "",
+  "nationality": "秘鲁",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "peruvian",
+  "type": "writer",
+  "intro": "拉美文学爆炸的代表人物，以复杂的叙事结构描绘权力和欲望。",
+  "main_ideas": [
+    {
+      "id": "llosa-theme",
+      "term": "权力",
+      "summary": "核心主题：权力、欲望、秘鲁、结构"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "conversation-in-the-cathedral",
+      "title": "酒吧长谈",
+      "relation": "primary"
+    }
+  ]
+}

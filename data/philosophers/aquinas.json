@@ -1,0 +1,38 @@
+{
+  "id": "aquinas",
+  "name": "托马斯·阿奎那",
+  "name_original": "Thomas Aquinas",
+  "aliases": [
+    "阿奎那",
+    "Aquinas"
+  ],
+  "birth": "1225",
+  "death": "1274",
+  "nationality": "意大利",
+  "era": "medieval",
+  "schools": [
+    "scholasticism",
+    "aristotelianism"
+  ],
+  "region": "italian",
+  "intro": "托马斯·阿奎那（Thomas Aquinas，1225—1274），中世纪经院哲学最伟大的代表。他将亚里士多德的哲学与基督教神学整合为一个庞大的思想体系，提出「五路证明」来论证上帝的存在。他的《神学大全》是中世纪思想的巅峰之作，至今仍是天主教神学的基石。",
+  "main_ideas": [
+    {
+      "id": "aquinas-five-ways",
+      "term": "五路证明",
+      "summary": "阿奎那用五种理性论证来证明上帝存在：运动的第一推动者、因果链的第一因、必然存在的根据、至善的标准、目的论的安排者。这些论证不依赖信仰，纯粹用理性推理。"
+    },
+    {
+      "id": "aquinas-faith-reason",
+      "term": "信仰与理性的调和",
+      "summary": "信仰和理性不矛盾，是两条通向真理的不同道路。理性可以证明某些真理（如上帝存在），但另一些真理（如三位一体）超越理性，只能靠启示接受。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "summa-theologica",
+      "title": "神学大全",
+      "relation": "primary"
+    }
+  ]
+}

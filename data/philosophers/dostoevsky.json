@@ -1,0 +1,39 @@
+{
+  "id": "dostoevsky",
+  "name": "陀思妥耶夫斯基",
+  "name_original": "Fyodor Dostoevsky",
+  "birth": "1821",
+  "death": "1881",
+  "nationality": "俄国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "russian",
+  "type": "writer",
+  "intro": "陀思妥耶夫斯基（Fyodor Dostoevsky，1821—1881），俄国文学最深邃的灵魂。他曾被沙皇判处死刑，在行刑前最后一刻被赦免，流放西伯利亚四年——这段经历让他对苦难、信仰和人性的理解达到了无人能及的深度。他的小说不是让人舒服的读物，而是灵魂的手术刀——每一次阅读都让你面对自己内心深处最黑暗也最光明的东西。",
+  "main_ideas": [
+    {
+      "id": "dostoevsky-theme",
+      "term": "罪与罚",
+      "summary": "核心主题：罪与罚、信仰、自由、人性、地下室"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "crime-and-punishment",
+      "title": "罪与罚",
+      "relation": "primary"
+    },
+    {
+      "id": "brothers-karamazov",
+      "title": "卡拉马佐夫兄弟",
+      "relation": "primary"
+    },
+    {
+      "id": "notes-from-underground",
+      "title": "地下室手记",
+      "relation": "secondary"
+    }
+  ]
+}

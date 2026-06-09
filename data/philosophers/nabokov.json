@@ -1,0 +1,34 @@
+{
+  "id": "nabokov",
+  "name": "弗拉基米尔·纳博科夫",
+  "name_original": "Vladimir Nabokov",
+  "birth": "1899",
+  "death": "1977",
+  "nationality": "俄裔美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "弗拉基米尔·纳博科夫（Vladimir Nabokov，1899—1977），俄裔美国作家和蝴蝶学家。他幼年时家族因俄国革命失去了全部财富在流亡中度过一生。他先在柏林、后到巴黎、最后在美国用英语写出了《洛丽塔》。在这部小说里他把一个令人恶心的主题变成了最美的英语散文——不是为了辩护，而是为了证明美学的力量独立于道德之外。",
+  "main_ideas": [
+    {
+      "id": "nabokov-theme",
+      "term": "美学",
+      "summary": "核心主题：美学、语言、情欲、记忆、流亡"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "lolita",
+      "title": "洛丽塔",
+      "relation": "primary"
+    },
+    {
+      "id": "pale-fire",
+      "title": "微暗的火",
+      "relation": "secondary"
+    }
+  ]
+}

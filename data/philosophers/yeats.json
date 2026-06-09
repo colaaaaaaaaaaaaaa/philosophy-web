@@ -1,0 +1,29 @@
+{
+  "id": "yeats",
+  "name": "叶芝",
+  "name_original": "W.B. Yeats",
+  "birth": "1865",
+  "death": "1939",
+  "nationality": "爱尔兰",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "爱尔兰最伟大的诗人，以象征主义手法将政治、神话和个人情感融为一体。",
+  "main_ideas": [
+    {
+      "id": "yeats-theme",
+      "term": "爱尔兰",
+      "summary": "核心主题：爱尔兰、神话、爱情、老年、艺术"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "yeats-poems",
+      "title": "叶芝诗选",
+      "relation": "primary"
+    }
+  ]
+}

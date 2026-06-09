@@ -1,0 +1,29 @@
+{
+  "id": "li-bai",
+  "name": "李白",
+  "name_original": "Li Bai",
+  "birth": "701",
+  "death": "762",
+  "nationality": "中国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "chinese",
+  "type": "writer",
+  "intro": "中国诗歌的巅峰，以酒、剑、月光和无限的自由精神定义了唐诗的气象。",
+  "main_ideas": [
+    {
+      "id": "li-bai-theme",
+      "term": "自由",
+      "summary": "核心主题：自由、自然、酒、月光、浪漫"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "li-bai-poems",
+      "title": "李太白集",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "montaigne",
+  "name": "蒙田",
+  "name_original": "Michel de Montaigne",
+  "birth": "1533",
+  "death": "1592",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "法国文艺复兴时期思想家、散文家，发明了「随笔」这一文体。",
+  "main_ideas": [
+    {
+      "id": "montaigne-theme",
+      "term": "自我",
+      "summary": "核心主题：自我、怀疑、死亡、友谊、教育"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "essays",
+      "title": "随笔集",
+      "relation": "primary"
+    }
+  ]
+}

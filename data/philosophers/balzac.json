@@ -1,0 +1,29 @@
+{
+  "id": "balzac",
+  "name": "巴尔扎克",
+  "name_original": "Honoré de Balzac",
+  "birth": "1799",
+  "death": "1850",
+  "nationality": "法国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "french",
+  "type": "writer",
+  "intro": "法国现实主义文学巨匠，《人间喜剧》用九十多部小说构建了完整的社会全景。",
+  "main_ideas": [
+    {
+      "id": "balzac-theme",
+      "term": "金钱",
+      "summary": "核心主题：金钱、社会、野心、巴黎、现实主义"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "pere-goriot",
+      "title": "高老头",
+      "relation": "primary"
+    }
+  ]
+}

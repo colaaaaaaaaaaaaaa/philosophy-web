@@ -1,0 +1,29 @@
+{
+  "id": "faulkner",
+  "name": "威廉·福克纳",
+  "name_original": "William Faulkner",
+  "birth": "1897",
+  "death": "1962",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "威廉·福克纳（William Faulkner，1897—1962），美国南方文学的巨匠。他在密西西比州的牛津镇用想象创造了一个叫'约克纳帕塔法'的县——然后在这个邮票大的地方写了十几部小说，每一部都是美国南方没落贵族的心灵史诗。他的句子可以延续好几页而不中断，因为他要同时装下过去、现在和未来。",
+  "main_ideas": [
+    {
+      "id": "faulkner-theme",
+      "term": "南方",
+      "summary": "核心主题：南方、历史、种族、时间、意识流"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-sound-and-the-fury",
+      "title": "喧哗与骚动",
+      "relation": "primary"
+    }
+  ]
+}

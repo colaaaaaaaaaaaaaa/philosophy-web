@@ -1,0 +1,37 @@
+{
+  "id": "aristotle",
+  "name": "亚里士多德",
+  "name_original": "Aristotle",
+  "aliases": ["亚里士多德", "Aristotle"],
+  "birth": "前384",
+  "death": "前322",
+  "nationality": "古希腊",
+  "era": "axial-age",
+  "schools": ["aristotelianism", "empiricism"],
+  "region": "greek",
+  "intro": "亚里士多德（Aristotle，前384—前322），柏拉图的学生，亚历山大大帝的老师。他的研究几乎涵盖了当时所有知识领域——逻辑学、形而上学、伦理学、政治学、诗学、生物学、物理学，建立了西方第一个系统的学科分类。他的思想在中世纪被托马斯·阿奎那融入基督教神学，影响了西方思想两千多年。",
+  "main_ideas": [
+    {
+      "id": "aristotle-four-causes",
+      "term": "四因说",
+      "summary": "理解任何事物需要回答四个原因：质料因（由什么构成）、形式因（是什么）、动力因（由谁造成）、目的因（为了什么）。这是西方科学和哲学最基本的分析框架。"
+    },
+    {
+      "id": "aristotle-golden-mean",
+      "term": "中庸之道",
+      "term_original": "Golden Mean",
+      "summary": "美德是两个极端之间的中间状态。勇敢是怯懦与鲁莽的中道，慷慨是吝啬与挥霍的中道。这需要实践智慧在具体情境中判断。"
+    },
+    {
+      "id": "aristotle-eudaimonia",
+      "term": "幸福",
+      "term_original": "Eudaimonia",
+      "summary": "人生的最高目的是幸福（eudaimonia），它不是快乐或财富，而是灵魂合乎德性的活动。一个幸福的人是充分发挥了理性能力的人。"
+    }
+  ],
+  "representative_works": [
+    { "id": "nicomachean-ethics", "title": "尼各马可伦理学", "relation": "primary" },
+    { "id": "metaphysics", "title": "形而上学", "relation": "primary" },
+    { "id": "politics", "title": "政治学", "relation": "secondary" }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mccarthy",
+  "name": "科马克·麦卡锡",
+  "name_original": "Cormac McCarthy",
+  "birth": "1933",
+  "death": "2023",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "以圣经般的庄严笔调书写人类在暴力边缘的道德挣扎。",
+  "main_ideas": [
+    {
+      "id": "mccarthy-theme",
+      "term": "暴力",
+      "summary": "核心主题：暴力、道德、荒野、命运"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-road",
+      "title": "路",
+      "relation": "primary"
+    },
+    {
+      "id": "blood-meridian",
+      "title": "血色子午线",
+      "relation": "secondary"
+    }
+  ]
+}

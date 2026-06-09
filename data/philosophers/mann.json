@@ -1,0 +1,34 @@
+{
+  "id": "mann",
+  "name": "托马斯·曼",
+  "name_original": "Thomas Mann",
+  "birth": "1875",
+  "death": "1955",
+  "nationality": "德国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "german",
+  "type": "writer",
+  "intro": "德国20世纪最重要的小说家，描绘了资产阶级文明的衰落和艺术家的困境。",
+  "main_ideas": [
+    {
+      "id": "mann-theme",
+      "term": "艺术",
+      "summary": "核心主题：艺术、疾病、资产阶级、德国、时间"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "the-magic-mountain",
+      "title": "魔山",
+      "relation": "primary"
+    },
+    {
+      "id": "death-in-venice",
+      "title": "魂断威尼斯",
+      "relation": "secondary"
+    }
+  ]
+}

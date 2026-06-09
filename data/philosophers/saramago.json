@@ -1,0 +1,29 @@
+{
+  "id": "saramago",
+  "name": "若泽·萨拉马戈",
+  "name_original": "José Saramago",
+  "birth": "1922",
+  "death": "2010",
+  "nationality": "葡萄牙",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "portuguese",
+  "type": "writer",
+  "intro": "葡萄牙唯一的诺贝尔文学奖得主，以独特的文体探讨权力、盲从和人性的弱点。",
+  "main_ideas": [
+    {
+      "id": "saramago-theme",
+      "term": "权力",
+      "summary": "核心主题：权力、盲从、人性、寓言"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "blindness",
+      "title": "失明症漫记",
+      "relation": "primary"
+    }
+  ]
+}

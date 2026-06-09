@@ -1,0 +1,17 @@
+{
+  "id": "ethics-spinoza",
+  "title": "伦理学",
+  "title_original": "Ethica, ordine geometrico demonstrata",
+  "author_id": "spinoza",
+  "year": 1677,
+  "type": "book",
+  "summary": "斯宾诺莎用几何学的公理-定义-定理形式写成的哲学著作——从最基本的定义出发，一步步推导出关于神、心灵、情感和自由的完整体系。他证明了神即自然、万物必然、自由是对必然的理解。这是他终身磨镜片之余完成的唯一一部完整著作，死后由友人出版。",
+  "key_themes": [
+    "神即自然",
+    "必然性",
+    "自由",
+    "情感",
+    "理性"
+  ],
+  "excerpts": []
+}

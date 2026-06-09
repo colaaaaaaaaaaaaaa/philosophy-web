@@ -1,0 +1,38 @@
+{
+  "id": "wang-yangming",
+  "name": "王守仁",
+  "name_original": "Wang Yangming",
+  "aliases": [
+    "王阳明",
+    "王守仁"
+  ],
+  "birth": "1472",
+  "death": "1529",
+  "nationality": "中国（明代）",
+  "era": "medieval",
+  "schools": [
+    "neo-confucianism",
+    "idealism"
+  ],
+  "region": "chinese",
+  "intro": "王守仁（1472—1529），号阳明，明代最杰出的哲学家和军事家。他反对朱熹向外求理的方法，提出「心即理」——理不在外物中，而在自己心中。他倡导「知行合一」，认为知而不行只是未知。他的心学深刻影响了东亚思想，尤其在日本明治维新中发挥了重要作用。",
+  "main_ideas": [
+    {
+      "id": "wang-xin-ji-li",
+      "term": "心即理",
+      "summary": "理不在外在事物中，而在每个人的心里。心外无物，心外无理。不是格竹子就能悟道，而是要在心上用功，致良知。"
+    },
+    {
+      "id": "wang-zhi-xing-he-yi",
+      "term": "知行合一",
+      "summary": "真正的知必然带来行，不能行的知不是真知。就像一个人真正知道孝顺，就自然会去孝顺；不去做，说明他其实并不知道。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "chuan-xi-lu",
+      "title": "传习录",
+      "relation": "primary"
+    }
+  ]
+}

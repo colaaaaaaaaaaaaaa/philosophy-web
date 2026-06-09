@@ -1,0 +1,30 @@
+{
+  "id": "locke",
+  "name": "约翰·洛克",
+  "name_original": "John Locke",
+  "aliases": ["洛克", "Locke"],
+  "birth": "1632-08-29",
+  "death": "1704-10-28",
+  "nationality": "英国",
+  "era": "early-modern",
+  "schools": ["empiricism", "social-contract"],
+  "region": "british",
+  "intro": "约翰·洛克（John Locke，1632—1704），英国经验主义奠基人，也是自由主义政治哲学的鼻祖。他反对笛卡尔的「天赋观念」，认为人心最初是一块「白板」，所有知识都来源于经验。他的政治哲学——自然权利、社会契约、政府权力来自被统治者的同意——深刻影响了美国独立宣言和法国人权宣言。",
+  "main_ideas": [
+    {
+      "id": "locke-tabula-rasa",
+      "term": "白板说",
+      "term_original": "Tabula Rasa",
+      "summary": "人的心灵出生时像一块白板，没有任何天赋观念。所有知识来自感觉（外部经验）和反省（内部经验）。简单观念组合成复杂观念。"
+    },
+    {
+      "id": "locke-natural-rights",
+      "term": "自然权利",
+      "summary": "人在自然状态中拥有生命、自由和财产的自然权利。政府的目的是保护这些权利，如果政府侵犯它们，人民有权推翻它。"
+    }
+  ],
+  "representative_works": [
+    { "id": "essay-concerning-human-understanding", "title": "人类理解论", "relation": "primary" },
+    { "id": "two-treatises", "title": "政府论", "relation": "primary" }
+  ]
+}

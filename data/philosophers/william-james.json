@@ -1,0 +1,37 @@
+{
+  "id": "william-james",
+  "name": "威廉·詹姆斯",
+  "name_original": "William James",
+  "aliases": [
+    "詹姆斯",
+    "James"
+  ],
+  "birth": "1842-01-11",
+  "death": "1910-08-26",
+  "nationality": "美国",
+  "era": "19th-century",
+  "schools": [
+    "pragmatism"
+  ],
+  "region": "american",
+  "intro": "威廉·詹姆斯（William James，1842—1910），美国哲学家、心理学家，实用主义创始人之一。他同时也是现代心理学的奠基人。他提出「有用即真理」——一个观念是否有价值，不在于它是否符合某种抽象标准，而在于它是否在实际生活中产生效果。他的思想体现了美国式的务实精神和开放态度。",
+  "main_ideas": [
+    {
+      "id": "james-pragmatic-truth",
+      "term": "实用主义真理观",
+      "summary": "真理不是观念与现实的静态对应，而是观念在实践中产生的实际效果。如果一个信念帮助你更好地生活、更好地与世界互动，那它就是「真的」——在实用意义上。"
+    },
+    {
+      "id": "james-will-to-believe",
+      "term": "信仰的意志",
+      "summary": "在某些问题上，我们可以选择去相信，即使证据不充分。例如相信「人生值得活」——这个信念本身就会帮助我们创造值得活的人生。这是一个自我实现的预言。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "pragmatism-book",
+      "title": "实用主义",
+      "relation": "primary"
+    }
+  ]
+}

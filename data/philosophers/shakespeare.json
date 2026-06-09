@@ -1,0 +1,39 @@
+{
+  "id": "shakespeare",
+  "name": "威廉·莎士比亚",
+  "name_original": "William Shakespeare",
+  "birth": "1564",
+  "death": "1616",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "威廉·莎士比亚（William Shakespeare，1564—1616），英语文学最伟大的作家，也是人类历史上最深刻的灵魂观察者。他留下37部戏剧和154首十四行诗——从《哈姆雷特》对存在困境的追问，到《李尔王》在荒原上对人性赤裸的拷问，到《麦克白》对野心与罪恶的解剖——他的每一个角色都是我们自己的一部分。四百年来，每一次重读都发现一个不同的莎士比亚。",
+  "main_ideas": [
+    {
+      "id": "shakespeare-theme",
+      "term": "人性",
+      "summary": "核心主题：人性、权力、爱情、疯狂、复仇"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "hamlet",
+      "title": "哈姆雷特",
+      "relation": "primary"
+    },
+    {
+      "id": "king-lear",
+      "title": "李尔王",
+      "relation": "primary"
+    },
+    {
+      "id": "macbeth",
+      "title": "麦克白",
+      "relation": "secondary"
+    }
+  ]
+}

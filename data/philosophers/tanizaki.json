@@ -1,0 +1,34 @@
+{
+  "id": "tanizaki",
+  "name": "谷崎润一郎",
+  "name_original": "Junichiro Tanizaki",
+  "birth": "1886",
+  "death": "1965",
+  "nationality": "日本",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "japanese",
+  "type": "writer",
+  "intro": "日本唯美主义大师，毕生追求官能之美和女性崇拜。",
+  "main_ideas": [
+    {
+      "id": "tanizaki-theme",
+      "term": "美",
+      "summary": "核心主题：美、女性、官能、阴影、日本"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "in-praise-of-shadows",
+      "title": "阴翳礼赞",
+      "relation": "primary"
+    },
+    {
+      "id": "the-makioka-sisters",
+      "title": "细雪",
+      "relation": "secondary"
+    }
+  ]
+}

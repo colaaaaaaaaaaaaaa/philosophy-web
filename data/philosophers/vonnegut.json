@@ -1,0 +1,29 @@
+{
+  "id": "vonnegut",
+  "name": "库尔特·冯内古特",
+  "name_original": "Kurt Vonnegut",
+  "birth": "1922",
+  "death": "2007",
+  "nationality": "美国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "american",
+  "type": "writer",
+  "intro": "以黑色幽默和科幻元素讽刺战争和现代社会的荒诞。",
+  "main_ideas": [
+    {
+      "id": "vonnegut-theme",
+      "term": "战争",
+      "summary": "核心主题：战争、荒诞、科幻、人道"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "slaughterhouse-five",
+      "title": "五号屠场",
+      "relation": "primary"
+    }
+  ]
+}

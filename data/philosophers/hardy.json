@@ -1,0 +1,29 @@
+{
+  "id": "hardy",
+  "name": "托马斯·哈代",
+  "name_original": "Thomas Hardy",
+  "birth": "1840",
+  "death": "1928",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "以悲悯的笔触描绘时代夹缝中的人的命运。",
+  "main_ideas": [
+    {
+      "id": "hardy-theme",
+      "term": "命运",
+      "summary": "核心主题：命运、自然、爱情、悲剧"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "tess-of-the-durbervilles",
+      "title": "德伯家的苔丝",
+      "relation": "primary"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "derrida",
+  "name": "雅克·德里达",
+  "name_original": "Jacques Derrida",
+  "aliases": [
+    "德里达",
+    "Derrida"
+  ],
+  "birth": "1930-07-15",
+  "death": "2004-10-09",
+  "nationality": "法国",
+  "era": "contemporary",
+  "schools": [
+    "post-structuralism",
+    "deconstruction"
+  ],
+  "region": "french",
+  "intro": "雅克·德里达（Derrida，1930—2004），法国哲学家，解构主义创始人。他的「解构」不是破坏，而是仔细阅读文本，揭示其中的二元对立（言说/书写、在场/缺席、中心/边缘）如何自我瓦解。他创造了一系列新概念——延异（différance）、痕迹（trace）、替补（supplément）——持续挑战西方形而上学传统。",
+  "main_ideas": [
+    {
+      "id": "derrida-differance",
+      "term": "延异",
+      "term_original": "Différance",
+      "summary": "意义永远不是固定在场的，而是在符号的差异网络中不断地被「延迟」和「区分」。没有一个终极的「中心」或「起源」来确定意义——一切都是差异的痕迹。"
+    },
+    {
+      "id": "derrida-deconstruction",
+      "term": "解构",
+      "term_original": "Déconstruction",
+      "summary": "解构不是从外部摧毁一个文本，而是展示文本内部如何自我颠覆。例如：西方哲学一直把「言说」看得高于「书写」，但柏拉图恰恰需要「书写」来传达苏格拉底的「言说」。二元对立的等级关系在使用中自行瓦解。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "of-grammatology",
+      "title": "论文字学",
+      "relation": "primary"
+    }
+  ]
+}

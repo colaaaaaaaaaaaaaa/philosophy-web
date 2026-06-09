@@ -1,0 +1,29 @@
+{
+  "id": "tolkien",
+  "name": "J.R.R. 托尔金",
+  "name_original": "J.R.R. Tolkien",
+  "birth": "1892",
+  "death": "1973",
+  "nationality": "英国",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "british",
+  "type": "writer",
+  "intro": "牛津大学教授，以语言学家的严谨和诗人的想象力创造了中土世界。",
+  "main_ideas": [
+    {
+      "id": "tolkien-theme",
+      "term": "神话",
+      "summary": "核心主题：神话、善恶、权力、友谊、语言"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "lord-of-the-rings",
+      "title": "指环王",
+      "relation": "primary"
+    }
+  ]
+}

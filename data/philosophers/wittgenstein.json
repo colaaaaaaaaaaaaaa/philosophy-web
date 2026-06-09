@@ -1,0 +1,44 @@
+{
+  "id": "wittgenstein",
+  "name": "路德维希·维特根斯坦",
+  "name_original": "Ludwig Wittgenstein",
+  "aliases": [
+    "维特根斯坦",
+    "Wittgenstein"
+  ],
+  "birth": "1889-04-26",
+  "death": "1951-04-29",
+  "nationality": "奥地利/英国",
+  "era": "contemporary",
+  "schools": [
+    "analytic",
+    "logical-atomism"
+  ],
+  "region": "british",
+  "intro": "路德维希·维特根斯坦（Wittgenstein，1889—1951），20世纪最具原创性的哲学家之一。他一生创造了两种截然不同的哲学——早期的《逻辑哲学论》试图为语言和世界划定清晰的界限，以「对于不可说的东西，必须保持沉默」收尾；后期的《哲学研究》则完全推翻了自己，提出语言的意义在于使用，哲学的任务是治疗语言的迷乱。",
+  "main_ideas": [
+    {
+      "id": "wittgenstein-language-game",
+      "term": "语言游戏",
+      "term_original": "Sprachspiel",
+      "summary": "语言的意义不在于指称对象，而在于它在具体生活情境中的使用。不同的「语言游戏」有不同的规则——下命令、讲笑话、祈祷、问问题——语言的用法像工具箱里的各种工具。"
+    },
+    {
+      "id": "wittgenstein-private-language",
+      "term": "私人语言论证",
+      "summary": "不存在只有说话者自己才能理解的「私人语言」。因为语言需要公共的规则和标准来判断使用是否正确。这个论证直接挑战了笛卡尔以来的「内在心灵」观念。"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "tractatus",
+      "title": "逻辑哲学论",
+      "relation": "primary"
+    },
+    {
+      "id": "philosophical-investigations",
+      "title": "哲学研究",
+      "relation": "primary"
+    }
+  ]
+}

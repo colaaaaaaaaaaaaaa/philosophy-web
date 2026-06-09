@@ -1,0 +1,29 @@
+{
+  "id": "dante",
+  "name": "但丁",
+  "name_original": "Dante Alighieri",
+  "birth": "1265",
+  "death": "1321",
+  "nationality": "意大利",
+  "era": "literature",
+  "schools": [
+    "literature"
+  ],
+  "region": "italian",
+  "type": "writer",
+  "intro": "但丁（Dante Alighieri，1265—1321），意大利诗人，现代意大利语的奠基者。他在中年被政敌从佛罗伦萨放逐，此后再也没有回到家乡。在流亡中他写下了《神曲》——穿越地狱、炼狱和天堂的旅程——每一行都是用他最爱的女人的名字（贝雅特丽齐）和他最恨的城市的名字（佛罗伦萨）锻造而成。七百年来，没有人写出过比这更伟大的诗。",
+  "main_ideas": [
+    {
+      "id": "dante-theme",
+      "term": "神学",
+      "summary": "核心主题：神学、爱、地狱、天堂、救赎"
+    }
+  ],
+  "representative_works": [
+    {
+      "id": "divine-comedy",
+      "title": "神曲",
+      "relation": "primary"
+    }
+  ]
+}
