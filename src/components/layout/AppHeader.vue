@@ -44,6 +44,7 @@ const themes = [
         <router-link to="/concepts" class="nav-link" @click="menuOpen = false">概念</router-link>
         <router-link to="/region" class="nav-link" @click="menuOpen = false">地区</router-link>
         <router-link to="/quotes" class="nav-link" @click="menuOpen = false">名言</router-link>
+        <router-link to="/game" class="nav-link" @click="menuOpen = false">游戏</router-link>
         <router-link to="/nobel" class="nav-link" @click="menuOpen = false">诺贝尔</router-link>
         <a class="nav-link" @click="randomPhilosopher" href="javascript:void(0)">随机</a>
 
